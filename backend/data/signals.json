@@ -1,23 +1,19 @@
 {
-  "generatedAt": "2026-12-16T23:53:01.873Z",
-  "count": 64,
+  "generatedAt": "2026-12-17T05:17:52.329Z",
+  "count": 67,
   "failures": [
-    {
-      "source": "efecto-cocuyo-venezuela",
-      "error": "403 Forbidden"
-    },
     {
       "source": "primicias-ecuador",
       "error": "Maximum nested tags exceeded"
     }
   ],
   "stats": {
-    "generatedAt": "2026-12-16T23:53:01.873Z",
-    "activeSignals": 64,
-    "archiveSignals": 122,
-    "countriesCovered": 8,
-    "highPrioritySignals": 22,
-    "averagePoliticalScore": 6.44
+    "generatedAt": "2026-12-17T05:17:52.329Z",
+    "activeSignals": 67,
+    "archiveSignals": 125,
+    "countriesCovered": 9,
+    "highPrioritySignals": 24,
+    "averagePoliticalScore": 6.15
   },
   "briefings": [
     {
@@ -54,17 +50,33 @@
     {
       "country": "Argentina",
       "priority": "Alta",
-      "leadTitle": "Diputados aprobó la reforma que suspende las PASO y establece la Ficha Limpia para los candidatos rumbo a 2027",
-      "leadUrl": "https://www.lanacion.com.ar/politica/diputados-el-gobierno-aprobo-en-general-la-reforma-que-suspende-las-paso-y-redefine-las-reglas-nid16122026/",
+      "leadTitle": "Con cambios, Diputados le dio media sanción a la ley Malvinas, que penaliza la explotación ilegal de recursos en las islas",
+      "leadUrl": "https://www.lanacion.com.ar/politica/tras-varias-concesiones-el-gobierno-se-encamina-a-darle-media-sancion-a-la-ley-malvinas-en-diputados-nid16122026/",
       "focusTopics": [
-        "Elecciones",
-        "Economia politica"
+        "Diplomacia",
+        "Elecciones"
       ],
       "topSources": [
         "La Nacion"
       ],
-      "signalCount": 12,
-      "summary": "Foco en Elecciones, Economia politica. Vigilar La Nacion y La Nacion."
+      "signalCount": 11,
+      "summary": "Foco en Diplomacia, Elecciones. Vigilar La Nacion y La Nacion."
+    },
+    {
+      "country": "Espana",
+      "priority": "Alta",
+      "leadTitle": "La Fiscalía sopesa no pedir prisión para el exministro del Interior hasta que la sentencia de Kitchen sea firme",
+      "leadUrl": "https://elpais.com/espana/2026-12-17/la-fiscalia-sopesa-no-pedir-prision-para-el-exministro-del-interior-hasta-que-la-sentencia-de-kitchen-sea-firme.html",
+      "focusTopics": [
+        "Economia politica",
+        "Gobernabilidad"
+      ],
+      "topSources": [
+        "El Pais",
+        "El Mundo"
+      ],
+      "signalCount": 8,
+      "summary": "Foco en Economia politica, Gobernabilidad. Vigilar El Pais y El Pais."
     },
     {
       "country": "Colombia",
@@ -79,39 +91,39 @@
       "topSources": [
         "La Silla Vacia"
       ],
-      "signalCount": 7,
+      "signalCount": 6,
       "summary": "Foco en Elecciones, Economia politica, Gobernabilidad. Vigilar La Silla Vacia y La Silla Vacia."
+    },
+    {
+      "country": "Venezuela",
+      "priority": "Alta",
+      "leadTitle": "Perkins Rocha, tras recuperar la libertad: Ni Delcy Rodríguez es presidente, ni nosotros somos delincuentes”",
+      "leadUrl": "https://efectococuyo.com/politica/perkins-rocha-tras-recuperar-la-libertad-ni-delcy-rodriguez-es-presidente-ni-nosotros-somos-delincuentes/",
+      "focusTopics": [
+        "Diplomacia",
+        "Elecciones"
+      ],
+      "topSources": [
+        "Efecto Cocuyo"
+      ],
+      "signalCount": 5,
+      "summary": "Foco en Diplomacia, Elecciones. Vigilar Efecto Cocuyo y Efecto Cocuyo."
     },
     {
       "country": "Uruguay",
       "priority": "Alta",
-      "leadTitle": "Orsi llamó a discutir el Ministerio de Justicia “desprendido del interés inmediato, si es la ventajita para vos o para vos”",
-      "leadUrl": "https://ladiaria.com.uy/politica/articulo/2026/12/orsi-llamo-a-discutir-el-ministerio-de-justicia-desprendido-del-interes-inmediato-si-es-la-ventajita-para-vos-o-para-vos/",
+      "leadTitle": "Investigadora del Observatorio de Drogas alertó que percepción del riesgo de consumo estimulantes entre adolescentes “es muy baja”",
+      "leadUrl": "https://ladiaria.com.uy/politica/articulo/2026/12/investigadora-del-observatorio-de-drogas-alerto-que-percepcion-del-riesgo-de-consumo-estimulantes-entre-adolescentes-es-muy-baja/",
       "focusTopics": [
-        "Instituciones",
+        "Diplomacia",
+        "Seguridad",
         "Elecciones"
       ],
       "topSources": [
         "La Diaria"
       ],
-      "signalCount": 6,
-      "summary": "Foco en Instituciones, Elecciones. Vigilar La Diaria y La Diaria."
-    },
-    {
-      "country": "Espana",
-      "priority": "Alta",
-      "leadTitle": "Rajoy, tras la sentencia del ‘caso Kitchen’: “Respeto las decisiones de los tribunales, me parezcan bien o mal”",
-      "leadUrl": "https://elpais.com/espana/2026-12-16/rajoy-tras-la-sentencia-del-caso-kitchen-respeto-las-decisiones-de-los-tribunales-me-parezcan-bien-o-mal.html",
-      "focusTopics": [
-        "Instituciones",
-        "Economia politica"
-      ],
-      "topSources": [
-        "El Pais",
-        "El Mundo"
-      ],
-      "signalCount": 6,
-      "summary": "Foco en Instituciones, Economia politica. Vigilar El Pais y El Pais."
+      "signalCount": 4,
+      "summary": "Foco en Diplomacia, Seguridad, Elecciones. Vigilar La Diaria y La Diaria."
     },
     {
       "country": "Cuba",
@@ -132,17 +144,16 @@
     {
       "country": "Peru",
       "priority": "Alta",
-      "leadTitle": "Lee Jae Myung: “Para nuestro país, el Perú es un socio de especial relevancia de cara al futuro”",
-      "leadUrl": "https://elcomercio.pe/politica/lee-jae-myung-para-nuestro-pais-el-peru-es-un-socio-de-especial-relevancia-de-cara-al-futuro-noticia/",
+      "leadTitle": "Diputados: Comisión de Ética inicia hoy audiencia contra Heber López, detenido por manejar en estado de ebriedad",
+      "leadUrl": "https://elcomercio.pe/politica/diputado-herber-lopez-comision-de-etica-audiencia-denuncia-de-oficio-por-presunto-estado-de-ebriedad-votacion-detalles-incidentes-noticia/",
       "focusTopics": [
-        "Seguridad",
-        "Instituciones"
+        "Gobernabilidad"
       ],
       "topSources": [
         "El Comercio"
       ],
       "signalCount": 2,
-      "summary": "Foco en Seguridad, Instituciones. Vigilar El Comercio y El Comercio."
+      "summary": "Foco en Gobernabilidad. Vigilar El Comercio y El Comercio."
     }
   ],
   "signals": [
@@ -159,59 +170,42 @@
       "publishedAt": "Wed, 16 Dec 2026 23:23:40 +0000",
       "politicalScore": 18,
       "eventKey": "colombia-elecciones-colombia-elecciones-fiscalia-compulso",
-      "firstSeenAt": "2026-12-16T23:53:01.873Z",
-      "lastSeenAt": "2026-12-16T23:53:01.873Z",
+      "firstSeenAt": "2026-12-17T05:17:52.329Z",
+      "lastSeenAt": "2026-12-17T05:17:52.329Z",
       "seenCount": 1
     },
     {
-      "id": "54e5f6e3356c6ea9",
+      "id": "f355382c901b4e3b",
+      "country": "Argentina",
+      "source": "La Nacion",
+      "sourceType": "Generalista",
+      "topic": "Diplomacia",
+      "priority": "Alta",
+      "title": "Con cambios, Diputados le dio media sanción a la ley Malvinas, que penaliza la explotación ilegal de recursos en las islas",
+      "summary": "Fue avalada por 138 apoyos y será girada al Senado; también reforma el sistema de defensa nacional e introduce nuevas figuras penales vinculadas con la injerencia extranjera; la influencia de Santiago Caputo",
+      "url": "https://www.lanacion.com.ar/politica/tras-varias-concesiones-el-gobierno-se-encamina-a-darle-media-sancion-a-la-ley-malvinas-en-diputados-nid16122026/",
+      "publishedAt": "Thu, 17 Dec 2026 03:40:46 +0000",
+      "politicalScore": 15,
+      "eventKey": "argentina-diplomacia-argentina-diplomacia-cambios-diputados",
+      "firstSeenAt": "2026-12-17T05:17:52.329Z",
+      "lastSeenAt": "2026-12-17T05:17:52.329Z",
+      "seenCount": 1
+    },
+    {
+      "id": "c97a8dee7dc7e9b0",
       "country": "Argentina",
       "source": "La Nacion",
       "sourceType": "Generalista",
       "topic": "Elecciones",
       "priority": "Alta",
-      "title": "Diputados aprobó la reforma que suspende las PASO y establece la Ficha Limpia para los candidatos rumbo a 2027",
-      "summary": "El proyecto del Gobierno fue avalado por 139 votos a favor, 113 en contra y una abstención; la iniciativa contempla el casillero de lista completa en la boleta única de papel; flexibiliza las restricciones de campaña y reduce el financiamiento público electora",
-      "url": "https://www.lanacion.com.ar/politica/diputados-el-gobierno-aprobo-en-general-la-reforma-que-suspende-las-paso-y-redefine-las-reglas-nid16122026/",
-      "publishedAt": "Wed, 16 Dec 2026 21:14:27 +0000",
-      "politicalScore": 17,
-      "eventKey": "argentina-elecciones-argentina-elecciones-diputados-aprobo",
-      "firstSeenAt": "2026-12-16T23:53:01.873Z",
-      "lastSeenAt": "2026-12-16T23:53:01.873Z",
-      "seenCount": 1
-    },
-    {
-      "id": "35bb793223fa6070",
-      "country": "Argentina",
-      "source": "La Nacion",
-      "sourceType": "Generalista",
-      "topic": "Elecciones",
-      "priority": "Alta",
-      "title": "Peter Lamelas: “Dimos un swap para apoyar a este gobierno argentino, para que no haya complicaciones en el año de elecciones”",
-      "summary": "El embajador de Estados Unidos en la Argentina habló de la renovación del acuerdo por intercambio de divisas y de la visita de Scott Bessent al país en el comienzo del año electoral",
-      "url": "https://www.lanacion.com.ar/politica/peter-lamelas-dimos-un-swap-para-apoyar-a-este-gobierno-argentino-para-que-no-haya-complicaciones-en-nid16122026/",
-      "publishedAt": "Wed, 16 Dec 2026 20:57:24 +0000",
-      "politicalScore": 17,
-      "eventKey": "argentina-elecciones-argentina-elecciones-peter-lamelas",
-      "firstSeenAt": "2026-12-16T23:53:01.873Z",
-      "lastSeenAt": "2026-12-16T23:53:01.873Z",
-      "seenCount": 1
-    },
-    {
-      "id": "60dbb3acb606af3d",
-      "country": "Argentina",
-      "source": "La Nacion",
-      "sourceType": "Generalista",
-      "topic": "Economia politica",
-      "priority": "Alta",
-      "title": "Senado: el oficialismo buscará aprobar el Presupuesto y el súper RIGI, pero debió postergar el acuerdo comercial con EE.UU.",
-      "summary": "En la sesión de mañana también se incluirá el tratamiento de la Ley de Hojarasca, con media sanción de Diputados",
-      "url": "https://www.lanacion.com.ar/politica/senado-el-oficialismo-buscara-aprobar-el-presupuesto-y-el-super-rigi-pero-debio-postergar-el-acuerdo-nid16122026/",
-      "publishedAt": "Wed, 16 Dec 2026 20:48:17 +0000",
-      "politicalScore": 16,
-      "eventKey": "argentina-economia-politica-argentina-economia-politica-senado",
-      "firstSeenAt": "2026-12-16T23:53:01.873Z",
-      "lastSeenAt": "2026-12-16T23:53:01.873Z",
+      "title": "Cómo votó cada diputado la ley de reforma electoral",
+      "summary": "Ultima actualizacion de La Nacion.",
+      "url": "https://www.lanacion.com.ar/politica/como-voto-cada-diputado-la-ley-de-reforma-electoral-nid16122026/",
+      "publishedAt": "Thu, 17 Dec 2026 02:00:56 +0000",
+      "politicalScore": 15,
+      "eventKey": "argentina-elecciones-argentina-elecciones-voto-cada",
+      "firstSeenAt": "2026-12-17T05:17:52.329Z",
+      "lastSeenAt": "2026-12-17T05:17:52.329Z",
       "seenCount": 1
     },
     {
@@ -227,25 +221,8 @@
       "publishedAt": "Wed, 16 Dec 2026 22:02:38 +0000",
       "politicalScore": 14,
       "eventKey": "argentina-elecciones-argentina-elecciones-repercusiones-arco",
-      "firstSeenAt": "2026-12-16T23:53:01.873Z",
-      "lastSeenAt": "2026-12-16T23:53:01.873Z",
-      "seenCount": 1
-    },
-    {
-      "id": "0d2484dab3fd4d71",
-      "country": "Uruguay",
-      "source": "La Diaria",
-      "sourceType": "Analisis",
-      "topic": "Instituciones",
-      "priority": "Alta",
-      "title": "Orsi llamó a discutir el Ministerio de Justicia “desprendido del interés inmediato, si es la ventajita para vos o para vos”",
-      "summary": "“Existe en todo el mundo esto, que no tiene nada que ver con la autonomía de los jueces y el Poder Judicial. A veces se entrevera”, dijo el presidente. El presidente Yamandú Orsi fue entrevistado este miércoles por el programa El Megáfono , de Del Molino 89.3 ",
-      "url": "https://ladiaria.com.uy/politica/articulo/2026/12/orsi-llamo-a-discutir-el-ministerio-de-justicia-desprendido-del-interes-inmediato-si-es-la-ventajita-para-vos-o-para-vos/",
-      "publishedAt": "Wed, 16 Dec 2026 20:26:01 -0300",
-      "politicalScore": 13,
-      "eventKey": "uruguay-instituciones-uruguay-instituciones-orsi-llamo",
-      "firstSeenAt": "2026-12-16T23:53:01.873Z",
-      "lastSeenAt": "2026-12-16T23:53:01.873Z",
+      "firstSeenAt": "2026-12-17T05:17:52.329Z",
+      "lastSeenAt": "2026-12-17T05:17:52.329Z",
       "seenCount": 1
     },
     {
@@ -258,11 +235,28 @@
       "title": "La paradoja de Milei: una recuperación que no llega al consumo y un gobierno todavía competitivo",
       "summary": "A tres años del inicio de su gestión, el Presidente conserva posibilidades de reelección a pesar que la economía no dio los resultados esperados",
       "url": "https://www.lanacion.com.ar/politica/la-paradoja-de-milei-una-recuperacion-que-no-llega-al-consumo-y-un-gobierno-todavia-competitivo-nid16122026/",
-      "publishedAt": "Wed, 16 Dec 2026 22:38:11 +0000",
+      "publishedAt": "Thu, 17 Dec 2026 01:43:59 +0000",
       "politicalScore": 13,
       "eventKey": "argentina-elecciones-argentina-elecciones-paradoja-milei",
-      "firstSeenAt": "2026-12-16T23:53:01.873Z",
-      "lastSeenAt": "2026-12-16T23:53:01.873Z",
+      "firstSeenAt": "2026-12-17T05:17:52.329Z",
+      "lastSeenAt": "2026-12-17T05:17:52.329Z",
+      "seenCount": 1
+    },
+    {
+      "id": "148d18f807fc82d0",
+      "country": "Uruguay",
+      "source": "La Diaria",
+      "sourceType": "Analisis",
+      "topic": "Diplomacia",
+      "priority": "Alta",
+      "title": "Investigadora del Observatorio de Drogas alertó que percepción del riesgo de consumo estimulantes entre adolescentes “es muy baja”",
+      "summary": "Jessica Ramírez expresó su preocupación por la prevalencia del consumo, que ocurre desde edades tempranas, y observó que “no hay una dosis segura” de cafeína en esa etapa. Este martes, la Cámara de Diputados dio media sanción al proyecto de ley que prohíbe la ",
+      "url": "https://ladiaria.com.uy/politica/articulo/2026/12/investigadora-del-observatorio-de-drogas-alerto-que-percepcion-del-riesgo-de-consumo-estimulantes-entre-adolescentes-es-muy-baja/",
+      "publishedAt": "Wed, 16 Dec 2026 21:34:30 -0300",
+      "politicalScore": 12,
+      "eventKey": "uruguay-diplomacia-uruguay-diplomacia-investigadora-observatorio",
+      "firstSeenAt": "2026-12-17T05:17:52.329Z",
+      "lastSeenAt": "2026-12-17T05:17:52.329Z",
       "seenCount": 1
     },
     {
@@ -278,42 +272,42 @@
       "publishedAt": "Wed, 16 Dec 2026 21:51:33 +0000",
       "politicalScore": 12,
       "eventKey": "argentina-elecciones-argentina-elecciones-karina-milei",
-      "firstSeenAt": "2026-12-16T23:53:01.873Z",
-      "lastSeenAt": "2026-12-16T23:53:01.873Z",
+      "firstSeenAt": "2026-12-17T05:17:52.329Z",
+      "lastSeenAt": "2026-12-17T05:17:52.329Z",
       "seenCount": 1
     },
     {
-      "id": "0e006ae03d114f00",
+      "id": "184d7b6454baf331",
+      "country": "Uruguay",
+      "source": "La Diaria",
+      "sourceType": "Analisis",
+      "topic": "Seguridad",
+      "priority": "Alta",
+      "title": "Carolina Cosse: el problema no es el rumbo del gobierno sino “quizás” el “ritmo”, y “habría que trabajar más en eso”",
+      "summary": "En una actividad organizada por ADM, la vicepresidenta se refirió a los desafíos en materia de IA, ciberseguridad y soberanía. En el cierre del ciclo de eventos de la Asociación de Dirigentes de Marketing del Uruguay (ADM) que tuvo lugar en el Sofitel de Monte",
+      "url": "https://ladiaria.com.uy/politica/articulo/2026/12/carolina-cosse-el-problema-no-es-el-rumbo-del-gobierno-sino-quizas-el-ritmo-y-habria-que-trabajar-mas-en-eso/",
+      "publishedAt": "Thu, 17 Dec 2026 00:58:19 -0300",
+      "politicalScore": 11,
+      "eventKey": "uruguay-seguridad-uruguay-seguridad-carolina-cosse",
+      "firstSeenAt": "2026-12-17T05:17:52.329Z",
+      "lastSeenAt": "2026-12-17T05:17:52.329Z",
+      "seenCount": 1
+    },
+    {
+      "id": "10b0980573389719",
       "country": "Uruguay",
       "source": "La Diaria",
       "sourceType": "Analisis",
       "topic": "Elecciones",
       "priority": "Alta",
-      "title": "Acuerdo entre el gobierno y HIF Global generó visiones encontradas entre exjerarcas del gobierno de Lacalle Pou",
-      "summary": "Mientras Paganini valoró que es “un paso importante”, Stipanicic dijo que el proyecto original “ya no podrá concretarse”; en paralelo, el sindicato de UTE denunció “opacidad” y “riesgo patrimonial para el Estado” Luego de varios meses de negociaciones, y cuand",
-      "url": "https://ladiaria.com.uy/politica/articulo/2026/12/acuerdo-entre-el-gobierno-y-hif-global-genero-visiones-encontradas-entre-exjerarcas-del-gobierno-de-lacalle-pou/",
-      "publishedAt": "Wed, 16 Dec 2026 20:18:08 -0300",
+      "title": "El G20 en cumbre de negocios",
+      "summary": "Esta semana, en Estados Unidos, la cumbre del Grupo de los 20 (G20) puso al día el estado de las relaciones entre países poderosos, al cabo de un año que, en aquellos donde se realizan elecciones, trajo consigo noticias de alto impacto. El 25 de octubre, Luiz ",
+      "url": "https://ladiaria.com.uy/opinion/articulo/2026/12/el-g20-en-cumbre-de-negocios/",
+      "publishedAt": "Thu, 17 Dec 2026 00:50:45 -0300",
       "politicalScore": 10,
-      "eventKey": "uruguay-elecciones-uruguay-elecciones-acuerdo-gobierno",
-      "firstSeenAt": "2026-12-16T23:53:01.873Z",
-      "lastSeenAt": "2026-12-16T23:53:01.873Z",
-      "seenCount": 1
-    },
-    {
-      "id": "8f6cb9bf7d642772",
-      "country": "Uruguay",
-      "source": "La Diaria",
-      "sourceType": "Analisis",
-      "topic": "Instituciones",
-      "priority": "Alta",
-      "title": "Ministerio de Ambiente dio la orden de “volver a tierra” a inspectores del buque de prospección sísmica",
-      "summary": "Ortuño explicó que se busca de esta forma cumplir con el fallo de la Justicia que dispuso la suspensión de las actividades como medida cautelar, aunque insistió en que hay “garantías” desde el punto de vista ambiental. Los inspectores del Ministerio de Ambient",
-      "url": "https://ladiaria.com.uy/politica/articulo/2026/12/ministerio-de-ambiente-dio-la-orden-de-volver-a-tierra-a-inspectores-del-buque-de-prospeccion-sismica/",
-      "publishedAt": "Wed, 16 Dec 2026 19:53:29 -0300",
-      "politicalScore": 10,
-      "eventKey": "uruguay-instituciones-uruguay-instituciones-ministerio-ambiente",
-      "firstSeenAt": "2026-12-16T23:53:01.873Z",
-      "lastSeenAt": "2026-12-16T23:53:01.873Z",
+      "eventKey": "uruguay-elecciones-uruguay-elecciones-cumbre-negocios",
+      "firstSeenAt": "2026-12-17T05:17:52.329Z",
+      "lastSeenAt": "2026-12-17T05:17:52.329Z",
       "seenCount": 1
     },
     {
@@ -329,42 +323,76 @@
       "publishedAt": "Tue, 15 Dec 2026 23:24:10 +0000",
       "politicalScore": 10,
       "eventKey": "nicaragua-instituciones-nicaragua-instituciones-exige-colombia",
-      "firstSeenAt": "2026-12-16T23:53:01.873Z",
-      "lastSeenAt": "2026-12-16T23:53:01.873Z",
+      "firstSeenAt": "2026-12-17T05:17:52.329Z",
+      "lastSeenAt": "2026-12-17T05:17:52.329Z",
       "seenCount": 1
     },
     {
-      "id": "20cf15065fff8241",
+      "id": "16b1d3090ce095d4",
       "country": "Peru",
       "source": "El Comercio",
       "sourceType": "Generalista",
-      "topic": "Seguridad",
+      "topic": "Gobernabilidad",
       "priority": "Alta",
-      "title": "Lee Jae Myung: “Para nuestro país, el Perú es un socio de especial relevancia de cara al futuro”",
-      "summary": "El presidente de Corea del Sur, Lee Jae Myung, habla en exclusiva con El Comercio sobre su visita oficial al Perú, las relaciones bilaterales y las oportunidades de cooperación en comercio, infraestructura, defensa, tecnología y seguridad.",
-      "url": "https://elcomercio.pe/politica/lee-jae-myung-para-nuestro-pais-el-peru-es-un-socio-de-especial-relevancia-de-cara-al-futuro-noticia/",
-      "publishedAt": "Wed, 16 Dec 2026 23:34:00 +0000",
+      "title": "Diputados: Comisión de Ética inicia hoy audiencia contra Heber López, detenido por manejar en estado de ebriedad",
+      "summary": "Ultima actualizacion de El Comercio.",
+      "url": "https://elcomercio.pe/politica/diputado-herber-lopez-comision-de-etica-audiencia-denuncia-de-oficio-por-presunto-estado-de-ebriedad-votacion-detalles-incidentes-noticia/",
+      "publishedAt": "Thu, 17 Dec 2026 05:01:00 +0000",
       "politicalScore": 9,
-      "eventKey": "peru-seguridad-peru-seguridad-myung-nuestro",
-      "firstSeenAt": "2026-12-16T23:53:01.873Z",
-      "lastSeenAt": "2026-12-16T23:53:01.873Z",
+      "eventKey": "peru-gobernabilidad-peru-gobernabilidad-diputados-comision",
+      "firstSeenAt": "2026-12-17T05:17:52.329Z",
+      "lastSeenAt": "2026-12-17T05:17:52.329Z",
       "seenCount": 1
     },
     {
-      "id": "9f978a1cdd759534",
-      "country": "Uruguay",
-      "source": "La Diaria",
-      "sourceType": "Analisis",
-      "topic": "Elecciones",
+      "id": "adfe118effba48db",
+      "country": "Espana",
+      "source": "El Pais",
+      "sourceType": "Generalista",
+      "topic": "Economia politica",
       "priority": "Alta",
-      "title": "Gobierno fijó suba de 7% para el salario mínimo nacional a lo largo de 2027",
-      "summary": "El incremento estará dividido en un ajuste de 3,6% en enero y otro de 3,2% en julio, con un valor final de 27.150 pesos uruguayos. El gobierno dispuso un aumento de 7% en el salario mínimo nacional para el próximo año, dividido en dos ajustes que entrarán en v",
-      "url": "https://ladiaria.com.uy/politica/articulo/2026/12/gobierno-fijo-suba-de-7-para-el-salario-minimo-nacional-a-lo-largo-de-2027/",
-      "publishedAt": "Wed, 16 Dec 2026 19:44:55 -0300",
+      "title": "La Fiscalía sopesa no pedir prisión para el exministro del Interior hasta que la sentencia de Kitchen sea firme",
+      "summary": "Anticorrupción sigue este criterio cuando las penas de forma individual no superan los siete años. En el caso de Fernández Díaz, el delito más grave es el de malversación, con cuatro años de cárcel",
+      "url": "https://elpais.com/espana/2026-12-17/la-fiscalia-sopesa-no-pedir-prision-para-el-exministro-del-interior-hasta-que-la-sentencia-de-kitchen-sea-firme.html",
+      "publishedAt": "Thu, 17 Dec 2026 04:30:01 GMT",
       "politicalScore": 9,
-      "eventKey": "uruguay-elecciones-uruguay-elecciones-gobierno-fijo",
-      "firstSeenAt": "2026-12-16T23:53:01.873Z",
-      "lastSeenAt": "2026-12-16T23:53:01.873Z",
+      "eventKey": "espana-economia-politica-espana-economia-politica-fiscalia",
+      "firstSeenAt": "2026-12-17T05:17:52.329Z",
+      "lastSeenAt": "2026-12-17T05:17:52.329Z",
+      "seenCount": 1
+    },
+    {
+      "id": "dd71751f28a569de",
+      "country": "Argentina",
+      "source": "La Nacion",
+      "sourceType": "Generalista",
+      "topic": "Economia politica",
+      "priority": "Alta",
+      "title": "Quiénes acompañaron al Gobierno y quiénes rechazaron la “Ley Malvinas”",
+      "summary": "Ultima actualizacion de La Nacion.",
+      "url": "https://www.lanacion.com.ar/politica/quienes-acompanaron-al-gobierno-y-quienes-rechazaron-la-ley-malvinas-nid17122026/",
+      "publishedAt": "Thu, 17 Dec 2026 03:44:39 +0000",
+      "politicalScore": 9,
+      "eventKey": "argentina-economia-politica-argentina-economia-politica-quienes",
+      "firstSeenAt": "2026-12-17T05:17:52.329Z",
+      "lastSeenAt": "2026-12-17T05:17:52.329Z",
+      "seenCount": 1
+    },
+    {
+      "id": "bca4c7d77bb3a36a",
+      "country": "Venezuela",
+      "source": "Efecto Cocuyo",
+      "sourceType": "Digital",
+      "topic": "Diplomacia",
+      "priority": "Alta",
+      "title": "Perkins Rocha, tras recuperar la libertad: Ni Delcy Rodríguez es presidente, ni nosotros somos delincuentes”",
+      "summary": "En su intervención, agradeció al presidente de Estados Unidos, Donald Trump, y al secretario de Estado, Marco Rubio, por haber atendido “el llamado\"",
+      "url": "https://efectococuyo.com/politica/perkins-rocha-tras-recuperar-la-libertad-ni-delcy-rodriguez-es-presidente-ni-nosotros-somos-delincuentes/",
+      "publishedAt": "Wed, 16 Dec 2026 18:25:45 +0000",
+      "politicalScore": 9,
+      "eventKey": "venezuela-diplomacia-venezuela-diplomacia-perkins-rocha",
+      "firstSeenAt": "2026-12-17T05:17:52.329Z",
+      "lastSeenAt": "2026-12-17T05:17:52.329Z",
       "seenCount": 1
     },
     {
@@ -380,59 +408,59 @@
       "publishedAt": "Wed, 16 Dec 2026 18:18:19 +0000",
       "politicalScore": 9,
       "eventKey": "cuba-elecciones-cuba-elecciones-regimen-cubano",
-      "firstSeenAt": "2026-12-16T23:53:01.873Z",
-      "lastSeenAt": "2026-12-16T23:53:01.873Z",
+      "firstSeenAt": "2026-12-17T05:17:52.329Z",
+      "lastSeenAt": "2026-12-17T05:17:52.329Z",
       "seenCount": 1
     },
     {
-      "id": "2cc536c449254a01",
-      "country": "Colombia",
-      "source": "La Silla Vacia",
-      "sourceType": "Analisis",
-      "topic": "Economia politica",
+      "id": "b9024024d235dae3",
+      "country": "Espana",
+      "source": "El Pais",
+      "sourceType": "Generalista",
+      "topic": "Gobernabilidad",
       "priority": "Alta",
-      "title": "Ley de rescate: cae el recaudo del impuesto al carbono y la plata para el ambiente",
-      "summary": "Álvaro Uribe dijo que el gobierno avaló la propuesta del Centro Democrático de reducir el aumento del impuesto al carbono. The post Ley de rescate: cae el recaudo del impuesto al carbono y la plata para el ambiente appeared first on La Silla Vacía .",
-      "url": "https://www.lasillavacia.com/silla-amazonia/amazonia-en-breve/ley-de-rescate-cae-el-recaudo-del-impuesto-al-carbono-y-la-plata-para-el-ambiente/",
-      "publishedAt": "Wed, 16 Dec 2026 22:23:30 +0000",
+      "title": "Joaquín Almunia: “La fecha del congreso debe ser la mejor para el PSOE, no para un dirigente municipal o autonómico”",
+      "summary": "El exministro defiende los proyectos y propuestas aprobadas por el Gobierno de coalición en sus más de ocho años de ejercicio y ve “impensable” que el PP se una a “quienes quieren destruir Europa desde dentro”",
+      "url": "https://elpais.com/espana/elecciones-generales/2026-12-17/joaquin-almunia-sanchez-ha-hecho-politicas-con-los-principios-y-valores-que-tuvimos-en-los-ochenta-y-noventa.html",
+      "publishedAt": "Thu, 17 Dec 2026 04:30:01 GMT",
       "politicalScore": 8,
-      "eventKey": "colombia-economia-politica-colombia-economia-politica-rescate",
-      "firstSeenAt": "2026-12-16T23:53:01.873Z",
-      "lastSeenAt": "2026-12-16T23:53:01.873Z",
+      "eventKey": "espana-gobernabilidad-espana-gobernabilidad-joaquin-almunia",
+      "firstSeenAt": "2026-12-17T05:17:52.329Z",
+      "lastSeenAt": "2026-12-17T05:17:52.329Z",
       "seenCount": 1
     },
     {
-      "id": "f34e951218a98b3e",
+      "id": "10628a892edeb976",
       "country": "Argentina",
       "source": "La Nacion",
       "sourceType": "Generalista",
       "topic": "Economia politica",
       "priority": "Alta",
-      "title": "Fuerte cruce entre diputados del kirchnerismo y Martín Menem en un homenaje: “Están exigiendo lo que no son capaces de dar”",
-      "summary": "La legisladora Adriana Serquis intentó realizar un homenaje a Roberto Salvarezza mientras había gritos y distracciones; cuando pidió silencio, Menem retrucó",
-      "url": "https://www.lanacion.com.ar/politica/fuerte-cruce-entre-diputados-del-kirchnerismo-y-martin-menem-en-un-homenaje-estan-exigiendo-lo-que-nid16122026/",
-      "publishedAt": "Wed, 16 Dec 2026 21:17:41 +0000",
+      "title": "El diputado Aldo Leiva rompió una bandera británica en el debate por la ley Malvinas: “Es para la criminal Thatcher”",
+      "summary": "“Ese gesto es en defensa de nuestra soberanía”, vitoreó el legislador chaqueño de Unión por la Patria (UxP); el momento",
+      "url": "https://www.lanacion.com.ar/politica/el-diputado-aldo-leiva-rompio-una-bandera-britanica-en-el-debate-por-la-ley-malvinas-es-para-la-nid17122026/",
+      "publishedAt": "Thu, 17 Dec 2026 04:01:18 +0000",
       "politicalScore": 8,
-      "eventKey": "argentina-economia-politica-argentina-economia-politica-fuerte",
-      "firstSeenAt": "2026-12-16T23:53:01.873Z",
-      "lastSeenAt": "2026-12-16T23:53:01.873Z",
+      "eventKey": "argentina-economia-politica-argentina-economia-politica-diputado",
+      "firstSeenAt": "2026-12-17T05:17:52.329Z",
+      "lastSeenAt": "2026-12-17T05:17:52.329Z",
       "seenCount": 1
     },
     {
-      "id": "520b659347732b88",
-      "country": "Espana",
-      "source": "El Pais",
-      "sourceType": "Generalista",
-      "topic": "Instituciones",
+      "id": "cccb28445547c097",
+      "country": "Colombia",
+      "source": "La Silla Vacia",
+      "sourceType": "Analisis",
+      "topic": "Economia politica",
       "priority": "Alta",
-      "title": "Rajoy, tras la sentencia del ‘caso Kitchen’: “Respeto las decisiones de los tribunales, me parezcan bien o mal”",
-      "summary": "El expresidente del Gobierno apoyó a su cúpula de Interior en su declaración como testigo en el juicio de la Audiencia Nacional",
-      "url": "https://elpais.com/espana/2026-12-16/rajoy-tras-la-sentencia-del-caso-kitchen-respeto-las-decisiones-de-los-tribunales-me-parezcan-bien-o-mal.html",
-      "publishedAt": "Wed, 16 Dec 2026 12:52:40 GMT",
-      "politicalScore": 8,
-      "eventKey": "espana-instituciones-espana-instituciones-rajoy-sentencia",
-      "firstSeenAt": "2026-12-16T23:53:01.873Z",
-      "lastSeenAt": "2026-12-16T23:53:01.873Z",
+      "title": "La Reforma Tributaria y el mercado de carbono: Implicaciones e impactos",
+      "summary": "El proyecto de Ley 477 de 2026 denominada Ley de Rescate Económico en uno de sus apartados establece la posibilidad de que las empresas compensen hasta el 100% del impuesto al carbono mediante el mecanismo de la no causación. El contar con este mecanismo permi",
+      "url": "https://www.lasillavacia.com/red-de-expertos/red-verde/la-reforma-tributaria-y-el-mercado-de-carbono-implicaciones-e-impactos/",
+      "publishedAt": "Thu, 17 Dec 2026 00:26:26 +0000",
+      "politicalScore": 7,
+      "eventKey": "colombia-economia-politica-colombia-economia-politica-reforma",
+      "firstSeenAt": "2026-12-17T05:17:52.329Z",
+      "lastSeenAt": "2026-12-17T05:17:52.329Z",
       "seenCount": 1
     },
     {
@@ -448,25 +476,25 @@
       "publishedAt": "Wed, 16 Dec 2026 23:10:27 +0000",
       "politicalScore": 7,
       "eventKey": "argentina-economia-politica-argentina-economia-politica-juego",
-      "firstSeenAt": "2026-12-16T23:53:01.873Z",
-      "lastSeenAt": "2026-12-16T23:53:01.873Z",
+      "firstSeenAt": "2026-12-17T05:17:52.329Z",
+      "lastSeenAt": "2026-12-17T05:17:52.329Z",
       "seenCount": 1
     },
     {
-      "id": "f0affdefd34a6259",
-      "country": "Espana",
-      "source": "El Pais",
-      "sourceType": "Generalista",
-      "topic": "Instituciones",
+      "id": "bfd68efb42fe5505",
+      "country": "Venezuela",
+      "source": "Efecto Cocuyo",
+      "sourceType": "Digital",
+      "topic": "Elecciones",
       "priority": "Alta",
-      "title": "El PSOE pedirá la inmediata entrada en prisión del exministro Fernández Díaz y su ‘número dos’ por la Kitchen",
-      "summary": "El tribunal que juzgó a la cúpula de Interior del Gobierno de Mariano Rajoy deberá resolver la petición de los socialistas, que ejercen la acusación popular en la causa",
-      "url": "https://elpais.com/espana/2026-12-16/el-psoe-pedira-la-inmediata-entrada-en-prision-del-exministro-fernandez-diaz-y-su-numero-dos-por-la-kitchen.html",
-      "publishedAt": "Wed, 16 Dec 2026 14:41:17 GMT",
+      "title": "Rubio insiste: Sin instituciones creíbles no hay elecciones en Venezuela",
+      "summary": "La transición según Washington es primero el TSJ y el CNE, después la vacancia",
+      "url": "https://efectococuyo.com/internacionales/rubio-insiste-sin-instituciones-creibles-no-hay-elecciones-en-venezuela/",
+      "publishedAt": "Wed, 16 Dec 2026 20:33:53 +0000",
       "politicalScore": 7,
-      "eventKey": "espana-instituciones-espana-instituciones-psoe-pedira",
-      "firstSeenAt": "2026-12-16T23:53:01.873Z",
-      "lastSeenAt": "2026-12-16T23:53:01.873Z",
+      "eventKey": "venezuela-elecciones-venezuela-elecciones-rubio-insiste",
+      "firstSeenAt": "2026-12-17T05:17:52.329Z",
+      "lastSeenAt": "2026-12-17T05:17:52.329Z",
       "seenCount": 1
     },
     {
@@ -482,8 +510,8 @@
       "publishedAt": "Wed, 16 Dec 2026 10:00:28 +0100",
       "politicalScore": 7,
       "eventKey": "espana-economia-politica-espana-economia-politica-fiscalia",
-      "firstSeenAt": "2026-12-16T23:53:01.873Z",
-      "lastSeenAt": "2026-12-16T23:53:01.873Z",
+      "firstSeenAt": "2026-12-17T05:17:52.329Z",
+      "lastSeenAt": "2026-12-17T05:17:52.329Z",
       "seenCount": 1
     },
     {
@@ -499,8 +527,8 @@
       "publishedAt": "Sun, 13 Dec 2026 14:47:42 +0000",
       "politicalScore": 7,
       "eventKey": "chile-instituciones-chile-instituciones-noviembre-estado",
-      "firstSeenAt": "2026-12-16T23:53:01.873Z",
-      "lastSeenAt": "2026-12-16T23:53:01.873Z",
+      "firstSeenAt": "2026-12-17T05:17:52.329Z",
+      "lastSeenAt": "2026-12-17T05:17:52.329Z",
       "seenCount": 1
     },
     {
@@ -516,8 +544,59 @@
       "publishedAt": "Wed, 16 Dec 2026 21:08:06 +0100",
       "politicalScore": 6,
       "eventKey": "espana-gobernabilidad-espana-gobernabilidad-rajoy-testigo",
-      "firstSeenAt": "2026-12-16T23:53:01.873Z",
-      "lastSeenAt": "2026-12-16T23:53:01.873Z",
+      "firstSeenAt": "2026-12-17T05:17:52.329Z",
+      "lastSeenAt": "2026-12-17T05:17:52.329Z",
+      "seenCount": 1
+    },
+    {
+      "id": "b67be13e738df11c",
+      "country": "Colombia",
+      "source": "La Silla Vacia",
+      "sourceType": "Analisis",
+      "topic": "Gobernabilidad",
+      "priority": "Alta",
+      "title": "Gobierno De la Espriella no ha logrado atajar el riesgo de apagón",
+      "summary": "El fenómeno del Niño más fuerte en medio siglo encuentra a un sistema de energía en crisis. Medidas como la reducción del voltaje no han disipado el riesgo de racionamiento. The post Gobierno De la Espriella no ha logrado atajar el riesgo de apagón appeared fi",
+      "url": "https://www.lasillavacia.com/silla-nacional/gobierno-de-la-espriella-no-ha-logrado-atajar-el-riesgo-de-apagon/",
+      "publishedAt": "Thu, 17 Dec 2026 05:01:00 +0000",
+      "politicalScore": 5,
+      "eventKey": "colombia-gobernabilidad-colombia-gobernabilidad-gobierno-espriella",
+      "firstSeenAt": "2026-12-17T05:17:52.329Z",
+      "lastSeenAt": "2026-12-17T05:17:52.329Z",
+      "seenCount": 1
+    },
+    {
+      "id": "64582ce71251655c",
+      "country": "Colombia",
+      "source": "La Silla Vacia",
+      "sourceType": "Analisis",
+      "topic": "Gobernabilidad",
+      "priority": "Media",
+      "title": "Duerma informado con las movidas de este 16 de diciembre de 2026",
+      "summary": "El Congreso se va a extras, De la Espriella anuncia un acuerdo comercial con Estados Unidos y el Pacto ya tiene fecha para su congreso. The post Duerma informado con las movidas de este 16 de diciembre de 2026 appeared first on La Silla Vacía .",
+      "url": "https://www.lasillavacia.com/en-vivo/duerma-informado-con-las-movidas-de-este-16-de-diciembre-de-2026/",
+      "publishedAt": "Thu, 17 Dec 2026 00:20:08 +0000",
+      "politicalScore": 6,
+      "eventKey": "colombia-gobernabilidad-colombia-gobernabilidad-duerma-informado",
+      "firstSeenAt": "2026-12-17T05:17:52.329Z",
+      "lastSeenAt": "2026-12-17T05:17:52.329Z",
+      "seenCount": 1
+    },
+    {
+      "id": "28867f827127274a",
+      "country": "Argentina",
+      "source": "La Nacion",
+      "sourceType": "Generalista",
+      "topic": "Economia politica",
+      "priority": "Media",
+      "title": "El diputado libertario Agustín Romo reaccionó con insultos y descalificaciones a un reclamo de Leila Gianni",
+      "summary": "La exmilitante de LLA le reprochó al legislador bonaerense haber interrumpido el contacto con ella y provocó un fuerte cruce en X",
+      "url": "https://www.lanacion.com.ar/politica/el-diputado-libertario-agustin-romo-reacciono-con-insultos-y-descalificaciones-a-un-reclamo-de-leila-nid16122026/",
+      "publishedAt": "Thu, 17 Dec 2026 00:02:34 +0000",
+      "politicalScore": 6,
+      "eventKey": "argentina-economia-politica-argentina-economia-politica-diputado",
+      "firstSeenAt": "2026-12-17T05:17:52.329Z",
+      "lastSeenAt": "2026-12-17T05:17:52.329Z",
       "seenCount": 1
     },
     {
@@ -533,76 +612,8 @@
       "publishedAt": "Wed, 16 Dec 2026 22:41:44 +0000",
       "politicalScore": 6,
       "eventKey": "argentina-instituciones-argentina-instituciones-allanan-domicilio",
-      "firstSeenAt": "2026-12-16T23:53:01.873Z",
-      "lastSeenAt": "2026-12-16T23:53:01.873Z",
-      "seenCount": 1
-    },
-    {
-      "id": "64cdae334a4058e1",
-      "country": "Uruguay",
-      "source": "La Diaria",
-      "sourceType": "Analisis",
-      "topic": "Elecciones",
-      "priority": "Media",
-      "title": "Ancap apelará la sentencia judicial que dispone la suspensión cautelar de las prospecciones sísmicas",
-      "summary": "En un comunicado, desde el ente estatal aseguraron tener “plena confianza en la solidez de los argumentos jurídicos y técnicos que sustentan su actuación y en la legitimidad de los procedimientos desarrollados”. La empresa estatal de combustibles Ancap anunció",
-      "url": "https://ladiaria.com.uy/politica/articulo/2026/12/ancap-apelara-la-sentencia-judicial-que-dispone-la-suspension-cautelar-de-las-prospecciones-sismicas/",
-      "publishedAt": "Wed, 16 Dec 2026 18:55:29 -0300",
-      "politicalScore": 6,
-      "eventKey": "uruguay-elecciones-uruguay-elecciones-ancap-apelara",
-      "firstSeenAt": "2026-12-16T23:53:01.873Z",
-      "lastSeenAt": "2026-12-16T23:53:01.873Z",
-      "seenCount": 1
-    },
-    {
-      "id": "45795ad79d1f75e7",
-      "country": "Uruguay",
-      "source": "La Diaria",
-      "sourceType": "Analisis",
-      "topic": "Elecciones",
-      "priority": "Media",
-      "title": "Legisladores del FA, PN y PC presentaron un proyecto para modificar aspectos del proceso de adopciones de niños y adolescentes",
-      "summary": "La iniciativa crea licencias especiales para asistir a instancias de vinculación, una comisión honoraria independiente del INAU que analice resoluciones de no idoneidad, y define los “vínculos significativos”. Un grupo de legisladores del Frente Amplio (FA), e",
-      "url": "https://ladiaria.com.uy/politica/articulo/2026/12/legisladores-del-fa-pn-y-pc-presentaron-un-proyecto-para-modificar-aspectos-del-proceso-de-adopciones-de-ninos-y-adolescentes/",
-      "publishedAt": "Wed, 16 Dec 2026 18:28:06 -0300",
-      "politicalScore": 6,
-      "eventKey": "uruguay-elecciones-uruguay-elecciones-legisladores-presentaron",
-      "firstSeenAt": "2026-12-16T23:53:01.873Z",
-      "lastSeenAt": "2026-12-16T23:53:01.873Z",
-      "seenCount": 1
-    },
-    {
-      "id": "ad0717102c7fa95d",
-      "country": "Colombia",
-      "source": "La Silla Vacia",
-      "sourceType": "Analisis",
-      "topic": "Gobernabilidad",
-      "priority": "Media",
-      "title": "Congreso de EE.UU. pide cuentas por torturas a colombianos en Ecuador",
-      "summary": "Siete demócratas piden a Pete Hegseth explicar el papel de tropas estadounidenses en una operación denunciada por torturas a colombianos. The post Congreso de EE.UU. pide cuentas por torturas a colombianos en Ecuador appeared first on La Silla Vacía .",
-      "url": "https://www.lasillavacia.com/en-vivo/congreso-de-ee-uu-pide-cuentas-por-torturas-a-colombianos-en-ecuador/",
-      "publishedAt": "Wed, 16 Dec 2026 21:27:48 +0000",
-      "politicalScore": 6,
-      "eventKey": "colombia-gobernabilidad-colombia-gobernabilidad-congreso-pide",
-      "firstSeenAt": "2026-12-16T23:53:01.873Z",
-      "lastSeenAt": "2026-12-16T23:53:01.873Z",
-      "seenCount": 1
-    },
-    {
-      "id": "e08671a25eec807d",
-      "country": "Argentina",
-      "source": "La Nacion",
-      "sourceType": "Generalista",
-      "topic": "Economia politica",
-      "priority": "Media",
-      "title": "El sindicato de empleados del juego marchó contra la ley de ludopatía bonaerense y advirtió que generará despidos",
-      "summary": "El gremio Aleara protestó por el incremento impositivo que incluye la norma contra las apuestas que aprobó la Legislatura provincial; el titular de Loterías y Casinos recibió a una comitiva",
-      "url": "https://www.lanacion.com.ar/politica/el-sindicato-de-empleados-del-juego-marcho-contra-la-ley-de-ludopatia-bonaerense-y-advirtio-que-nid16122026/",
-      "publishedAt": "Wed, 16 Dec 2026 21:09:46 +0000",
-      "politicalScore": 6,
-      "eventKey": "argentina-economia-politica-argentina-economia-politica-sindicato",
-      "firstSeenAt": "2026-12-16T23:53:01.873Z",
-      "lastSeenAt": "2026-12-16T23:53:01.873Z",
+      "firstSeenAt": "2026-12-17T05:17:52.329Z",
+      "lastSeenAt": "2026-12-17T05:17:52.329Z",
       "seenCount": 1
     },
     {
@@ -618,8 +629,8 @@
       "publishedAt": "Wed, 16 Dec 2026 17:50:25 +0000",
       "politicalScore": 6,
       "eventKey": "chile-probidad-chile-probidad-declaracion-agencia",
-      "firstSeenAt": "2026-12-16T23:53:01.873Z",
-      "lastSeenAt": "2026-12-16T23:53:01.873Z",
+      "firstSeenAt": "2026-12-17T05:17:52.329Z",
+      "lastSeenAt": "2026-12-17T05:17:52.329Z",
       "seenCount": 1
     },
     {
@@ -635,8 +646,8 @@
       "publishedAt": "Wed, 16 Dec 2026 16:00:00 +0000",
       "politicalScore": 6,
       "eventKey": "nicaragua-instituciones-nicaragua-instituciones-dengue-avanza",
-      "firstSeenAt": "2026-12-16T23:53:01.873Z",
-      "lastSeenAt": "2026-12-16T23:53:01.873Z",
+      "firstSeenAt": "2026-12-17T05:17:52.329Z",
+      "lastSeenAt": "2026-12-17T05:17:52.329Z",
       "seenCount": 1
     },
     {
@@ -652,8 +663,8 @@
       "publishedAt": "Tue, 15 Dec 2026 23:20:00 +0000",
       "politicalScore": 6,
       "eventKey": "nicaragua-diplomacia-nicaragua-diplomacia-colombia-aclara",
-      "firstSeenAt": "2026-12-16T23:53:01.873Z",
-      "lastSeenAt": "2026-12-16T23:53:01.873Z",
+      "firstSeenAt": "2026-12-17T05:17:52.329Z",
+      "lastSeenAt": "2026-12-17T05:17:52.329Z",
       "seenCount": 1
     },
     {
@@ -669,8 +680,8 @@
       "publishedAt": "Tue, 15 Dec 2026 01:49:57 +0000",
       "politicalScore": 6,
       "eventKey": "nicaragua-diplomacia-nicaragua-diplomacia-colombia-rompe",
-      "firstSeenAt": "2026-12-16T23:53:01.873Z",
-      "lastSeenAt": "2026-12-16T23:53:01.873Z",
+      "firstSeenAt": "2026-12-17T05:17:52.329Z",
+      "lastSeenAt": "2026-12-17T05:17:52.329Z",
       "seenCount": 1
     },
     {
@@ -686,8 +697,25 @@
       "publishedAt": "Mon, 14 Dec 2026 21:09:02 +0000",
       "politicalScore": 6,
       "eventKey": "nicaragua-instituciones-nicaragua-instituciones-rusia-confirma",
-      "firstSeenAt": "2026-12-16T23:53:01.873Z",
-      "lastSeenAt": "2026-12-16T23:53:01.873Z",
+      "firstSeenAt": "2026-12-17T05:17:52.329Z",
+      "lastSeenAt": "2026-12-17T05:17:52.329Z",
+      "seenCount": 1
+    },
+    {
+      "id": "08af0958253690f3",
+      "country": "Espana",
+      "source": "El Pais",
+      "sourceType": "Generalista",
+      "topic": "Gobernabilidad",
+      "priority": "Media",
+      "title": "Feijóo perfila a Marta Varela y a Alma Ezcurra para La Moncloa y busca ministros entre gestores del PP",
+      "summary": "El líder del PP sopesa opciones en función de si Vox se incorpora al Gobierno y entre veteranos con experiencia de gestión. Sobresalen figuras como Francisco Conde, Alberto Nadal, Íñigo de la Serna y Jaime Pérez Renovales",
+      "url": "https://elpais.com/espana/2026-12-17/feijoo-perfila-a-marta-varela-y-a-alma-ezcurra-para-la-moncloa-y-busca-ministros-entre-gestores-del-pp.html",
+      "publishedAt": "Thu, 17 Dec 2026 04:30:01 GMT",
+      "politicalScore": 5,
+      "eventKey": "espana-gobernabilidad-espana-gobernabilidad-feijoo-perfila",
+      "firstSeenAt": "2026-12-17T05:17:52.329Z",
+      "lastSeenAt": "2026-12-17T05:17:52.329Z",
       "seenCount": 1
     },
     {
@@ -703,8 +731,8 @@
       "publishedAt": "Wed, 16 Dec 2026 23:06:27 +0000",
       "politicalScore": 5,
       "eventKey": "colombia-gobernabilidad-colombia-gobernabilidad-mintrabajo-propuso",
-      "firstSeenAt": "2026-12-16T23:53:01.873Z",
-      "lastSeenAt": "2026-12-16T23:53:01.873Z",
+      "firstSeenAt": "2026-12-17T05:17:52.329Z",
+      "lastSeenAt": "2026-12-17T05:17:52.329Z",
       "seenCount": 1
     },
     {
@@ -720,42 +748,25 @@
       "publishedAt": "Wed, 16 Dec 2026 22:35:00 +0000",
       "politicalScore": 5,
       "eventKey": "colombia-gobernabilidad-colombia-gobernabilidad-lista-resolucion",
-      "firstSeenAt": "2026-12-16T23:53:01.873Z",
-      "lastSeenAt": "2026-12-16T23:53:01.873Z",
+      "firstSeenAt": "2026-12-17T05:17:52.329Z",
+      "lastSeenAt": "2026-12-17T05:17:52.329Z",
       "seenCount": 1
     },
     {
-      "id": "5f71d98802019aa0",
-      "country": "Colombia",
-      "source": "La Silla Vacia",
-      "sourceType": "Analisis",
-      "topic": "Gobernabilidad",
+      "id": "16671d1fcc6e1d5f",
+      "country": "Venezuela",
+      "source": "Efecto Cocuyo",
+      "sourceType": "Digital",
+      "topic": "Diplomacia",
       "priority": "Media",
-      "title": "Capturan a Yahir Acuña por presuntas irregularidades en contratos",
-      "summary": "El caso volvió a sonar durante una gira regional, cuando el presidente Abelardo de la Espriella le hizo un reclamo público. The post Capturan a Yahir Acuña por presuntas irregularidades en contratos appeared first on La Silla Vacía .",
-      "url": "https://www.lasillavacia.com/en-vivo/capturan-a-yahir-acuna-por-presuntas-irregularidades-en-contratos-con-bomberos/",
-      "publishedAt": "Wed, 16 Dec 2026 21:08:40 +0000",
+      "title": "Pedro Infante deja la Asamblea Nacional y pasa a la Jefatura del Distrito Capital",
+      "summary": "Delcy Rodríguez destituye del cargo a Nahum Fernández y lo pasa a nuevo despacho adscrito a la Presidencia",
+      "url": "https://efectococuyo.com/politica/pedro-infante-deja-la-asamblea-nacional-y-pasa-a-la-jefatura-del-distrito-capital/",
+      "publishedAt": "Wed, 16 Dec 2026 21:25:46 +0000",
       "politicalScore": 5,
-      "eventKey": "colombia-gobernabilidad-colombia-gobernabilidad-capturan-yahir",
-      "firstSeenAt": "2026-12-16T23:53:01.873Z",
-      "lastSeenAt": "2026-12-16T23:53:01.873Z",
-      "seenCount": 1
-    },
-    {
-      "id": "5b433e78ff11d119",
-      "country": "Argentina",
-      "source": "La Nacion",
-      "sourceType": "Generalista",
-      "topic": "Economia politica",
-      "priority": "Media",
-      "title": "Llaryora lanzó un plan de reparación para los jubilados e insistió en que la Nación le adeuda a Córdoba $1,3 billones",
-      "summary": "El gobernador mediterráneo también adelantó el pago de aguinaldo a los estatales y pasivos",
-      "url": "https://www.lanacion.com.ar/politica/llaryora-lanzo-un-plan-de-reparacion-para-los-jubilados-e-insistio-en-que-la-nacion-le-adeuda-a-nid16122026/",
-      "publishedAt": "Wed, 16 Dec 2026 20:57:34 +0000",
-      "politicalScore": 5,
-      "eventKey": "argentina-economia-politica-argentina-economia-politica-llaryora",
-      "firstSeenAt": "2026-12-16T23:53:01.873Z",
-      "lastSeenAt": "2026-12-16T23:53:01.873Z",
+      "eventKey": "venezuela-diplomacia-venezuela-diplomacia-pedro-infante",
+      "firstSeenAt": "2026-12-17T05:17:52.329Z",
+      "lastSeenAt": "2026-12-17T05:17:52.329Z",
       "seenCount": 1
     },
     {
@@ -771,8 +782,8 @@
       "publishedAt": "Wed, 16 Dec 2026 01:17:58 +0000",
       "politicalScore": 5,
       "eventKey": "nicaragua-instituciones-nicaragua-instituciones-venezuela-comienzan",
-      "firstSeenAt": "2026-12-16T23:53:01.873Z",
-      "lastSeenAt": "2026-12-16T23:53:01.873Z",
+      "firstSeenAt": "2026-12-17T05:17:52.329Z",
+      "lastSeenAt": "2026-12-17T05:17:52.329Z",
       "seenCount": 1
     },
     {
@@ -788,25 +799,42 @@
       "publishedAt": "Tue, 15 Dec 2026 23:33:05 +0000",
       "politicalScore": 5,
       "eventKey": "chile-economia-politica-chile-economia-politica-comision",
-      "firstSeenAt": "2026-12-16T23:53:01.873Z",
-      "lastSeenAt": "2026-12-16T23:53:01.873Z",
+      "firstSeenAt": "2026-12-17T05:17:52.329Z",
+      "lastSeenAt": "2026-12-17T05:17:52.329Z",
       "seenCount": 1
     },
     {
-      "id": "8cd322212c1ed3d5",
+      "id": "778ab031a4e98f65",
       "country": "Peru",
       "source": "El Comercio",
       "sourceType": "Generalista",
-      "topic": "Instituciones",
+      "topic": "Gobernabilidad",
       "priority": "Media",
-      "title": "Perkins Rocha: Exmagistrado indultado en Venezuela aboga por una comisión de la verdad para documentar represión",
-      "summary": "Presos políticos indultados de Venezuela exigieron la renovación del Tribunal Supremo de Justicia y esperan que en un futuro se establezca una comisión para documentar casos de represión en el país, dijo este miércoles el exmagistrado Perkins Rocha.",
-      "url": "https://elcomercio.pe/mundo/venezuela/perkins-rocha-exmagistrado-indultado-en-venezuela-aboga-por-una-comision-de-la-verdad-para-documentar-represion-delcy-rodriguez-ultimas-noticia/",
-      "publishedAt": "Wed, 16 Dec 2026 23:13:01 +0000",
+      "title": "Heber López acepta pena suspendida de cinco meses por manejar ebrio, según acuerdo de terminación anticipada",
+      "summary": "Ultima actualizacion de El Comercio.",
+      "url": "https://elcomercio.pe/politica/heber-lopez-acepta-pena-suspendida-de-cinco-meses-por-manejar-ebrio-segun-acuerdo-de-terminacion-anticipada-noticia/",
+      "publishedAt": "Thu, 17 Dec 2026 05:01:00 +0000",
       "politicalScore": 4,
-      "eventKey": "peru-instituciones-peru-instituciones-perkins-rocha",
-      "firstSeenAt": "2026-12-16T23:53:01.873Z",
-      "lastSeenAt": "2026-12-16T23:53:01.873Z",
+      "eventKey": "peru-gobernabilidad-peru-gobernabilidad-heber-lopez",
+      "firstSeenAt": "2026-12-17T05:17:52.329Z",
+      "lastSeenAt": "2026-12-17T05:17:52.329Z",
+      "seenCount": 1
+    },
+    {
+      "id": "d4b4c5bfa77a693a",
+      "country": "Espana",
+      "source": "El Pais",
+      "sourceType": "Generalista",
+      "topic": "Economia politica",
+      "priority": "Media",
+      "title": "Buxadé, el ‘ministrable’ al que la Fiscalía Europea puede dejar en la cuneta",
+      "summary": "Su solidez intelectual y el apoyo del lobby catalán le permitieron escalar en Vox pese a no ser fundador",
+      "url": "https://elpais.com/espana/2026-12-17/buxade-el-ministrable-al-que-la-fiscalia-europea-puede-dejar-en-la-cuneta.html",
+      "publishedAt": "Thu, 17 Dec 2026 04:30:01 GMT",
+      "politicalScore": 4,
+      "eventKey": "espana-economia-politica-espana-economia-politica-buxade",
+      "firstSeenAt": "2026-12-17T05:17:52.329Z",
+      "lastSeenAt": "2026-12-17T05:17:52.329Z",
       "seenCount": 1
     },
     {
@@ -822,25 +850,25 @@
       "publishedAt": "Wed, 16 Dec 2026 22:51:33 +0000",
       "politicalScore": 4,
       "eventKey": "argentina-economia-politica-argentina-economia-politica-quedo",
-      "firstSeenAt": "2026-12-16T23:53:01.873Z",
-      "lastSeenAt": "2026-12-16T23:53:01.873Z",
+      "firstSeenAt": "2026-12-17T05:17:52.329Z",
+      "lastSeenAt": "2026-12-17T05:17:52.329Z",
       "seenCount": 1
     },
     {
-      "id": "ae32e6658aea2c1c",
-      "country": "Colombia",
-      "source": "La Silla Vacia",
-      "sourceType": "Analisis",
-      "topic": "Elecciones",
+      "id": "f8505460d2f1d305",
+      "country": "Venezuela",
+      "source": "Efecto Cocuyo",
+      "sourceType": "Digital",
+      "topic": "Diplomacia",
       "priority": "Media",
-      "title": "CNE archiva investigación contra Cifras y Conceptos por encuesta tras veda",
-      "summary": "El proceso duró más de seis meses, pese a que la Corte Constitucional tumbó la norma que sustentaba la investigación. The post CNE archiva investigación contra Cifras y Conceptos por encuesta tras veda appeared first on La Silla Vacía .",
-      "url": "https://www.lasillavacia.com/en-vivo/cne-archiva-investigacion-contra-cifras-y-conceptos-por-encuesta-tras-veda/",
-      "publishedAt": "Wed, 16 Dec 2026 19:55:52 +0000",
+      "title": "AN aprueba 324 artículos de la reforma del Código Orgánico Tributario y difiere discusión",
+      "summary": "El Parlamento realizó su primera sesión extraordinaria del segundo periodo 2026 para discutir los cambios al COT",
+      "url": "https://efectococuyo.com/economia/an-aprueba-324-articulos-de-la-reforma-del-codigo-organico-tributario-y-difiere-discusion/",
+      "publishedAt": "Wed, 16 Dec 2026 19:23:59 +0000",
       "politicalScore": 4,
-      "eventKey": "colombia-elecciones-colombia-elecciones-archiva-investigacion",
-      "firstSeenAt": "2026-12-16T23:53:01.873Z",
-      "lastSeenAt": "2026-12-16T23:53:01.873Z",
+      "eventKey": "venezuela-diplomacia-venezuela-diplomacia-aprueba-articulos",
+      "firstSeenAt": "2026-12-17T05:17:52.329Z",
+      "lastSeenAt": "2026-12-17T05:17:52.329Z",
       "seenCount": 1
     },
     {
@@ -856,8 +884,8 @@
       "publishedAt": "Wed, 16 Dec 2026 17:10:56 +0100",
       "politicalScore": 4,
       "eventKey": "espana-gobernabilidad-espana-gobernabilidad-frente-amplio",
-      "firstSeenAt": "2026-12-16T23:53:01.873Z",
-      "lastSeenAt": "2026-12-16T23:53:01.873Z",
+      "firstSeenAt": "2026-12-17T05:17:52.329Z",
+      "lastSeenAt": "2026-12-17T05:17:52.329Z",
       "seenCount": 1
     },
     {
@@ -873,8 +901,8 @@
       "publishedAt": "Wed, 16 Dec 2026 07:10:00 +0000",
       "politicalScore": 4,
       "eventKey": "nicaragua-instituciones-nicaragua-instituciones-teologia-liberacion",
-      "firstSeenAt": "2026-12-16T23:53:01.873Z",
-      "lastSeenAt": "2026-12-16T23:53:01.873Z",
+      "firstSeenAt": "2026-12-17T05:17:52.329Z",
+      "lastSeenAt": "2026-12-17T05:17:52.329Z",
       "seenCount": 1
     },
     {
@@ -890,8 +918,8 @@
       "publishedAt": "Tue, 15 Dec 2026 22:16:08 +0000",
       "politicalScore": 4,
       "eventKey": "cuba-seguridad-cuba-seguridad-masones-denuncian",
-      "firstSeenAt": "2026-12-16T23:53:01.873Z",
-      "lastSeenAt": "2026-12-16T23:53:01.873Z",
+      "firstSeenAt": "2026-12-17T05:17:52.329Z",
+      "lastSeenAt": "2026-12-17T05:17:52.329Z",
       "seenCount": 1
     },
     {
@@ -907,8 +935,8 @@
       "publishedAt": "Tue, 15 Dec 2026 07:10:00 +0000",
       "politicalScore": 4,
       "eventKey": "nicaragua-instituciones-nicaragua-instituciones-costa-rica",
-      "firstSeenAt": "2026-12-16T23:53:01.873Z",
-      "lastSeenAt": "2026-12-16T23:53:01.873Z",
+      "firstSeenAt": "2026-12-17T05:17:52.329Z",
+      "lastSeenAt": "2026-12-17T05:17:52.329Z",
       "seenCount": 1
     },
     {
@@ -924,8 +952,8 @@
       "publishedAt": "Tue, 15 Dec 2026 00:20:08 +0000",
       "politicalScore": 4,
       "eventKey": "chile-probidad-chile-probidad-detienen-integrantes",
-      "firstSeenAt": "2026-12-16T23:53:01.873Z",
-      "lastSeenAt": "2026-12-16T23:53:01.873Z",
+      "firstSeenAt": "2026-12-17T05:17:52.329Z",
+      "lastSeenAt": "2026-12-17T05:17:52.329Z",
       "seenCount": 1
     },
     {
@@ -941,8 +969,42 @@
       "publishedAt": "Thu, 26 Nov 2026 23:22:30 GMT",
       "politicalScore": 4,
       "eventKey": "espana-gobernabilidad-espana-gobernabilidad-debate-vicepresidentes",
-      "firstSeenAt": "2026-12-16T23:53:01.873Z",
-      "lastSeenAt": "2026-12-16T23:53:01.873Z",
+      "firstSeenAt": "2026-12-17T05:17:52.329Z",
+      "lastSeenAt": "2026-12-17T05:17:52.329Z",
+      "seenCount": 1
+    },
+    {
+      "id": "65361aaa91167ee7",
+      "country": "Uruguay",
+      "source": "La Diaria",
+      "sourceType": "Analisis",
+      "topic": "Elecciones",
+      "priority": "Media",
+      "title": "Tarea de evaluación: dé diez razones por las que los APE no logran su propósito (del todo)",
+      "summary": "Los acompañamientos pedagógicos específicos (APE) son instancias de apoyo y evaluación destinadas a estudiantes que no lograron acreditar determinadas asignaturas al finalizar los cursos. En términos sencillos, los APE consisten en dos semanas de nivelación y ",
+      "url": "https://ladiaria.com.uy/opinion/articulo/2026/12/tarea-de-evaluacion-de-diez-razones-por-las-que-los-ape-no-logran-su-proposito-del-todo/",
+      "publishedAt": "Thu, 17 Dec 2026 00:50:47 -0300",
+      "politicalScore": 3,
+      "eventKey": "uruguay-elecciones-uruguay-elecciones-tarea-evaluacion",
+      "firstSeenAt": "2026-12-17T05:17:52.329Z",
+      "lastSeenAt": "2026-12-17T05:17:52.329Z",
+      "seenCount": 1
+    },
+    {
+      "id": "b6a5cb6ed6e95419",
+      "country": "Venezuela",
+      "source": "Efecto Cocuyo",
+      "sourceType": "Digital",
+      "topic": "Seguridad",
+      "priority": "Media",
+      "title": "Madres exigen la libertad de 10 presos políticos del caso Radar antes de su audiencia",
+      "summary": "Los procesados suman más de cinco años y cuatro meses detenidos desde 2021, cuando fueron aprehendidos por la Dgcim y presentados con señales de tortura ante un tribunal militar.",
+      "url": "https://efectococuyo.com/la-humanidad/madres-exigen-la-libertad-de-10-presos-politicos-del-caso-radar-antes-de-su-audiencia/",
+      "publishedAt": "Wed, 16 Dec 2026 22:55:51 +0000",
+      "politicalScore": 3,
+      "eventKey": "venezuela-seguridad-venezuela-seguridad-madres-exigen",
+      "firstSeenAt": "2026-12-17T05:17:52.329Z",
+      "lastSeenAt": "2026-12-17T05:17:52.329Z",
       "seenCount": 1
     },
     {
@@ -958,8 +1020,8 @@
       "publishedAt": "Wed, 16 Dec 2026 19:05:17 +0000",
       "politicalScore": 3,
       "eventKey": "cuba-diplomacia-cuba-diplomacia-pais-desacostumbra",
-      "firstSeenAt": "2026-12-16T23:53:01.873Z",
-      "lastSeenAt": "2026-12-16T23:53:01.873Z",
+      "firstSeenAt": "2026-12-17T05:17:52.329Z",
+      "lastSeenAt": "2026-12-17T05:17:52.329Z",
       "seenCount": 1
     },
     {
@@ -975,8 +1037,8 @@
       "publishedAt": "Wed, 16 Dec 2026 16:15:43 +0000",
       "politicalScore": 3,
       "eventKey": "chile-probidad-chile-probidad-informe-advierte",
-      "firstSeenAt": "2026-12-16T23:53:01.873Z",
-      "lastSeenAt": "2026-12-16T23:53:01.873Z",
+      "firstSeenAt": "2026-12-17T05:17:52.329Z",
+      "lastSeenAt": "2026-12-17T05:17:52.329Z",
       "seenCount": 1
     },
     {
@@ -992,8 +1054,8 @@
       "publishedAt": "Wed, 16 Dec 2026 16:10:11 +0000",
       "politicalScore": 3,
       "eventKey": "nicaragua-diplomacia-nicaragua-diplomacia-cuba-anuncia",
-      "firstSeenAt": "2026-12-16T23:53:01.873Z",
-      "lastSeenAt": "2026-12-16T23:53:01.873Z",
+      "firstSeenAt": "2026-12-17T05:17:52.329Z",
+      "lastSeenAt": "2026-12-17T05:17:52.329Z",
       "seenCount": 1
     },
     {
@@ -1009,8 +1071,8 @@
       "publishedAt": "Wed, 16 Dec 2026 15:12:45 +0000",
       "politicalScore": 3,
       "eventKey": "chile-probidad-chile-probidad-cinco-proyectos",
-      "firstSeenAt": "2026-12-16T23:53:01.873Z",
-      "lastSeenAt": "2026-12-16T23:53:01.873Z",
+      "firstSeenAt": "2026-12-17T05:17:52.329Z",
+      "lastSeenAt": "2026-12-17T05:17:52.329Z",
       "seenCount": 1
     },
     {
@@ -1026,8 +1088,8 @@
       "publishedAt": "Wed, 16 Dec 2026 08:00:30 +0000",
       "politicalScore": 3,
       "eventKey": "chile-probidad-chile-probidad-codelco-segun",
-      "firstSeenAt": "2026-12-16T23:53:01.873Z",
-      "lastSeenAt": "2026-12-16T23:53:01.873Z",
+      "firstSeenAt": "2026-12-17T05:17:52.329Z",
+      "lastSeenAt": "2026-12-17T05:17:52.329Z",
       "seenCount": 1
     },
     {
@@ -1043,8 +1105,8 @@
       "publishedAt": "Wed, 16 Dec 2026 08:00:01 +0000",
       "politicalScore": 3,
       "eventKey": "chile-probidad-chile-probidad-supuesto-quiroz",
-      "firstSeenAt": "2026-12-16T23:53:01.873Z",
-      "lastSeenAt": "2026-12-16T23:53:01.873Z",
+      "firstSeenAt": "2026-12-17T05:17:52.329Z",
+      "lastSeenAt": "2026-12-17T05:17:52.329Z",
       "seenCount": 1
     },
     {
@@ -1060,8 +1122,8 @@
       "publishedAt": "Wed, 16 Dec 2026 06:23:00 +0000",
       "politicalScore": 3,
       "eventKey": "nicaragua-instituciones-nicaragua-instituciones-expulsion-masiva",
-      "firstSeenAt": "2026-12-16T23:53:01.873Z",
-      "lastSeenAt": "2026-12-16T23:53:01.873Z",
+      "firstSeenAt": "2026-12-17T05:17:52.329Z",
+      "lastSeenAt": "2026-12-17T05:17:52.329Z",
       "seenCount": 1
     },
     {
@@ -1077,8 +1139,8 @@
       "publishedAt": "Wed, 16 Dec 2026 01:25:24 +0000",
       "politicalScore": 3,
       "eventKey": "chile-probidad-chile-probidad-nacidos-fuera",
-      "firstSeenAt": "2026-12-16T23:53:01.873Z",
-      "lastSeenAt": "2026-12-16T23:53:01.873Z",
+      "firstSeenAt": "2026-12-17T05:17:52.329Z",
+      "lastSeenAt": "2026-12-17T05:17:52.329Z",
       "seenCount": 1
     },
     {
@@ -1094,8 +1156,8 @@
       "publishedAt": "Wed, 16 Dec 2026 00:25:22 +0000",
       "politicalScore": 3,
       "eventKey": "chile-probidad-chile-probidad-cardenal-chomali",
-      "firstSeenAt": "2026-12-16T23:53:01.873Z",
-      "lastSeenAt": "2026-12-16T23:53:01.873Z",
+      "firstSeenAt": "2026-12-17T05:17:52.329Z",
+      "lastSeenAt": "2026-12-17T05:17:52.329Z",
       "seenCount": 1
     },
     {
@@ -1111,8 +1173,8 @@
       "publishedAt": "Tue, 15 Dec 2026 20:34:34 +0000",
       "politicalScore": 3,
       "eventKey": "chile-probidad-chile-probidad-colegio-acoge",
-      "firstSeenAt": "2026-12-16T23:53:01.873Z",
-      "lastSeenAt": "2026-12-16T23:53:01.873Z",
+      "firstSeenAt": "2026-12-17T05:17:52.329Z",
+      "lastSeenAt": "2026-12-17T05:17:52.329Z",
       "seenCount": 1
     },
     {
@@ -1128,8 +1190,8 @@
       "publishedAt": "Tue, 15 Dec 2026 16:44:20 +0000",
       "politicalScore": 3,
       "eventKey": "nicaragua-instituciones-nicaragua-instituciones-human-rights",
-      "firstSeenAt": "2026-12-16T23:53:01.873Z",
-      "lastSeenAt": "2026-12-16T23:53:01.873Z",
+      "firstSeenAt": "2026-12-17T05:17:52.329Z",
+      "lastSeenAt": "2026-12-17T05:17:52.329Z",
       "seenCount": 1
     },
     {
@@ -1145,8 +1207,8 @@
       "publishedAt": "Tue, 15 Dec 2026 16:36:02 +0000",
       "politicalScore": 3,
       "eventKey": "chile-probidad-chile-probidad-uniformidad-equidad",
-      "firstSeenAt": "2026-12-16T23:53:01.873Z",
-      "lastSeenAt": "2026-12-16T23:53:01.873Z",
+      "firstSeenAt": "2026-12-17T05:17:52.329Z",
+      "lastSeenAt": "2026-12-17T05:17:52.329Z",
       "seenCount": 1
     },
     {
@@ -1162,8 +1224,8 @@
       "publishedAt": "Tue, 15 Dec 2026 06:12:00 +0000",
       "politicalScore": 3,
       "eventKey": "nicaragua-instituciones-nicaragua-instituciones-enero-2027",
-      "firstSeenAt": "2026-12-16T23:53:01.873Z",
-      "lastSeenAt": "2026-12-16T23:53:01.873Z",
+      "firstSeenAt": "2026-12-17T05:17:52.329Z",
+      "lastSeenAt": "2026-12-17T05:17:52.329Z",
       "seenCount": 1
     },
     {
@@ -1179,8 +1241,8 @@
       "publishedAt": "Tue, 15 Dec 2026 06:03:00 +0000",
       "politicalScore": 3,
       "eventKey": "nicaragua-instituciones-nicaragua-instituciones-afecta-sentirnos",
-      "firstSeenAt": "2026-12-16T23:53:01.873Z",
-      "lastSeenAt": "2026-12-16T23:53:01.873Z",
+      "firstSeenAt": "2026-12-17T05:17:52.329Z",
+      "lastSeenAt": "2026-12-17T05:17:52.329Z",
       "seenCount": 1
     },
     {
@@ -1196,8 +1258,8 @@
       "publishedAt": "Tue, 15 Dec 2026 01:20:30 +0000",
       "politicalScore": 3,
       "eventKey": "chile-probidad-chile-probidad-retroceso-licencias",
-      "firstSeenAt": "2026-12-16T23:53:01.873Z",
-      "lastSeenAt": "2026-12-16T23:53:01.873Z",
+      "firstSeenAt": "2026-12-17T05:17:52.329Z",
+      "lastSeenAt": "2026-12-17T05:17:52.329Z",
       "seenCount": 1
     },
     {
@@ -1213,8 +1275,8 @@
       "publishedAt": "Mon, 14 Dec 2026 21:41:46 +0000",
       "politicalScore": 3,
       "eventKey": "nicaragua-instituciones-nicaragua-instituciones-mosquitos-prefieren",
-      "firstSeenAt": "2026-12-16T23:53:01.873Z",
-      "lastSeenAt": "2026-12-16T23:53:01.873Z",
+      "firstSeenAt": "2026-12-17T05:17:52.329Z",
+      "lastSeenAt": "2026-12-17T05:17:52.329Z",
       "seenCount": 1
     },
     {
@@ -1230,8 +1292,8 @@
       "publishedAt": "Mon, 14 Dec 2026 12:08:11 +0000",
       "politicalScore": 3,
       "eventKey": "chile-probidad-chile-probidad-quien-vende",
-      "firstSeenAt": "2026-12-16T23:53:01.873Z",
-      "lastSeenAt": "2026-12-16T23:53:01.873Z",
+      "firstSeenAt": "2026-12-17T05:17:52.329Z",
+      "lastSeenAt": "2026-12-17T05:17:52.329Z",
       "seenCount": 1
     }
   ]
