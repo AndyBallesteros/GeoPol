@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-19T04:36:57.063Z",
-  "count": 63,
+  "generatedAt": "2026-12-19T11:43:37.606Z",
+  "count": 69,
   "failures": [
     {
       "source": "efecto-cocuyo-venezuela",
@@ -12,14 +12,29 @@
     }
   ],
   "stats": {
-    "generatedAt": "2026-12-19T04:36:57.063Z",
-    "activeSignals": 63,
-    "archiveSignals": 121,
-    "countriesCovered": 7,
-    "highPrioritySignals": 21,
-    "averagePoliticalScore": 5.76
+    "generatedAt": "2026-12-19T11:43:37.606Z",
+    "activeSignals": 69,
+    "archiveSignals": 127,
+    "countriesCovered": 8,
+    "highPrioritySignals": 22,
+    "averagePoliticalScore": 5.93
   },
   "briefings": [
+    {
+      "country": "Nicaragua",
+      "priority": "Alta",
+      "leadTitle": "Eliminan Enabas, Parlacen borrado de la Constitución y crean nuevo ministerio",
+      "leadUrl": "https://confidencial.digital/noticias/eliminan-enabas-parlacen-borrado-de-la-constitucion-y-crean-nuevo-ministerio/",
+      "focusTopics": [
+        "Instituciones",
+        "Elecciones"
+      ],
+      "topSources": [
+        "Confidencial"
+      ],
+      "signalCount": 14,
+      "summary": "Foco en Instituciones, Elecciones. Vigilar Confidencial y Confidencial."
+    },
     {
       "country": "Chile",
       "priority": "Alta",
@@ -51,35 +66,19 @@
       "summary": "Foco en Economia politica, Seguridad. Vigilar La Nacion y La Nacion."
     },
     {
-      "country": "Nicaragua",
-      "priority": "Alta",
-      "leadTitle": "Eliminan Enabas, Parlacen borrado de la Constitución y crean nuevo ministerio",
-      "leadUrl": "https://confidencial.digital/noticias/eliminan-enabas-parlacen-borrado-de-la-constitucion-y-crean-nuevo-ministerio/",
-      "focusTopics": [
-        "Instituciones",
-        "Elecciones"
-      ],
-      "topSources": [
-        "Confidencial"
-      ],
-      "signalCount": 13,
-      "summary": "Foco en Instituciones, Elecciones. Vigilar Confidencial y Confidencial."
-    },
-    {
       "country": "Colombia",
       "priority": "Alta",
-      "leadTitle": "Ley de rescate: Así quedó el articulado en Senado para ambiente",
-      "leadUrl": "https://www.lasillavacia.com/silla-amazonia/amazonia-en-breve/ley-de-rescate-asi-quedo-el-articulado-en-senado-para-ambiente/",
+      "leadTitle": "Rescatar las finanzas no puede significar renunciar al debate democrático",
+      "leadUrl": "https://www.lasillavacia.com/red-de-expertos/red-social/rescatar-las-finanzas-no-puede-significar-renunciar-al-debate-democratico/",
       "focusTopics": [
         "Economia politica",
-        "Gobernabilidad",
-        "Diplomacia"
+        "Gobernabilidad"
       ],
       "topSources": [
         "La Silla Vacia"
       ],
-      "signalCount": 7,
-      "summary": "Foco en Economia politica, Gobernabilidad, Diplomacia. Vigilar La Silla Vacia y La Silla Vacia."
+      "signalCount": 8,
+      "summary": "Foco en Economia politica, Gobernabilidad. Vigilar La Silla Vacia y La Silla Vacia."
     },
     {
       "country": "Uruguay",
@@ -113,6 +112,21 @@
       "summary": "Foco en Instituciones, Economia politica. Vigilar El Pais y El Pais."
     },
     {
+      "country": "Peru",
+      "priority": "Alta",
+      "leadTitle": "Fiscalía advierte que Roberto Sánchez busca que se “dilate” el proceso y “prescriba” otro delito que se le imputa",
+      "leadUrl": "https://elcomercio.pe/politica/fiscalia-sobre-roberto-sanchez-busca-que-se-dilate-el-proceso-y-prescriba-otro-delito-que-se-le-imputa-noticia/",
+      "focusTopics": [
+        "Economia politica",
+        "Gobernabilidad"
+      ],
+      "topSources": [
+        "El Comercio"
+      ],
+      "signalCount": 4,
+      "summary": "Foco en Economia politica, Gobernabilidad. Vigilar El Comercio y El Comercio."
+    },
+    {
       "country": "Cuba",
       "priority": "Media",
       "leadTitle": "El régimen cubano admite una caída del PIB del 12% en 2026, peor que la prevista por la Cepal",
@@ -140,11 +154,28 @@
       "title": "El juez Lijo resolvió que Adorni deje de ser investigado por corrupción y envió su caso al fuero Penal Económico",
       "summary": "El magistrado firmó el pase a la Justicia en lo Penal Económico, como había pedido el fiscal Gerardo Pollicita; el exfuncionario será ahora investigado por evasión fiscal",
       "url": "https://www.lanacion.com.ar/politica/el-juez-lijo-resolvio-que-adorni-deje-de-ser-investigado-por-corrupcion-y-envio-su-casa-al-fuero-nid18122026/",
-      "publishedAt": "Sat, 19 Dec 2026 00:13:32 +0000",
+      "publishedAt": "Sat, 19 Dec 2026 06:00:35 +0000",
       "politicalScore": 13,
       "eventKey": "argentina-economia-politica-argentina-economia-politica-juez",
-      "firstSeenAt": "2026-12-19T04:36:57.063Z",
-      "lastSeenAt": "2026-12-19T04:36:57.063Z",
+      "firstSeenAt": "2026-12-19T11:43:37.606Z",
+      "lastSeenAt": "2026-12-19T11:43:37.606Z",
+      "seenCount": 1
+    },
+    {
+      "id": "4b71d83e9d111688",
+      "country": "Colombia",
+      "source": "La Silla Vacia",
+      "sourceType": "Analisis",
+      "topic": "Economia politica",
+      "priority": "Alta",
+      "title": "Rescatar las finanzas no puede significar renunciar al debate democrático",
+      "summary": "La crisis fiscal exige reformas, pero no una carta blanca al presidente: el Congreso debe justificar y delimitar las facultades para reorganizar el Estado. The post Rescatar las finanzas no puede significar renunciar al debate democrático appeared first on La ",
+      "url": "https://www.lasillavacia.com/red-de-expertos/red-social/rescatar-las-finanzas-no-puede-significar-renunciar-al-debate-democratico/",
+      "publishedAt": "Sat, 19 Dec 2026 05:05:00 +0000",
+      "politicalScore": 13,
+      "eventKey": "colombia-economia-politica-colombia-economia-politica-rescatar",
+      "firstSeenAt": "2026-12-19T11:43:37.606Z",
+      "lastSeenAt": "2026-12-19T11:43:37.606Z",
       "seenCount": 1
     },
     {
@@ -160,8 +191,8 @@
       "publishedAt": "Thu, 17 Dec 2026 18:52:35 +0000",
       "politicalScore": 13,
       "eventKey": "nicaragua-instituciones-nicaragua-instituciones-eliminan-enabas",
-      "firstSeenAt": "2026-12-19T04:36:57.063Z",
-      "lastSeenAt": "2026-12-19T04:36:57.063Z",
+      "firstSeenAt": "2026-12-19T11:43:37.606Z",
+      "lastSeenAt": "2026-12-19T11:43:37.606Z",
       "seenCount": 1
     },
     {
@@ -177,8 +208,8 @@
       "publishedAt": "Sat, 19 Dec 2026 00:11:08 -0300",
       "politicalScore": 12,
       "eventKey": "uruguay-economia-politica-uruguay-economia-politica-competitividad",
-      "firstSeenAt": "2026-12-19T04:36:57.063Z",
-      "lastSeenAt": "2026-12-19T04:36:57.063Z",
+      "firstSeenAt": "2026-12-19T11:43:37.606Z",
+      "lastSeenAt": "2026-12-19T11:43:37.606Z",
       "seenCount": 1
     },
     {
@@ -194,8 +225,8 @@
       "publishedAt": "Sat, 19 Dec 2026 00:11:05 -0300",
       "politicalScore": 12,
       "eventKey": "uruguay-elecciones-uruguay-elecciones-otro-camino",
-      "firstSeenAt": "2026-12-19T04:36:57.063Z",
-      "lastSeenAt": "2026-12-19T04:36:57.063Z",
+      "firstSeenAt": "2026-12-19T11:43:37.606Z",
+      "lastSeenAt": "2026-12-19T11:43:37.606Z",
       "seenCount": 1
     },
     {
@@ -211,8 +242,25 @@
       "publishedAt": "Sat, 19 Dec 2026 00:07:35 +0000",
       "politicalScore": 11,
       "eventKey": "argentina-seguridad-argentina-seguridad-rosatti-considero",
-      "firstSeenAt": "2026-12-19T04:36:57.063Z",
-      "lastSeenAt": "2026-12-19T04:36:57.063Z",
+      "firstSeenAt": "2026-12-19T11:43:37.606Z",
+      "lastSeenAt": "2026-12-19T11:43:37.606Z",
+      "seenCount": 1
+    },
+    {
+      "id": "c2c921fe8e812f3b",
+      "country": "Peru",
+      "source": "El Comercio",
+      "sourceType": "Generalista",
+      "topic": "Economia politica",
+      "priority": "Alta",
+      "title": "Fiscalía advierte que Roberto Sánchez busca que se “dilate” el proceso y “prescriba” otro delito que se le imputa",
+      "summary": "El juez Hugo Jara Palomino del Décimo Juzgado Penal Unipersonal de Lima declaró fundado el pedido del excandidato presidencial de Juntos por el Perú para que no se inicie su juicio oral y ordenó devolver auto de enjuiciamiento.",
+      "url": "https://elcomercio.pe/politica/fiscalia-sobre-roberto-sanchez-busca-que-se-dilate-el-proceso-y-prescriba-otro-delito-que-se-le-imputa-noticia/",
+      "publishedAt": "Sat, 19 Dec 2026 11:35:36 +0000",
+      "politicalScore": 10,
+      "eventKey": "peru-economia-politica-peru-economia-politica-fiscalia",
+      "firstSeenAt": "2026-12-19T11:43:37.606Z",
+      "lastSeenAt": "2026-12-19T11:43:37.606Z",
       "seenCount": 1
     },
     {
@@ -228,8 +276,8 @@
       "publishedAt": "Fri, 18 Dec 2026 20:56:49 +0000",
       "politicalScore": 10,
       "eventKey": "colombia-economia-politica-colombia-economia-politica-rescate",
-      "firstSeenAt": "2026-12-19T04:36:57.063Z",
-      "lastSeenAt": "2026-12-19T04:36:57.063Z",
+      "firstSeenAt": "2026-12-19T11:43:37.606Z",
+      "lastSeenAt": "2026-12-19T11:43:37.606Z",
       "seenCount": 1
     },
     {
@@ -245,8 +293,8 @@
       "publishedAt": "Thu, 17 Dec 2026 07:30:00 +0000",
       "politicalScore": 10,
       "eventKey": "nicaragua-elecciones-nicaragua-elecciones-verdad-derecha",
-      "firstSeenAt": "2026-12-19T04:36:57.063Z",
-      "lastSeenAt": "2026-12-19T04:36:57.063Z",
+      "firstSeenAt": "2026-12-19T11:43:37.606Z",
+      "lastSeenAt": "2026-12-19T11:43:37.606Z",
       "seenCount": 1
     },
     {
@@ -262,8 +310,8 @@
       "publishedAt": "Sat, 19 Dec 2026 04:30:01 GMT",
       "politicalScore": 9,
       "eventKey": "espana-instituciones-espana-instituciones-seran-inflexibles",
-      "firstSeenAt": "2026-12-19T04:36:57.063Z",
-      "lastSeenAt": "2026-12-19T04:36:57.063Z",
+      "firstSeenAt": "2026-12-19T11:43:37.606Z",
+      "lastSeenAt": "2026-12-19T11:43:37.606Z",
       "seenCount": 1
     },
     {
@@ -279,8 +327,8 @@
       "publishedAt": "Fri, 18 Dec 2026 22:46:23 +0000",
       "politicalScore": 9,
       "eventKey": "argentina-economia-politica-argentina-economia-politica-contrapunto",
-      "firstSeenAt": "2026-12-19T04:36:57.063Z",
-      "lastSeenAt": "2026-12-19T04:36:57.063Z",
+      "firstSeenAt": "2026-12-19T11:43:37.606Z",
+      "lastSeenAt": "2026-12-19T11:43:37.606Z",
       "seenCount": 1
     },
     {
@@ -296,8 +344,8 @@
       "publishedAt": "Fri, 18 Dec 2026 20:47:18 +0000",
       "politicalScore": 9,
       "eventKey": "argentina-economia-politica-argentina-economia-politica-cuando",
-      "firstSeenAt": "2026-12-19T04:36:57.063Z",
-      "lastSeenAt": "2026-12-19T04:36:57.063Z",
+      "firstSeenAt": "2026-12-19T11:43:37.606Z",
+      "lastSeenAt": "2026-12-19T11:43:37.606Z",
       "seenCount": 1
     },
     {
@@ -313,25 +361,25 @@
       "publishedAt": "Fri, 18 Dec 2026 14:45:00 +0000",
       "politicalScore": 9,
       "eventKey": "nicaragua-instituciones-nicaragua-instituciones-jueza-pospone",
-      "firstSeenAt": "2026-12-19T04:36:57.063Z",
-      "lastSeenAt": "2026-12-19T04:36:57.063Z",
+      "firstSeenAt": "2026-12-19T11:43:37.606Z",
+      "lastSeenAt": "2026-12-19T11:43:37.606Z",
       "seenCount": 1
     },
     {
-      "id": "e6208a7ad173191f",
-      "country": "Uruguay",
-      "source": "La Diaria",
+      "id": "2c58ee4d07b5d63a",
+      "country": "Colombia",
+      "source": "La Silla Vacia",
       "sourceType": "Analisis",
-      "topic": "Elecciones",
+      "topic": "Gobernabilidad",
       "priority": "Alta",
-      "title": "Renunció el director de la Comisión del Patrimonio Cultural de la Nación, Marcel Suárez",
-      "summary": "Es la novena renuncia dentro del organismo en lo que va del año; según informó El País , Suárez habría tomado la decisión de “dar un paso al costado” de manera personal. El director de la Comisión del Patrimonio Cultural de la Nación del Ministerio de Educació",
-      "url": "https://ladiaria.com.uy/politica/articulo/2026/12/renuncio-el-director-de-la-comision-del-patrimonio-cultural-de-la-nacion-marcel-suarez/",
-      "publishedAt": "Fri, 18 Dec 2026 21:54:43 -0300",
+      "title": "Así quedó la tributaria de Abelardo: cuánto recoge y cuánto le toca a usted",
+      "summary": "Quedó entre $52,7 billones (Senado) y $54,8 (Cámara), hasta 31% menos de lo que pedía el gobierno. Falta la conciliación. Los hogares más pobres son los que más ponen. The post Así quedó la tributaria de Abelardo: cuánto recoge y cuánto le toca a usted appeare",
+      "url": "https://www.lasillavacia.com/silla-nacional/asi-quedo-la-tributaria-de-abelardo-cuanto-recoge-y-cuanto-le-toca-a-usted/",
+      "publishedAt": "Sat, 19 Dec 2026 05:16:21 +0000",
       "politicalScore": 8,
-      "eventKey": "uruguay-elecciones-uruguay-elecciones-renuncio-director",
-      "firstSeenAt": "2026-12-19T04:36:57.063Z",
-      "lastSeenAt": "2026-12-19T04:36:57.063Z",
+      "eventKey": "colombia-gobernabilidad-colombia-gobernabilidad-quedo-tributaria",
+      "firstSeenAt": "2026-12-19T11:43:37.606Z",
+      "lastSeenAt": "2026-12-19T11:43:37.606Z",
       "seenCount": 1
     },
     {
@@ -347,8 +395,8 @@
       "publishedAt": "Sat, 19 Dec 2026 02:08:44 +0000",
       "politicalScore": 7,
       "eventKey": "argentina-economia-politica-argentina-economia-politica-javier",
-      "firstSeenAt": "2026-12-19T04:36:57.063Z",
-      "lastSeenAt": "2026-12-19T04:36:57.063Z",
+      "firstSeenAt": "2026-12-19T11:43:37.606Z",
+      "lastSeenAt": "2026-12-19T11:43:37.606Z",
       "seenCount": 1
     },
     {
@@ -364,8 +412,8 @@
       "publishedAt": "Fri, 18 Dec 2026 23:43:52 +0000",
       "politicalScore": 7,
       "eventKey": "argentina-economia-politica-argentina-economia-politica-horacio",
-      "firstSeenAt": "2026-12-19T04:36:57.063Z",
-      "lastSeenAt": "2026-12-19T04:36:57.063Z",
+      "firstSeenAt": "2026-12-19T11:43:37.606Z",
+      "lastSeenAt": "2026-12-19T11:43:37.606Z",
       "seenCount": 1
     },
     {
@@ -381,8 +429,8 @@
       "publishedAt": "Fri, 18 Dec 2026 23:37:33 +0000",
       "politicalScore": 7,
       "eventKey": "argentina-economia-politica-argentina-economia-politica-investigadores",
-      "firstSeenAt": "2026-12-19T04:36:57.063Z",
-      "lastSeenAt": "2026-12-19T04:36:57.063Z",
+      "firstSeenAt": "2026-12-19T11:43:37.606Z",
+      "lastSeenAt": "2026-12-19T11:43:37.606Z",
       "seenCount": 1
     },
     {
@@ -398,8 +446,8 @@
       "publishedAt": "Fri, 18 Dec 2026 21:54:30 +0000",
       "politicalScore": 7,
       "eventKey": "argentina-economia-politica-argentina-economia-politica-milei",
-      "firstSeenAt": "2026-12-19T04:36:57.063Z",
-      "lastSeenAt": "2026-12-19T04:36:57.063Z",
+      "firstSeenAt": "2026-12-19T11:43:37.606Z",
+      "lastSeenAt": "2026-12-19T11:43:37.606Z",
       "seenCount": 1
     },
     {
@@ -415,8 +463,8 @@
       "publishedAt": "Fri, 18 Dec 2026 21:42:35 +0000",
       "politicalScore": 7,
       "eventKey": "colombia-gobernabilidad-colombia-gobernabilidad-excanciller-petro",
-      "firstSeenAt": "2026-12-19T04:36:57.063Z",
-      "lastSeenAt": "2026-12-19T04:36:57.063Z",
+      "firstSeenAt": "2026-12-19T11:43:37.606Z",
+      "lastSeenAt": "2026-12-19T11:43:37.606Z",
       "seenCount": 1
     },
     {
@@ -432,8 +480,8 @@
       "publishedAt": "Thu, 17 Dec 2026 22:59:16 +0000",
       "politicalScore": 7,
       "eventKey": "chile-economia-politica-chile-economia-politica-sale",
-      "firstSeenAt": "2026-12-19T04:36:57.063Z",
-      "lastSeenAt": "2026-12-19T04:36:57.063Z",
+      "firstSeenAt": "2026-12-19T11:43:37.606Z",
+      "lastSeenAt": "2026-12-19T11:43:37.606Z",
       "seenCount": 1
     },
     {
@@ -449,25 +497,8 @@
       "publishedAt": "Thu, 17 Dec 2026 07:10:00 +0000",
       "politicalScore": 7,
       "eventKey": "nicaragua-instituciones-nicaragua-instituciones-washington-habana",
-      "firstSeenAt": "2026-12-19T04:36:57.063Z",
-      "lastSeenAt": "2026-12-19T04:36:57.063Z",
-      "seenCount": 1
-    },
-    {
-      "id": "b39fd937bd9b6b73",
-      "country": "Colombia",
-      "source": "La Silla Vacia",
-      "sourceType": "Analisis",
-      "topic": "Diplomacia",
-      "priority": "Alta",
-      "title": "Cuba agradece respaldo de Petro en medio de crisis diplomática",
-      "summary": "La Cancillería de la isla le agradeció al expresidente por hablar a favor del país, que enfrenta una crisis diplomática con Estados Unidos. The post Cuba agradece respaldo de Petro en medio de crisis diplomática appeared first on La Silla Vacía .",
-      "url": "https://www.lasillavacia.com/en-vivo/cuba-agradece-respaldo-de-petro-en-medio-de-crisis-diplomatica/",
-      "publishedAt": "Fri, 18 Dec 2026 20:36:20 +0000",
-      "politicalScore": 6,
-      "eventKey": "colombia-diplomacia-colombia-diplomacia-cuba-agradece",
-      "firstSeenAt": "2026-12-19T04:36:57.063Z",
-      "lastSeenAt": "2026-12-19T04:36:57.063Z",
+      "firstSeenAt": "2026-12-19T11:43:37.606Z",
+      "lastSeenAt": "2026-12-19T11:43:37.606Z",
       "seenCount": 1
     },
     {
@@ -483,8 +514,59 @@
       "publishedAt": "Fri, 18 Dec 2026 15:15:00 +0000",
       "politicalScore": 5,
       "eventKey": "nicaragua-seguridad-nicaragua-seguridad-anuncia-ordenes",
-      "firstSeenAt": "2026-12-19T04:36:57.063Z",
-      "lastSeenAt": "2026-12-19T04:36:57.063Z",
+      "firstSeenAt": "2026-12-19T11:43:37.606Z",
+      "lastSeenAt": "2026-12-19T11:43:37.606Z",
+      "seenCount": 1
+    },
+    {
+      "id": "2ed21aa8a50956f7",
+      "country": "Chile",
+      "source": "CIPER",
+      "sourceType": "Investigacion",
+      "topic": "Probidad",
+      "priority": "Media",
+      "title": "La caída del primer diseño del gobierno",
+      "summary": "La entrada La caída del primer diseño del gobierno se publicó primero en CIPER Chile .",
+      "url": "https://www.ciperchile.cl/2026/12/19/la-caida-del-primer-diseno-del-gobierno/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=la-caida-del-primer-diseno-del-gobierno",
+      "publishedAt": "Sat, 19 Dec 2026 11:03:20 +0000",
+      "politicalScore": 6,
+      "eventKey": "chile-probidad-chile-probidad-caida-primer",
+      "firstSeenAt": "2026-12-19T11:43:37.606Z",
+      "lastSeenAt": "2026-12-19T11:43:37.606Z",
+      "seenCount": 1
+    },
+    {
+      "id": "a971bcd5b989b67d",
+      "country": "Peru",
+      "source": "El Comercio",
+      "sourceType": "Generalista",
+      "topic": "Gobernabilidad",
+      "priority": "Media",
+      "title": "Heber, frena!, una crónica de Fernando Vivas sobre el diputado detenido por manejar ebrio",
+      "summary": "El diputado de Obras, Heber López, no solo provocó un choque estando ebrio, sino una ampliación de legislatura para que la Comisión de Ética evalúe su caso y el pleno lo juzgue.",
+      "url": "https://elcomercio.pe/politica/heber-frena-una-cronica-de-fernando-vivas-sobre-el-diputado-detenido-por-manejar-y-chocar-su-vehiculo-en-estado-de-ebriedad-noticia/",
+      "publishedAt": "Sat, 19 Dec 2026 10:26:00 +0000",
+      "politicalScore": 6,
+      "eventKey": "peru-gobernabilidad-peru-gobernabilidad-heber-frena",
+      "firstSeenAt": "2026-12-19T11:43:37.606Z",
+      "lastSeenAt": "2026-12-19T11:43:37.606Z",
+      "seenCount": 1
+    },
+    {
+      "id": "8e1a45fa58e69e3e",
+      "country": "Colombia",
+      "source": "La Silla Vacia",
+      "sourceType": "Analisis",
+      "topic": "Economia politica",
+      "priority": "Media",
+      "title": "Lo bueno, lo malo y lo feo de la Ley de rescate",
+      "summary": "La Ley de Rescate puede evitar una crisis fiscal, pero deja privilegios tributarios y problemas de equidad que Colombia aún debe corregir. The post Lo bueno, lo malo y lo feo de la Ley de rescate appeared first on La Silla Vacía .",
+      "url": "https://www.lasillavacia.com/red-de-expertos/red-social/lo-bueno-lo-malo-y-lo-feo-de-la-ley-de-rescate/",
+      "publishedAt": "Sat, 19 Dec 2026 05:15:00 +0000",
+      "politicalScore": 6,
+      "eventKey": "colombia-economia-politica-colombia-economia-politica-bueno",
+      "firstSeenAt": "2026-12-19T11:43:37.606Z",
+      "lastSeenAt": "2026-12-19T11:43:37.606Z",
       "seenCount": 1
     },
     {
@@ -500,8 +582,25 @@
       "publishedAt": "Sat, 19 Dec 2026 01:53:03 +0000",
       "politicalScore": 6,
       "eventKey": "argentina-instituciones-argentina-instituciones-elisa-carrio",
-      "firstSeenAt": "2026-12-19T04:36:57.063Z",
-      "lastSeenAt": "2026-12-19T04:36:57.063Z",
+      "firstSeenAt": "2026-12-19T11:43:37.606Z",
+      "lastSeenAt": "2026-12-19T11:43:37.606Z",
+      "seenCount": 1
+    },
+    {
+      "id": "c2fd179d0ce0d8ed",
+      "country": "Uruguay",
+      "source": "La Diaria",
+      "sourceType": "Analisis",
+      "topic": "Elecciones",
+      "priority": "Media",
+      "title": "Asumieron los nuevos directores sociales del BPS",
+      "summary": "Se integraron con alusiones a la necesidad de trabajar con independencia política; Lorena Roqueta aseguró que su condena de 2012 por tráfico de estupefacientes “es historia” y que el prestigio “se gana trabajando”. Este viernes asumieron los nuevos directores ",
+      "url": "https://ladiaria.com.uy/politica/articulo/2026/12/asumieron-los-nuevos-directores-sociales-del-bps/",
+      "publishedAt": "Fri, 18 Dec 2026 21:47:29 -0300",
+      "politicalScore": 6,
+      "eventKey": "uruguay-elecciones-uruguay-elecciones-asumieron-nuevos",
+      "firstSeenAt": "2026-12-19T11:43:37.606Z",
+      "lastSeenAt": "2026-12-19T11:43:37.606Z",
       "seenCount": 1
     },
     {
@@ -517,8 +616,8 @@
       "publishedAt": "Fri, 18 Dec 2026 23:27:19 +0000",
       "politicalScore": 6,
       "eventKey": "argentina-economia-politica-argentina-economia-politica-amigo",
-      "firstSeenAt": "2026-12-19T04:36:57.063Z",
-      "lastSeenAt": "2026-12-19T04:36:57.063Z",
+      "firstSeenAt": "2026-12-19T11:43:37.606Z",
+      "lastSeenAt": "2026-12-19T11:43:37.606Z",
       "seenCount": 1
     },
     {
@@ -534,8 +633,8 @@
       "publishedAt": "Fri, 18 Dec 2026 22:48:27 +0000",
       "politicalScore": 6,
       "eventKey": "cuba-economia-politica-cuba-economia-politica-regimen",
-      "firstSeenAt": "2026-12-19T04:36:57.063Z",
-      "lastSeenAt": "2026-12-19T04:36:57.063Z",
+      "firstSeenAt": "2026-12-19T11:43:37.606Z",
+      "lastSeenAt": "2026-12-19T11:43:37.606Z",
       "seenCount": 1
     },
     {
@@ -551,8 +650,8 @@
       "publishedAt": "Fri, 18 Dec 2026 22:05:39 +0000",
       "politicalScore": 6,
       "eventKey": "colombia-economia-politica-colombia-economia-politica-pide",
-      "firstSeenAt": "2026-12-19T04:36:57.063Z",
-      "lastSeenAt": "2026-12-19T04:36:57.063Z",
+      "firstSeenAt": "2026-12-19T11:43:37.606Z",
+      "lastSeenAt": "2026-12-19T11:43:37.606Z",
       "seenCount": 1
     },
     {
@@ -568,8 +667,8 @@
       "publishedAt": "Fri, 18 Dec 2026 19:36:20 GMT",
       "politicalScore": 6,
       "eventKey": "espana-economia-politica-espana-economia-politica-fiscalia",
-      "firstSeenAt": "2026-12-19T04:36:57.063Z",
-      "lastSeenAt": "2026-12-19T04:36:57.063Z",
+      "firstSeenAt": "2026-12-19T11:43:37.606Z",
+      "lastSeenAt": "2026-12-19T11:43:37.606Z",
       "seenCount": 1
     },
     {
@@ -585,8 +684,8 @@
       "publishedAt": "Fri, 18 Dec 2026 10:03:35 +0100",
       "politicalScore": 6,
       "eventKey": "espana-economia-politica-espana-economia-politica-audiencia",
-      "firstSeenAt": "2026-12-19T04:36:57.063Z",
-      "lastSeenAt": "2026-12-19T04:36:57.063Z",
+      "firstSeenAt": "2026-12-19T11:43:37.606Z",
+      "lastSeenAt": "2026-12-19T11:43:37.606Z",
       "seenCount": 1
     },
     {
@@ -602,8 +701,8 @@
       "publishedAt": "Thu, 17 Dec 2026 20:51:28 +0000",
       "politicalScore": 6,
       "eventKey": "cuba-sociedad-cuba-sociedad-nuevo-gobierno",
-      "firstSeenAt": "2026-12-19T04:36:57.063Z",
-      "lastSeenAt": "2026-12-19T04:36:57.063Z",
+      "firstSeenAt": "2026-12-19T11:43:37.606Z",
+      "lastSeenAt": "2026-12-19T11:43:37.606Z",
       "seenCount": 1
     },
     {
@@ -619,8 +718,8 @@
       "publishedAt": "Thu, 17 Dec 2026 15:00:00 +0000",
       "politicalScore": 6,
       "eventKey": "nicaragua-diplomacia-nicaragua-diplomacia-detras-ruptura",
-      "firstSeenAt": "2026-12-19T04:36:57.063Z",
-      "lastSeenAt": "2026-12-19T04:36:57.063Z",
+      "firstSeenAt": "2026-12-19T11:43:37.606Z",
+      "lastSeenAt": "2026-12-19T11:43:37.606Z",
       "seenCount": 1
     },
     {
@@ -636,25 +735,8 @@
       "publishedAt": "Wed, 16 Dec 2026 17:50:25 +0000",
       "politicalScore": 6,
       "eventKey": "chile-probidad-chile-probidad-declaracion-agencia",
-      "firstSeenAt": "2026-12-19T04:36:57.063Z",
-      "lastSeenAt": "2026-12-19T04:36:57.063Z",
-      "seenCount": 1
-    },
-    {
-      "id": "75cda5dd8f01135b",
-      "country": "Nicaragua",
-      "source": "Confidencial",
-      "sourceType": "Investigacion",
-      "topic": "Instituciones",
-      "priority": "Media",
-      "title": "El dengue avanza en América Latina: ¿Qué papel juega El Niño?",
-      "summary": "Coincidiendo con el fenómeno climático de El Niño, que provoca temperaturas inusualmente altas e intensas lluvias, países como Brasil, Perú y Ecuador están registrando un fuerte aumento de casos de dengue. El Gobierno peruano incluso declaró la emergencia sani",
-      "url": "https://confidencial.digital/mundo/el-dengue-avanza-en-america-latina-que-papel-juega-el-nino/",
-      "publishedAt": "Wed, 16 Dec 2026 16:00:00 +0000",
-      "politicalScore": 6,
-      "eventKey": "nicaragua-instituciones-nicaragua-instituciones-dengue-avanza",
-      "firstSeenAt": "2026-12-19T04:36:57.063Z",
-      "lastSeenAt": "2026-12-19T04:36:57.063Z",
+      "firstSeenAt": "2026-12-19T11:43:37.606Z",
+      "lastSeenAt": "2026-12-19T11:43:37.606Z",
       "seenCount": 1
     },
     {
@@ -670,8 +752,8 @@
       "publishedAt": "Sat, 19 Dec 2026 00:00:00 +0000",
       "politicalScore": 5,
       "eventKey": "colombia-gobernabilidad-colombia-gobernabilidad-duerma-informado",
-      "firstSeenAt": "2026-12-19T04:36:57.063Z",
-      "lastSeenAt": "2026-12-19T04:36:57.063Z",
+      "firstSeenAt": "2026-12-19T11:43:37.606Z",
+      "lastSeenAt": "2026-12-19T11:43:37.606Z",
       "seenCount": 1
     },
     {
@@ -687,8 +769,8 @@
       "publishedAt": "Fri, 18 Dec 2026 22:50:56 +0000",
       "politicalScore": 5,
       "eventKey": "colombia-gobernabilidad-colombia-gobernabilidad-tributaria-mininterior",
-      "firstSeenAt": "2026-12-19T04:36:57.063Z",
-      "lastSeenAt": "2026-12-19T04:36:57.063Z",
+      "firstSeenAt": "2026-12-19T11:43:37.606Z",
+      "lastSeenAt": "2026-12-19T11:43:37.606Z",
       "seenCount": 1
     },
     {
@@ -704,8 +786,8 @@
       "publishedAt": "Fri, 18 Dec 2026 21:46:33 +0000",
       "politicalScore": 5,
       "eventKey": "argentina-economia-politica-argentina-economia-politica-financiamiento",
-      "firstSeenAt": "2026-12-19T04:36:57.063Z",
-      "lastSeenAt": "2026-12-19T04:36:57.063Z",
+      "firstSeenAt": "2026-12-19T11:43:37.606Z",
+      "lastSeenAt": "2026-12-19T11:43:37.606Z",
       "seenCount": 1
     },
     {
@@ -721,8 +803,8 @@
       "publishedAt": "Fri, 18 Dec 2026 20:50:22 +0000",
       "politicalScore": 5,
       "eventKey": "cuba-diplomacia-cuba-diplomacia-hombre-moscu",
-      "firstSeenAt": "2026-12-19T04:36:57.063Z",
-      "lastSeenAt": "2026-12-19T04:36:57.063Z",
+      "firstSeenAt": "2026-12-19T11:43:37.606Z",
+      "lastSeenAt": "2026-12-19T11:43:37.606Z",
       "seenCount": 1
     },
     {
@@ -738,8 +820,8 @@
       "publishedAt": "Fri, 18 Dec 2026 15:47:45 +0000",
       "politicalScore": 5,
       "eventKey": "chile-probidad-chile-probidad-deficiencias-prometia",
-      "firstSeenAt": "2026-12-19T04:36:57.063Z",
-      "lastSeenAt": "2026-12-19T04:36:57.063Z",
+      "firstSeenAt": "2026-12-19T11:43:37.606Z",
+      "lastSeenAt": "2026-12-19T11:43:37.606Z",
       "seenCount": 1
     },
     {
@@ -755,8 +837,8 @@
       "publishedAt": "Fri, 18 Dec 2026 10:14:53 GMT",
       "politicalScore": 5,
       "eventKey": "espana-gobernabilidad-espana-gobernabilidad-diputado-jose",
-      "firstSeenAt": "2026-12-19T04:36:57.063Z",
-      "lastSeenAt": "2026-12-19T04:36:57.063Z",
+      "firstSeenAt": "2026-12-19T11:43:37.606Z",
+      "lastSeenAt": "2026-12-19T11:43:37.606Z",
       "seenCount": 1
     },
     {
@@ -772,8 +854,8 @@
       "publishedAt": "Fri, 18 Dec 2026 08:00:26 +0000",
       "politicalScore": 5,
       "eventKey": "chile-probidad-chile-probidad-cuatro-mitos",
-      "firstSeenAt": "2026-12-19T04:36:57.063Z",
-      "lastSeenAt": "2026-12-19T04:36:57.063Z",
+      "firstSeenAt": "2026-12-19T11:43:37.606Z",
+      "lastSeenAt": "2026-12-19T11:43:37.606Z",
       "seenCount": 1
     },
     {
@@ -789,8 +871,93 @@
       "publishedAt": "Thu, 17 Dec 2026 23:02:11 +0000",
       "politicalScore": 5,
       "eventKey": "cuba-seguridad-cuba-seguridad-crece-nerviosismo",
-      "firstSeenAt": "2026-12-19T04:36:57.063Z",
-      "lastSeenAt": "2026-12-19T04:36:57.063Z",
+      "firstSeenAt": "2026-12-19T11:43:37.606Z",
+      "lastSeenAt": "2026-12-19T11:43:37.606Z",
+      "seenCount": 1
+    },
+    {
+      "id": "c80e1f2bd8afb639",
+      "country": "Peru",
+      "source": "El Comercio",
+      "sourceType": "Generalista",
+      "topic": "Gobernabilidad",
+      "priority": "Media",
+      "title": "Martín Vizcarra en prisión hasta el 2039: ¿Cuáles fueron los argumentos de la sala para confirmar su condena a 14 años?",
+      "summary": "El Poder Judicial confirmó la condena de 14 años de prisión contra Martín Vizcarra por los sobornos recibidos en los casos Lomas de Ilo y Hospital de Moquegua. Conoce los argumentos de la Sala para ratificar la sentencia.",
+      "url": "https://elcomercio.pe/politica/martin-vizcarra-en-prision-hasta-el-2039-cuales-fueron-los-argumentos-de-la-sala-para-confirmar-su-condena-a-14-anos-noticia/",
+      "publishedAt": "Sat, 19 Dec 2026 11:35:09 +0000",
+      "politicalScore": 4,
+      "eventKey": "peru-gobernabilidad-peru-gobernabilidad-martin-vizcarra",
+      "firstSeenAt": "2026-12-19T11:43:37.606Z",
+      "lastSeenAt": "2026-12-19T11:43:37.606Z",
+      "seenCount": 1
+    },
+    {
+      "id": "09af096f43fc3de2",
+      "country": "Peru",
+      "source": "El Comercio",
+      "sourceType": "Generalista",
+      "topic": "Gobernabilidad",
+      "priority": "Media",
+      "title": "Heber López: suspensión de 120 días pasa a manos del pleno, ¿cuántas faltas éticas cometió?",
+      "summary": "Ultima actualizacion de El Comercio.",
+      "url": "https://elcomercio.pe/politica/heber-lopez-suspension-de-120-dias-pasa-a-manos-del-pleno-cuantas-faltas-eticas-cometio-noticia/",
+      "publishedAt": "Sat, 19 Dec 2026 10:36:00 +0000",
+      "politicalScore": 4,
+      "eventKey": "peru-gobernabilidad-peru-gobernabilidad-heber-lopez",
+      "firstSeenAt": "2026-12-19T11:43:37.606Z",
+      "lastSeenAt": "2026-12-19T11:43:37.606Z",
+      "seenCount": 1
+    },
+    {
+      "id": "6bc2fb126190b065",
+      "country": "Chile",
+      "source": "CIPER",
+      "sourceType": "Investigacion",
+      "topic": "Probidad",
+      "priority": "Media",
+      "title": "Día Nacional contra el Femicidio: el Estado sabía y llegó tarde",
+      "summary": "La entrada Día Nacional contra el Femicidio: el Estado sabía y llegó tarde se publicó primero en CIPER Chile .",
+      "url": "https://www.ciperchile.cl/2026/12/19/dia-nacional-contra-el-femicidio-el-estado-sabia-y-llego-tarde/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=dia-nacional-contra-el-femicidio-el-estado-sabia-y-llego-tarde",
+      "publishedAt": "Sat, 19 Dec 2026 08:00:40 +0000",
+      "politicalScore": 4,
+      "eventKey": "chile-probidad-chile-probidad-nacional-femicidio",
+      "firstSeenAt": "2026-12-19T11:43:37.606Z",
+      "lastSeenAt": "2026-12-19T11:43:37.606Z",
+      "seenCount": 1
+    },
+    {
+      "id": "f6cdd3dc2db7721c",
+      "country": "Nicaragua",
+      "source": "Confidencial",
+      "sourceType": "Investigacion",
+      "topic": "Instituciones",
+      "priority": "Media",
+      "title": "Soberanías transaccionales",
+      "summary": "Tony Wood, historiador de la Universidad de Denver, en Colorado, quien ha seguido de cerca el relanzamiento imperial de Rusia en las últimas décadas, y el reajuste que ha producido en las naciones vecinas del centro y el este de Europa, del Báltico y del Asia ",
+      "url": "https://confidencial.digital/opinion/soberanias-transaccionales/",
+      "publishedAt": "Sat, 19 Dec 2026 07:10:00 +0000",
+      "politicalScore": 4,
+      "eventKey": "nicaragua-instituciones-nicaragua-instituciones-soberanias-transaccionales",
+      "firstSeenAt": "2026-12-19T11:43:37.606Z",
+      "lastSeenAt": "2026-12-19T11:43:37.606Z",
+      "seenCount": 1
+    },
+    {
+      "id": "0ac74070ee36d077",
+      "country": "Nicaragua",
+      "source": "Confidencial",
+      "sourceType": "Investigacion",
+      "topic": "Diplomacia",
+      "priority": "Media",
+      "title": "La ruptura de las relaciones diplomáticas de Colombia con Cuba y con Nicaragua",
+      "summary": "El pasado 15 de diciembre del 2026, Colombia anunció oficialmente mediante su aparato diplomático la ruptura de sus relaciones diplomática con Nicaragua, en razón de la situación de los derechos humanos en Nicaragua así como con Cuba. Se trata de una nueva ini",
+      "url": "https://confidencial.digital/opinion/la-ruptura-de-las-relaciones-diplomaticas-de-colombia-con-cuba-y-con-nicaragua/",
+      "publishedAt": "Sat, 19 Dec 2026 07:05:00 +0000",
+      "politicalScore": 4,
+      "eventKey": "nicaragua-diplomacia-nicaragua-diplomacia-ruptura-relaciones",
+      "firstSeenAt": "2026-12-19T11:43:37.606Z",
+      "lastSeenAt": "2026-12-19T11:43:37.606Z",
       "seenCount": 1
     },
     {
@@ -806,8 +973,8 @@
       "publishedAt": "Fri, 18 Dec 2026 23:54:51 +0000",
       "politicalScore": 4,
       "eventKey": "argentina-economia-politica-argentina-economia-politica-milei",
-      "firstSeenAt": "2026-12-19T04:36:57.063Z",
-      "lastSeenAt": "2026-12-19T04:36:57.063Z",
+      "firstSeenAt": "2026-12-19T11:43:37.606Z",
+      "lastSeenAt": "2026-12-19T11:43:37.606Z",
       "seenCount": 1
     },
     {
@@ -823,8 +990,8 @@
       "publishedAt": "Fri, 18 Dec 2026 22:47:31 +0000",
       "politicalScore": 4,
       "eventKey": "argentina-economia-politica-argentina-economia-politica-bunker",
-      "firstSeenAt": "2026-12-19T04:36:57.063Z",
-      "lastSeenAt": "2026-12-19T04:36:57.063Z",
+      "firstSeenAt": "2026-12-19T11:43:37.606Z",
+      "lastSeenAt": "2026-12-19T11:43:37.606Z",
       "seenCount": 1
     },
     {
@@ -840,8 +1007,8 @@
       "publishedAt": "Fri, 18 Dec 2026 07:10:00 +0000",
       "politicalScore": 4,
       "eventKey": "nicaragua-instituciones-nicaragua-instituciones-codictadora-ilegitimidad",
-      "firstSeenAt": "2026-12-19T04:36:57.063Z",
-      "lastSeenAt": "2026-12-19T04:36:57.063Z",
+      "firstSeenAt": "2026-12-19T11:43:37.606Z",
+      "lastSeenAt": "2026-12-19T11:43:37.606Z",
       "seenCount": 1
     },
     {
@@ -857,8 +1024,8 @@
       "publishedAt": "Fri, 18 Dec 2026 07:05:00 +0000",
       "politicalScore": 4,
       "eventKey": "nicaragua-instituciones-nicaragua-instituciones-mensaje-navidad",
-      "firstSeenAt": "2026-12-19T04:36:57.063Z",
-      "lastSeenAt": "2026-12-19T04:36:57.063Z",
+      "firstSeenAt": "2026-12-19T11:43:37.606Z",
+      "lastSeenAt": "2026-12-19T11:43:37.606Z",
       "seenCount": 1
     },
     {
@@ -874,8 +1041,8 @@
       "publishedAt": "Thu, 17 Dec 2026 07:20:00 +0000",
       "politicalScore": 4,
       "eventKey": "nicaragua-instituciones-nicaragua-instituciones-pais-mechones",
-      "firstSeenAt": "2026-12-19T04:36:57.063Z",
-      "lastSeenAt": "2026-12-19T04:36:57.063Z",
+      "firstSeenAt": "2026-12-19T11:43:37.606Z",
+      "lastSeenAt": "2026-12-19T11:43:37.606Z",
       "seenCount": 1
     },
     {
@@ -891,8 +1058,25 @@
       "publishedAt": "Thu, 26 Nov 2026 23:22:30 GMT",
       "politicalScore": 4,
       "eventKey": "espana-gobernabilidad-espana-gobernabilidad-debate-vicepresidentes",
-      "firstSeenAt": "2026-12-19T04:36:57.063Z",
-      "lastSeenAt": "2026-12-19T04:36:57.063Z",
+      "firstSeenAt": "2026-12-19T11:43:37.606Z",
+      "lastSeenAt": "2026-12-19T11:43:37.606Z",
+      "seenCount": 1
+    },
+    {
+      "id": "3e9f8be9a4e5f1e2",
+      "country": "Chile",
+      "source": "CIPER",
+      "sourceType": "Investigacion",
+      "topic": "Economia politica",
+      "priority": "Media",
+      "title": "Estancamiento económico para (casi) todo Chile",
+      "summary": "La entrada Estancamiento económico para (casi) todo Chile se publicó primero en CIPER Chile .",
+      "url": "https://www.ciperchile.cl/2026/12/19/estancamiento-economico-para-casi-todo-chile/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=estancamiento-economico-para-casi-todo-chile",
+      "publishedAt": "Sat, 19 Dec 2026 08:00:30 +0000",
+      "politicalScore": 3,
+      "eventKey": "chile-economia-politica-chile-economia-politica-estancamiento",
+      "firstSeenAt": "2026-12-19T11:43:37.606Z",
+      "lastSeenAt": "2026-12-19T11:43:37.606Z",
       "seenCount": 1
     },
     {
@@ -908,8 +1092,8 @@
       "publishedAt": "Sat, 19 Dec 2026 00:07:39 -0300",
       "politicalScore": 3,
       "eventKey": "uruguay-elecciones-uruguay-elecciones-tiempo-trabajo",
-      "firstSeenAt": "2026-12-19T04:36:57.063Z",
-      "lastSeenAt": "2026-12-19T04:36:57.063Z",
+      "firstSeenAt": "2026-12-19T11:43:37.606Z",
+      "lastSeenAt": "2026-12-19T11:43:37.606Z",
       "seenCount": 1
     },
     {
@@ -925,8 +1109,8 @@
       "publishedAt": "Sat, 19 Dec 2026 00:07:38 -0300",
       "politicalScore": 3,
       "eventKey": "uruguay-elecciones-uruguay-elecciones-representacion-precaria",
-      "firstSeenAt": "2026-12-19T04:36:57.063Z",
-      "lastSeenAt": "2026-12-19T04:36:57.063Z",
+      "firstSeenAt": "2026-12-19T11:43:37.606Z",
+      "lastSeenAt": "2026-12-19T11:43:37.606Z",
       "seenCount": 1
     },
     {
@@ -942,25 +1126,8 @@
       "publishedAt": "Fri, 18 Dec 2026 21:16:14 +0000",
       "politicalScore": 3,
       "eventKey": "cuba-sociedad-cuba-sociedad-detenida-tiempo",
-      "firstSeenAt": "2026-12-19T04:36:57.063Z",
-      "lastSeenAt": "2026-12-19T04:36:57.063Z",
-      "seenCount": 1
-    },
-    {
-      "id": "fcb5009e49375608",
-      "country": "Colombia",
-      "source": "La Silla Vacia",
-      "sourceType": "Analisis",
-      "topic": "Economia politica",
-      "priority": "Media",
-      "title": "Banco de la República sube la tasa de interés 25 puntos básicos",
-      "summary": "Es el alza más alta desde la recuperación económica por el covid. La inflación y el mínimo incidieron en el aumento. The post Banco de la República sube la tasa de interés 25 puntos básicos appeared first on La Silla Vacía .",
-      "url": "https://www.lasillavacia.com/en-vivo/banco-de-la-republica-sube-la-tasa-de-interes-25-puntos-basicos/",
-      "publishedAt": "Fri, 18 Dec 2026 20:38:56 +0000",
-      "politicalScore": 3,
-      "eventKey": "colombia-economia-politica-colombia-economia-politica-banco",
-      "firstSeenAt": "2026-12-19T04:36:57.063Z",
-      "lastSeenAt": "2026-12-19T04:36:57.063Z",
+      "firstSeenAt": "2026-12-19T11:43:37.606Z",
+      "lastSeenAt": "2026-12-19T11:43:37.606Z",
       "seenCount": 1
     },
     {
@@ -976,8 +1143,8 @@
       "publishedAt": "Fri, 18 Dec 2026 19:30:42 +0000",
       "politicalScore": 3,
       "eventKey": "cuba-diplomacia-cuba-diplomacia-sanciona-primera",
-      "firstSeenAt": "2026-12-19T04:36:57.063Z",
-      "lastSeenAt": "2026-12-19T04:36:57.063Z",
+      "firstSeenAt": "2026-12-19T11:43:37.606Z",
+      "lastSeenAt": "2026-12-19T11:43:37.606Z",
       "seenCount": 1
     },
     {
@@ -993,8 +1160,8 @@
       "publishedAt": "Fri, 18 Dec 2026 15:55:14 +0000",
       "politicalScore": 3,
       "eventKey": "chile-economia-politica-chile-economia-politica-factores",
-      "firstSeenAt": "2026-12-19T04:36:57.063Z",
-      "lastSeenAt": "2026-12-19T04:36:57.063Z",
+      "firstSeenAt": "2026-12-19T11:43:37.606Z",
+      "lastSeenAt": "2026-12-19T11:43:37.606Z",
       "seenCount": 1
     },
     {
@@ -1010,8 +1177,8 @@
       "publishedAt": "Fri, 18 Dec 2026 08:00:08 +0000",
       "politicalScore": 3,
       "eventKey": "chile-probidad-chile-probidad-menos-alumnos",
-      "firstSeenAt": "2026-12-19T04:36:57.063Z",
-      "lastSeenAt": "2026-12-19T04:36:57.063Z",
+      "firstSeenAt": "2026-12-19T11:43:37.606Z",
+      "lastSeenAt": "2026-12-19T11:43:37.606Z",
       "seenCount": 1
     },
     {
@@ -1027,8 +1194,8 @@
       "publishedAt": "Fri, 18 Dec 2026 06:28:00 +0000",
       "politicalScore": 3,
       "eventKey": "nicaragua-instituciones-nicaragua-instituciones-enatrel-oculta",
-      "firstSeenAt": "2026-12-19T04:36:57.063Z",
-      "lastSeenAt": "2026-12-19T04:36:57.063Z",
+      "firstSeenAt": "2026-12-19T11:43:37.606Z",
+      "lastSeenAt": "2026-12-19T11:43:37.606Z",
       "seenCount": 1
     },
     {
@@ -1044,8 +1211,8 @@
       "publishedAt": "Fri, 18 Dec 2026 00:02:07 +0000",
       "politicalScore": 3,
       "eventKey": "chile-probidad-chile-probidad-bronces-permitia",
-      "firstSeenAt": "2026-12-19T04:36:57.063Z",
-      "lastSeenAt": "2026-12-19T04:36:57.063Z",
+      "firstSeenAt": "2026-12-19T11:43:37.606Z",
+      "lastSeenAt": "2026-12-19T11:43:37.606Z",
       "seenCount": 1
     },
     {
@@ -1061,8 +1228,8 @@
       "publishedAt": "Thu, 17 Dec 2026 22:19:11 +0000",
       "politicalScore": 3,
       "eventKey": "nicaragua-instituciones-nicaragua-instituciones-destituyen-comisionado",
-      "firstSeenAt": "2026-12-19T04:36:57.063Z",
-      "lastSeenAt": "2026-12-19T04:36:57.063Z",
+      "firstSeenAt": "2026-12-19T11:43:37.606Z",
+      "lastSeenAt": "2026-12-19T11:43:37.606Z",
       "seenCount": 1
     },
     {
@@ -1078,8 +1245,8 @@
       "publishedAt": "Thu, 17 Dec 2026 14:33:35 +0000",
       "politicalScore": 3,
       "eventKey": "chile-probidad-chile-probidad-bronces-costo",
-      "firstSeenAt": "2026-12-19T04:36:57.063Z",
-      "lastSeenAt": "2026-12-19T04:36:57.063Z",
+      "firstSeenAt": "2026-12-19T11:43:37.606Z",
+      "lastSeenAt": "2026-12-19T11:43:37.606Z",
       "seenCount": 1
     },
     {
@@ -1095,8 +1262,8 @@
       "publishedAt": "Thu, 17 Dec 2026 08:00:16 +0000",
       "politicalScore": 3,
       "eventKey": "chile-probidad-chile-probidad-maternidad-deberia",
-      "firstSeenAt": "2026-12-19T04:36:57.063Z",
-      "lastSeenAt": "2026-12-19T04:36:57.063Z",
+      "firstSeenAt": "2026-12-19T11:43:37.606Z",
+      "lastSeenAt": "2026-12-19T11:43:37.606Z",
       "seenCount": 1
     },
     {
@@ -1112,8 +1279,8 @@
       "publishedAt": "Wed, 16 Dec 2026 16:15:43 +0000",
       "politicalScore": 3,
       "eventKey": "chile-probidad-chile-probidad-informe-advierte",
-      "firstSeenAt": "2026-12-19T04:36:57.063Z",
-      "lastSeenAt": "2026-12-19T04:36:57.063Z",
+      "firstSeenAt": "2026-12-19T11:43:37.606Z",
+      "lastSeenAt": "2026-12-19T11:43:37.606Z",
       "seenCount": 1
     },
     {
@@ -1129,8 +1296,8 @@
       "publishedAt": "Wed, 16 Dec 2026 16:10:11 +0000",
       "politicalScore": 3,
       "eventKey": "nicaragua-diplomacia-nicaragua-diplomacia-cuba-anuncia",
-      "firstSeenAt": "2026-12-19T04:36:57.063Z",
-      "lastSeenAt": "2026-12-19T04:36:57.063Z",
+      "firstSeenAt": "2026-12-19T11:43:37.606Z",
+      "lastSeenAt": "2026-12-19T11:43:37.606Z",
       "seenCount": 1
     },
     {
@@ -1146,59 +1313,8 @@
       "publishedAt": "Wed, 16 Dec 2026 15:12:45 +0000",
       "politicalScore": 3,
       "eventKey": "chile-probidad-chile-probidad-cinco-proyectos",
-      "firstSeenAt": "2026-12-19T04:36:57.063Z",
-      "lastSeenAt": "2026-12-19T04:36:57.063Z",
-      "seenCount": 1
-    },
-    {
-      "id": "d7e3e8bbe6cb00a3",
-      "country": "Chile",
-      "source": "CIPER",
-      "sourceType": "Investigacion",
-      "topic": "Probidad",
-      "priority": "Media",
-      "title": "Codelco según Fontaine y Quiroz, o de la ignorancia de lo público",
-      "summary": "La entrada Codelco según Fontaine y Quiroz, o de la ignorancia de lo público se publicó primero en CIPER Chile .",
-      "url": "https://www.ciperchile.cl/2026/12/16/codelco-segun-fontaine-y-quiroz-o-de-la-ignorancia-de-lo-publico/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=codelco-segun-fontaine-y-quiroz-o-de-la-ignorancia-de-lo-publico",
-      "publishedAt": "Wed, 16 Dec 2026 08:00:30 +0000",
-      "politicalScore": 3,
-      "eventKey": "chile-probidad-chile-probidad-codelco-segun",
-      "firstSeenAt": "2026-12-19T04:36:57.063Z",
-      "lastSeenAt": "2026-12-19T04:36:57.063Z",
-      "seenCount": 1
-    },
-    {
-      "id": "fdae0b951f0e5563",
-      "country": "Chile",
-      "source": "CIPER",
-      "sourceType": "Investigacion",
-      "topic": "Probidad",
-      "priority": "Media",
-      "title": "El supuesto de Quiroz y Teatinos 120",
-      "summary": "La entrada El supuesto de Quiroz y Teatinos 120 se publicó primero en CIPER Chile .",
-      "url": "https://www.ciperchile.cl/2026/12/16/el-supuesto-de-quiroz-y-teatinos-120/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=el-supuesto-de-quiroz-y-teatinos-120",
-      "publishedAt": "Wed, 16 Dec 2026 08:00:01 +0000",
-      "politicalScore": 3,
-      "eventKey": "chile-probidad-chile-probidad-supuesto-quiroz",
-      "firstSeenAt": "2026-12-19T04:36:57.063Z",
-      "lastSeenAt": "2026-12-19T04:36:57.063Z",
-      "seenCount": 1
-    },
-    {
-      "id": "beb35792b78acc35",
-      "country": "Chile",
-      "source": "CIPER",
-      "sourceType": "Investigacion",
-      "topic": "Probidad",
-      "priority": "Media",
-      "title": "Nacidos fuera de plazo",
-      "summary": "La entrada Nacidos fuera de plazo se publicó primero en CIPER Chile .",
-      "url": "https://www.ciperchile.cl/2026/12/15/nacidos-fuera-de-plazo/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=nacidos-fuera-de-plazo",
-      "publishedAt": "Wed, 16 Dec 2026 01:25:24 +0000",
-      "politicalScore": 3,
-      "eventKey": "chile-probidad-chile-probidad-nacidos-fuera",
-      "firstSeenAt": "2026-12-19T04:36:57.063Z",
-      "lastSeenAt": "2026-12-19T04:36:57.063Z",
+      "firstSeenAt": "2026-12-19T11:43:37.606Z",
+      "lastSeenAt": "2026-12-19T11:43:37.606Z",
       "seenCount": 1
     }
   ]
