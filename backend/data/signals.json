@@ -1,36 +1,25 @@
 {
-  "generatedAt": "2026-12-20T04:24:43.699Z",
-  "count": 68,
+  "generatedAt": "2026-12-20T11:50:59.487Z",
+  "count": 61,
   "failures": [
+    {
+      "source": "efecto-cocuyo-venezuela",
+      "error": "403 Forbidden"
+    },
     {
       "source": "primicias-ecuador",
       "error": "Maximum nested tags exceeded"
     }
   ],
   "stats": {
-    "generatedAt": "2026-12-20T04:24:43.699Z",
-    "activeSignals": 68,
-    "archiveSignals": 126,
+    "generatedAt": "2026-12-20T11:50:59.487Z",
+    "activeSignals": 61,
+    "archiveSignals": 119,
     "countriesCovered": 8,
-    "highPrioritySignals": 25,
-    "averagePoliticalScore": 6
+    "highPrioritySignals": 23,
+    "averagePoliticalScore": 5.97
   },
   "briefings": [
-    {
-      "country": "Nicaragua",
-      "priority": "Alta",
-      "leadTitle": "EE. UU. advierte que intensificarán deportaciones en 2027, según zar de la frontera",
-      "leadUrl": "https://confidencial.digital/mundo/zar-de-la-frontera-de-ee-uu-advierte-que-intensificaran-deportaciones-en-2027/",
-      "focusTopics": [
-        "Elecciones",
-        "Instituciones"
-      ],
-      "topSources": [
-        "Confidencial"
-      ],
-      "signalCount": 15,
-      "summary": "Foco en Elecciones, Instituciones. Vigilar Confidencial y Confidencial."
-    },
     {
       "country": "Chile",
       "priority": "Alta",
@@ -62,11 +51,28 @@
       "summary": "Foco en Seguridad, Economia politica. Vigilar La Nacion y La Nacion."
     },
     {
+      "country": "Nicaragua",
+      "priority": "Alta",
+      "leadTitle": "EE. UU. advierte que intensificarán deportaciones en 2027, según zar de la frontera",
+      "leadUrl": "https://confidencial.digital/mundo/zar-de-la-frontera-de-ee-uu-advierte-que-intensificaran-deportaciones-en-2027/",
+      "focusTopics": [
+        "Elecciones",
+        "Instituciones",
+        "Seguridad"
+      ],
+      "topSources": [
+        "Confidencial"
+      ],
+      "signalCount": 13,
+      "summary": "Foco en Elecciones, Instituciones, Seguridad. Vigilar Confidencial y Confidencial."
+    },
+    {
       "country": "Colombia",
       "priority": "Alta",
-      "leadTitle": "El Congreso firmó en blanco",
-      "leadUrl": "https://www.lasillavacia.com/opinion/el-congreso-firmo-en-blanco/",
+      "leadTitle": "Claves políticas de una tributaria que acercó al gobierno y al Congreso",
+      "leadUrl": "https://www.lasillavacia.com/silla-nacional/claves-politicas-de-una-tributaria-que-acerco-al-gobierno-y-al-congreso/",
       "focusTopics": [
+        "Instituciones",
         "Gobernabilidad",
         "Seguridad"
       ],
@@ -74,13 +80,13 @@
         "La Silla Vacia"
       ],
       "signalCount": 8,
-      "summary": "Foco en Gobernabilidad, Seguridad. Vigilar La Silla Vacia y La Silla Vacia."
+      "summary": "Foco en Instituciones, Gobernabilidad, Seguridad. Vigilar La Silla Vacia y La Silla Vacia."
     },
     {
       "country": "Espana",
       "priority": "Alta",
-      "leadTitle": "PP y Vox serán más inflexibles en el Congreso con la formación de grupos y el acatamiento de los diputados",
-      "leadUrl": "https://elpais.com/espana/2026-12-19/pp-y-vox-seran-mas-inflexibles-en-el-congreso-con-la-formacion-de-grupos-y-el-acatamiento-de-los-diputados.html",
+      "leadTitle": "El PP y Vox ultiman su primer reparto de poder con el control de las Cortes",
+      "leadUrl": "https://elpais.com/espana/2026-12-20/el-pp-y-vox-ultiman-su-primer-reparto-de-poder-con-el-control-de-las-cortes.html",
       "focusTopics": [
         "Instituciones",
         "Economia politica",
@@ -90,23 +96,8 @@
         "El Pais",
         "El Mundo"
       ],
-      "signalCount": 5,
+      "signalCount": 4,
       "summary": "Foco en Instituciones, Economia politica, Gobernabilidad. Vigilar El Pais y El Pais."
-    },
-    {
-      "country": "Venezuela",
-      "priority": "Alta",
-      "leadTitle": "EEUU reconoce inmunidad judicial a Delcy Rodríguez &#8220;mientras permanezca en el cargo&#8221;",
-      "leadUrl": "https://efectococuyo.com/politica/eeuu-reconoce-inmunidad-judicial-a-delcy-rodriguez-mientras-permanezca-en-el-cargo/",
-      "focusTopics": [
-        "Diplomacia",
-        "Instituciones"
-      ],
-      "topSources": [
-        "Efecto Cocuyo"
-      ],
-      "signalCount": 5,
-      "summary": "Foco en Diplomacia, Instituciones. Vigilar Efecto Cocuyo y Efecto Cocuyo."
     },
     {
       "country": "Uruguay",
@@ -136,6 +127,20 @@
       ],
       "signalCount": 7,
       "summary": "Foco en Economia politica, Diplomacia. Vigilar 14ymedio y 14ymedio."
+    },
+    {
+      "country": "Peru",
+      "priority": "Media",
+      "leadTitle": "Iber Maraví: testigo clave que lo acusó, fingió estar muerto y ahora tiene otra identidad",
+      "leadUrl": "https://elcomercio.pe/politica/iber-maravi-testigo-clave-juan-alarcon-doble-identidad-reniec-pnp-juntos-por-el-peru-terrorismo-noticia/",
+      "focusTopics": [
+        "Gobernabilidad"
+      ],
+      "topSources": [
+        "El Comercio"
+      ],
+      "signalCount": 1,
+      "summary": "Foco en Gobernabilidad. Vigilar El Comercio."
     }
   ],
   "signals": [
@@ -152,8 +157,8 @@
       "publishedAt": "Sat, 19 Dec 2026 13:51:47 +0000",
       "politicalScore": 17,
       "eventKey": "argentina-seguridad-argentina-seguridad-pension-vitalicia",
-      "firstSeenAt": "2026-12-20T04:24:43.699Z",
-      "lastSeenAt": "2026-12-20T04:24:43.699Z",
+      "firstSeenAt": "2026-12-20T11:50:59.487Z",
+      "lastSeenAt": "2026-12-20T11:50:59.487Z",
       "seenCount": 1
     },
     {
@@ -169,8 +174,8 @@
       "publishedAt": "Sun, 20 Dec 2026 04:17:02 +0000",
       "politicalScore": 13,
       "eventKey": "nicaragua-elecciones-nicaragua-elecciones-advierte-intensificaran",
-      "firstSeenAt": "2026-12-20T04:24:43.699Z",
-      "lastSeenAt": "2026-12-20T04:24:43.699Z",
+      "firstSeenAt": "2026-12-20T11:50:59.487Z",
+      "lastSeenAt": "2026-12-20T11:50:59.487Z",
       "seenCount": 1
     },
     {
@@ -186,25 +191,42 @@
       "publishedAt": "Sat, 19 Dec 2026 06:00:35 +0000",
       "politicalScore": 13,
       "eventKey": "argentina-economia-politica-argentina-economia-politica-juez",
-      "firstSeenAt": "2026-12-20T04:24:43.699Z",
-      "lastSeenAt": "2026-12-20T04:24:43.699Z",
+      "firstSeenAt": "2026-12-20T11:50:59.487Z",
+      "lastSeenAt": "2026-12-20T11:50:59.487Z",
       "seenCount": 1
     },
     {
-      "id": "a5e2392e86aba88f",
-      "country": "Nicaragua",
-      "source": "Confidencial",
-      "sourceType": "Investigacion",
+      "id": "9b3c1308bb1cfbd4",
+      "country": "Colombia",
+      "source": "La Silla Vacia",
+      "sourceType": "Analisis",
       "topic": "Instituciones",
       "priority": "Alta",
-      "title": "Eliminan Enabas, Parlacen borrado de la Constitución y crean nuevo ministerio",
-      "summary": "Los diputados sandinistas que controlan la Asamblea Nacional de Nicaragua aprobaron tres iniciativas de ley que eliminan la Empresa Nicaragüense de Alimentos Básicos (ENABAS), crean el Ministerio para la Vida, Mujer y Familia y reforman por quinta vez en 2026,",
-      "url": "https://confidencial.digital/noticias/eliminan-enabas-parlacen-borrado-de-la-constitucion-y-crean-nuevo-ministerio/",
-      "publishedAt": "Thu, 17 Dec 2026 18:52:35 +0000",
-      "politicalScore": 13,
-      "eventKey": "nicaragua-instituciones-nicaragua-instituciones-eliminan-enabas",
-      "firstSeenAt": "2026-12-20T04:24:43.699Z",
-      "lastSeenAt": "2026-12-20T04:24:43.699Z",
+      "title": "Claves políticas de una tributaria que acercó al gobierno y al Congreso",
+      "summary": "De la Espriella le hizo más recortes al proyecto que el propio Congreso. Los ministros estuvieron presentes en el debate. The post Claves políticas de una tributaria que acercó al gobierno y al Congreso appeared first on La Silla Vacía .",
+      "url": "https://www.lasillavacia.com/silla-nacional/claves-politicas-de-una-tributaria-que-acerco-al-gobierno-y-al-congreso/",
+      "publishedAt": "Sun, 20 Dec 2026 06:00:00 +0000",
+      "politicalScore": 12,
+      "eventKey": "colombia-instituciones-colombia-instituciones-claves-politicas",
+      "firstSeenAt": "2026-12-20T11:50:59.487Z",
+      "lastSeenAt": "2026-12-20T11:50:59.487Z",
+      "seenCount": 1
+    },
+    {
+      "id": "e2e484bff1f7fceb",
+      "country": "Espana",
+      "source": "El Pais",
+      "sourceType": "Generalista",
+      "topic": "Instituciones",
+      "priority": "Alta",
+      "title": "El PP y Vox ultiman su primer reparto de poder con el control de las Cortes",
+      "summary": "Los populares dan por hecho que cerrarán antes del miércoles el acuerdo para las mesas del Congreso y el Senado, mientras siguen abiertas las negociaciones en secreto sobre el programa y la composición del Gobierno",
+      "url": "https://elpais.com/espana/2026-12-20/el-pp-y-vox-ultiman-su-primer-reparto-de-poder-con-el-control-de-las-cortes.html",
+      "publishedAt": "Sun, 20 Dec 2026 04:30:01 GMT",
+      "politicalScore": 11,
+      "eventKey": "espana-instituciones-espana-instituciones-ultiman-primer",
+      "firstSeenAt": "2026-12-20T11:50:59.487Z",
+      "lastSeenAt": "2026-12-20T11:50:59.487Z",
       "seenCount": 1
     },
     {
@@ -220,8 +242,8 @@
       "publishedAt": "Sat, 19 Dec 2026 22:57:16 +0000",
       "politicalScore": 11,
       "eventKey": "argentina-economia-politica-argentina-economia-politica-gobierno",
-      "firstSeenAt": "2026-12-20T04:24:43.699Z",
-      "lastSeenAt": "2026-12-20T04:24:43.699Z",
+      "firstSeenAt": "2026-12-20T11:50:59.487Z",
+      "lastSeenAt": "2026-12-20T11:50:59.487Z",
       "seenCount": 1
     },
     {
@@ -237,42 +259,25 @@
       "publishedAt": "Sat, 19 Dec 2026 15:44:04 +0000",
       "politicalScore": 11,
       "eventKey": "argentina-instituciones-argentina-instituciones-elevan-juicio",
-      "firstSeenAt": "2026-12-20T04:24:43.699Z",
-      "lastSeenAt": "2026-12-20T04:24:43.699Z",
+      "firstSeenAt": "2026-12-20T11:50:59.487Z",
+      "lastSeenAt": "2026-12-20T11:50:59.487Z",
       "seenCount": 1
     },
     {
-      "id": "ae85c49e2338b024",
+      "id": "4d79757942a5bb42",
       "country": "Argentina",
       "source": "La Nacion",
       "sourceType": "Generalista",
-      "topic": "Seguridad",
+      "topic": "Economia politica",
       "priority": "Alta",
-      "title": "Rosatti consideró que los juicios por la violencia de los años 70 debieron alcanzar también a las organizaciones guerrilleras",
-      "summary": "Durante la defensa de su tesis doctoral en Filosofía, el presidente de la Corte advirtió que el proceso de judicialización está llegando a su fin por “cuestiones biológicas” sin que se haya alcanzado una “reconciliación amplia”",
-      "url": "https://www.lanacion.com.ar/politica/rosatti-considero-que-los-juicios-por-la-violencia-de-los-anos-70-debieron-alcanzar-tambien-a-las-nid18122026/",
-      "publishedAt": "Sat, 19 Dec 2026 00:07:35 +0000",
-      "politicalScore": 11,
-      "eventKey": "argentina-seguridad-argentina-seguridad-rosatti-considero",
-      "firstSeenAt": "2026-12-20T04:24:43.699Z",
-      "lastSeenAt": "2026-12-20T04:24:43.699Z",
-      "seenCount": 1
-    },
-    {
-      "id": "cd3b945652e0f43d",
-      "country": "Colombia",
-      "source": "La Silla Vacia",
-      "sourceType": "Analisis",
-      "topic": "Gobernabilidad",
-      "priority": "Alta",
-      "title": "El Congreso firmó en blanco",
-      "summary": "\"La pregunta no es si el Gobierno puede reorganizar el Estado. Porque sí puede. La pregunta es quién vigila el lápiz cuando el Congreso ya lo soltó\". The post El Congreso firmó en blanco appeared first on La Silla Vacía .",
-      "url": "https://www.lasillavacia.com/opinion/el-congreso-firmo-en-blanco/",
-      "publishedAt": "Sat, 19 Dec 2026 14:06:17 +0000",
-      "politicalScore": 10,
-      "eventKey": "colombia-gobernabilidad-colombia-gobernabilidad-congreso-firmo",
-      "firstSeenAt": "2026-12-20T04:24:43.699Z",
-      "lastSeenAt": "2026-12-20T04:24:43.699Z",
+      "title": "En el primer año de Tapia al frente de Ceamse, el gasto en sueldos de altos cargos creció 44% por arriba de la inflación",
+      "summary": "El dato surge de los estados contables de la empresa que se encarga del tratamiento de los residuos urbanos en el área metropolitana; los vínculos del presidente de la AFA con los intendentes y la posibilidad de una candidatura",
+      "url": "https://www.lanacion.com.ar/politica/en-el-primer-ano-de-tapia-al-frente-de-ceamse-el-gasto-en-sueldos-de-altos-cargos-crecio-44-por-nid20122026/",
+      "publishedAt": "Sun, 20 Dec 2026 10:16:09 +0000",
+      "politicalScore": 9,
+      "eventKey": "argentina-economia-politica-argentina-economia-politica-primer",
+      "firstSeenAt": "2026-12-20T11:50:59.487Z",
+      "lastSeenAt": "2026-12-20T11:50:59.487Z",
       "seenCount": 1
     },
     {
@@ -288,8 +293,8 @@
       "publishedAt": "Sat, 19 Dec 2026 16:08:18 +0000",
       "politicalScore": 9,
       "eventKey": "argentina-elecciones-argentina-elecciones-roberto-fernandez",
-      "firstSeenAt": "2026-12-20T04:24:43.699Z",
-      "lastSeenAt": "2026-12-20T04:24:43.699Z",
+      "firstSeenAt": "2026-12-20T11:50:59.487Z",
+      "lastSeenAt": "2026-12-20T11:50:59.487Z",
       "seenCount": 1
     },
     {
@@ -305,25 +310,8 @@
       "publishedAt": "Sat, 19 Dec 2026 14:58:57 +0000",
       "politicalScore": 9,
       "eventKey": "argentina-elecciones-argentina-elecciones-corte-dara",
-      "firstSeenAt": "2026-12-20T04:24:43.699Z",
-      "lastSeenAt": "2026-12-20T04:24:43.699Z",
-      "seenCount": 1
-    },
-    {
-      "id": "468b43b57cac5f73",
-      "country": "Espana",
-      "source": "El Pais",
-      "sourceType": "Generalista",
-      "topic": "Instituciones",
-      "priority": "Alta",
-      "title": "PP y Vox serán más inflexibles en el Congreso con la formación de grupos y el acatamiento de los diputados",
-      "summary": "Los populares defienden que no haya condicionantes al prometer la Constitución, pero el Tribunal de Garantías avaló las fórmulas de los independentistas por imperativo legal",
-      "url": "https://elpais.com/espana/2026-12-19/pp-y-vox-seran-mas-inflexibles-en-el-congreso-con-la-formacion-de-grupos-y-el-acatamiento-de-los-diputados.html",
-      "publishedAt": "Sat, 19 Dec 2026 04:30:01 GMT",
-      "politicalScore": 9,
-      "eventKey": "espana-instituciones-espana-instituciones-seran-inflexibles",
-      "firstSeenAt": "2026-12-20T04:24:43.699Z",
-      "lastSeenAt": "2026-12-20T04:24:43.699Z",
+      "firstSeenAt": "2026-12-20T11:50:59.487Z",
+      "lastSeenAt": "2026-12-20T11:50:59.487Z",
       "seenCount": 1
     },
     {
@@ -339,8 +327,8 @@
       "publishedAt": "Fri, 18 Dec 2026 14:45:00 +0000",
       "politicalScore": 9,
       "eventKey": "nicaragua-instituciones-nicaragua-instituciones-jueza-pospone",
-      "firstSeenAt": "2026-12-20T04:24:43.699Z",
-      "lastSeenAt": "2026-12-20T04:24:43.699Z",
+      "firstSeenAt": "2026-12-20T11:50:59.487Z",
+      "lastSeenAt": "2026-12-20T11:50:59.487Z",
       "seenCount": 1
     },
     {
@@ -356,8 +344,8 @@
       "publishedAt": "Sat, 19 Dec 2026 23:30:00 +0000",
       "politicalScore": 8,
       "eventKey": "colombia-gobernabilidad-colombia-gobernabilidad-quedo-tributaria",
-      "firstSeenAt": "2026-12-20T04:24:43.699Z",
-      "lastSeenAt": "2026-12-20T04:24:43.699Z",
+      "firstSeenAt": "2026-12-20T11:50:59.487Z",
+      "lastSeenAt": "2026-12-20T11:50:59.487Z",
       "seenCount": 1
     },
     {
@@ -373,8 +361,25 @@
       "publishedAt": "Sat, 19 Dec 2026 14:53:08 -0300",
       "politicalScore": 8,
       "eventKey": "uruguay-instituciones-uruguay-instituciones-consulado-uruguayo",
-      "firstSeenAt": "2026-12-20T04:24:43.699Z",
-      "lastSeenAt": "2026-12-20T04:24:43.699Z",
+      "firstSeenAt": "2026-12-20T11:50:59.487Z",
+      "lastSeenAt": "2026-12-20T11:50:59.487Z",
+      "seenCount": 1
+    },
+    {
+      "id": "6b80a46b08bb04bd",
+      "country": "Espana",
+      "source": "El Pais",
+      "sourceType": "Generalista",
+      "topic": "Economia politica",
+      "priority": "Alta",
+      "title": "Todo listo para el indulto al ex fiscal general: “No podemos no hacerlo”",
+      "summary": "El Gobierno tiene a punto los argumentos jurídicos para aplicar la medida a García Ortiz, a la espera de la decisión de Sánchez. El Consejo de Ministros del lunes prorrogará medidas sociales",
+      "url": "https://elpais.com/espana/2026-12-20/todo-listo-para-el-indulto-al-ex-fiscal-general-no-podemos-no-hacerlo.html",
+      "publishedAt": "Sun, 20 Dec 2026 04:30:01 GMT",
+      "politicalScore": 7,
+      "eventKey": "espana-economia-politica-espana-economia-politica-todo",
+      "firstSeenAt": "2026-12-20T11:50:59.487Z",
+      "lastSeenAt": "2026-12-20T11:50:59.487Z",
       "seenCount": 1
     },
     {
@@ -390,8 +395,8 @@
       "publishedAt": "Sat, 19 Dec 2026 23:18:19 +0000",
       "politicalScore": 7,
       "eventKey": "colombia-seguridad-colombia-seguridad-abelardo-ordena",
-      "firstSeenAt": "2026-12-20T04:24:43.699Z",
-      "lastSeenAt": "2026-12-20T04:24:43.699Z",
+      "firstSeenAt": "2026-12-20T11:50:59.487Z",
+      "lastSeenAt": "2026-12-20T11:50:59.487Z",
       "seenCount": 1
     },
     {
@@ -407,25 +412,8 @@
       "publishedAt": "Sat, 19 Dec 2026 20:47:05 +0000",
       "politicalScore": 7,
       "eventKey": "colombia-gobernabilidad-colombia-gobernabilidad-listos-conciliadores",
-      "firstSeenAt": "2026-12-20T04:24:43.699Z",
-      "lastSeenAt": "2026-12-20T04:24:43.699Z",
-      "seenCount": 1
-    },
-    {
-      "id": "26cd40dec0dbe46d",
-      "country": "Venezuela",
-      "source": "Efecto Cocuyo",
-      "sourceType": "Digital",
-      "topic": "Diplomacia",
-      "priority": "Alta",
-      "title": "EEUU reconoce inmunidad judicial a Delcy Rodríguez &#8220;mientras permanezca en el cargo&#8221;",
-      "summary": "Ese reconocimiento llevó a un juez federal de Miami a desestimar las reclamaciones presentadas contra Rodríguez por torturas, secuestros y otros delitos",
-      "url": "https://efectococuyo.com/politica/eeuu-reconoce-inmunidad-judicial-a-delcy-rodriguez-mientras-permanezca-en-el-cargo/",
-      "publishedAt": "Sat, 19 Dec 2026 18:48:10 +0000",
-      "politicalScore": 7,
-      "eventKey": "venezuela-diplomacia-venezuela-diplomacia-eeuu-reconoce",
-      "firstSeenAt": "2026-12-20T04:24:43.699Z",
-      "lastSeenAt": "2026-12-20T04:24:43.699Z",
+      "firstSeenAt": "2026-12-20T11:50:59.487Z",
+      "lastSeenAt": "2026-12-20T11:50:59.487Z",
       "seenCount": 1
     },
     {
@@ -441,25 +429,8 @@
       "publishedAt": "Sat, 19 Dec 2026 17:40:05 +0000",
       "politicalScore": 7,
       "eventKey": "colombia-elecciones-colombia-elecciones-oposicion-cuestiona",
-      "firstSeenAt": "2026-12-20T04:24:43.699Z",
-      "lastSeenAt": "2026-12-20T04:24:43.699Z",
-      "seenCount": 1
-    },
-    {
-      "id": "0455d01ab3f4dfc9",
-      "country": "Venezuela",
-      "source": "Efecto Cocuyo",
-      "sourceType": "Digital",
-      "topic": "Instituciones",
-      "priority": "Alta",
-      "title": "Ni Machado ni González Urrutia figuran entre los indultados por Delcy Rodríguez",
-      "summary": "María Corina Machado tiene cargos por traición a la patria y a González Urrutia un tribunal venezolano le emitió una orden de captura",
-      "url": "https://efectococuyo.com/politica/ni-machado-ni-gonzalez-urrutia-figuran-entre-los-indultados-por-delcy-rodriguez/",
-      "publishedAt": "Sat, 19 Dec 2026 16:32:09 +0000",
-      "politicalScore": 7,
-      "eventKey": "venezuela-instituciones-venezuela-instituciones-machado-gonzalez",
-      "firstSeenAt": "2026-12-20T04:24:43.699Z",
-      "lastSeenAt": "2026-12-20T04:24:43.699Z",
+      "firstSeenAt": "2026-12-20T11:50:59.487Z",
+      "lastSeenAt": "2026-12-20T11:50:59.487Z",
       "seenCount": 1
     },
     {
@@ -475,8 +446,8 @@
       "publishedAt": "Sat, 19 Dec 2026 16:04:23 +0000",
       "politicalScore": 7,
       "eventKey": "argentina-economia-politica-argentina-economia-politica-villarruel",
-      "firstSeenAt": "2026-12-20T04:24:43.699Z",
-      "lastSeenAt": "2026-12-20T04:24:43.699Z",
+      "firstSeenAt": "2026-12-20T11:50:59.487Z",
+      "lastSeenAt": "2026-12-20T11:50:59.487Z",
       "seenCount": 1
     },
     {
@@ -492,8 +463,8 @@
       "publishedAt": "Sat, 19 Dec 2026 11:57:15 +0000",
       "politicalScore": 7,
       "eventKey": "argentina-economia-politica-argentina-economia-politica-cuales",
-      "firstSeenAt": "2026-12-20T04:24:43.699Z",
-      "lastSeenAt": "2026-12-20T04:24:43.699Z",
+      "firstSeenAt": "2026-12-20T11:50:59.487Z",
+      "lastSeenAt": "2026-12-20T11:50:59.487Z",
       "seenCount": 1
     },
     {
@@ -509,8 +480,8 @@
       "publishedAt": "Sat, 19 Dec 2026 02:08:44 +0000",
       "politicalScore": 7,
       "eventKey": "argentina-economia-politica-argentina-economia-politica-javier",
-      "firstSeenAt": "2026-12-20T04:24:43.699Z",
-      "lastSeenAt": "2026-12-20T04:24:43.699Z",
+      "firstSeenAt": "2026-12-20T11:50:59.487Z",
+      "lastSeenAt": "2026-12-20T11:50:59.487Z",
       "seenCount": 1
     },
     {
@@ -526,8 +497,8 @@
       "publishedAt": "Thu, 17 Dec 2026 22:59:16 +0000",
       "politicalScore": 7,
       "eventKey": "chile-economia-politica-chile-economia-politica-sale",
-      "firstSeenAt": "2026-12-20T04:24:43.699Z",
-      "lastSeenAt": "2026-12-20T04:24:43.699Z",
+      "firstSeenAt": "2026-12-20T11:50:59.487Z",
+      "lastSeenAt": "2026-12-20T11:50:59.487Z",
       "seenCount": 1
     },
     {
@@ -543,8 +514,8 @@
       "publishedAt": "Sat, 19 Dec 2026 16:54:34 +0000",
       "politicalScore": 6,
       "eventKey": "nicaragua-seguridad-nicaragua-seguridad-relaciones-cuba",
-      "firstSeenAt": "2026-12-20T04:24:43.699Z",
-      "lastSeenAt": "2026-12-20T04:24:43.699Z",
+      "firstSeenAt": "2026-12-20T11:50:59.487Z",
+      "lastSeenAt": "2026-12-20T11:50:59.487Z",
       "seenCount": 1
     },
     {
@@ -560,8 +531,8 @@
       "publishedAt": "Fri, 18 Dec 2026 15:15:00 +0000",
       "politicalScore": 5,
       "eventKey": "nicaragua-seguridad-nicaragua-seguridad-anuncia-ordenes",
-      "firstSeenAt": "2026-12-20T04:24:43.699Z",
-      "lastSeenAt": "2026-12-20T04:24:43.699Z",
+      "firstSeenAt": "2026-12-20T11:50:59.487Z",
+      "lastSeenAt": "2026-12-20T11:50:59.487Z",
       "seenCount": 1
     },
     {
@@ -577,8 +548,8 @@
       "publishedAt": "Sat, 19 Dec 2026 19:40:00 +0000",
       "politicalScore": 6,
       "eventKey": "colombia-gobernabilidad-colombia-gobernabilidad-cuba-libre",
-      "firstSeenAt": "2026-12-20T04:24:43.699Z",
-      "lastSeenAt": "2026-12-20T04:24:43.699Z",
+      "firstSeenAt": "2026-12-20T11:50:59.487Z",
+      "lastSeenAt": "2026-12-20T11:50:59.487Z",
       "seenCount": 1
     },
     {
@@ -594,8 +565,8 @@
       "publishedAt": "Sat, 19 Dec 2026 18:19:05 +0000",
       "politicalScore": 6,
       "eventKey": "cuba-economia-politica-cuba-economia-politica-diputados",
-      "firstSeenAt": "2026-12-20T04:24:43.699Z",
-      "lastSeenAt": "2026-12-20T04:24:43.699Z",
+      "firstSeenAt": "2026-12-20T11:50:59.487Z",
+      "lastSeenAt": "2026-12-20T11:50:59.487Z",
       "seenCount": 1
     },
     {
@@ -611,8 +582,8 @@
       "publishedAt": "Sat, 19 Dec 2026 15:44:00 +0000",
       "politicalScore": 6,
       "eventKey": "colombia-economia-politica-colombia-economia-politica-bueno",
-      "firstSeenAt": "2026-12-20T04:24:43.699Z",
-      "lastSeenAt": "2026-12-20T04:24:43.699Z",
+      "firstSeenAt": "2026-12-20T11:50:59.487Z",
+      "lastSeenAt": "2026-12-20T11:50:59.487Z",
       "seenCount": 1
     },
     {
@@ -628,8 +599,8 @@
       "publishedAt": "Sat, 19 Dec 2026 15:40:38 +0000",
       "politicalScore": 6,
       "eventKey": "colombia-economia-politica-colombia-economia-politica-camara",
-      "firstSeenAt": "2026-12-20T04:24:43.699Z",
-      "lastSeenAt": "2026-12-20T04:24:43.699Z",
+      "firstSeenAt": "2026-12-20T11:50:59.487Z",
+      "lastSeenAt": "2026-12-20T11:50:59.487Z",
       "seenCount": 1
     },
     {
@@ -645,25 +616,8 @@
       "publishedAt": "Sat, 19 Dec 2026 11:03:20 +0000",
       "politicalScore": 6,
       "eventKey": "chile-probidad-chile-probidad-caida-primer",
-      "firstSeenAt": "2026-12-20T04:24:43.699Z",
-      "lastSeenAt": "2026-12-20T04:24:43.699Z",
-      "seenCount": 1
-    },
-    {
-      "id": "5bd3655d109bccea",
-      "country": "Argentina",
-      "source": "La Nacion",
-      "sourceType": "Generalista",
-      "topic": "Instituciones",
-      "priority": "Media",
-      "title": "Elisa Carrió, exdiputada nacional: “Me parece bien que le saquen la tobillera a Cristina Kirchner”",
-      "summary": "La fundadora de la Coalición Cívica opinó sobre el fallo judicial que flexibilizó la prisión domiciliaria de la expresidenta y explicó: “Siempre quise justicia y que devuelvan el dinero”",
-      "url": "https://www.lanacion.com.ar/politica/elisa-carrio-exdiputada-nacional-me-parece-bien-que-le-saquen-la-tobillera-a-cristina-kirchner-nid18122026/",
-      "publishedAt": "Sat, 19 Dec 2026 01:53:03 +0000",
-      "politicalScore": 6,
-      "eventKey": "argentina-instituciones-argentina-instituciones-elisa-carrio",
-      "firstSeenAt": "2026-12-20T04:24:43.699Z",
-      "lastSeenAt": "2026-12-20T04:24:43.699Z",
+      "firstSeenAt": "2026-12-20T11:50:59.487Z",
+      "lastSeenAt": "2026-12-20T11:50:59.487Z",
       "seenCount": 1
     },
     {
@@ -679,42 +633,8 @@
       "publishedAt": "Fri, 18 Dec 2026 22:48:27 +0000",
       "politicalScore": 6,
       "eventKey": "cuba-economia-politica-cuba-economia-politica-regimen",
-      "firstSeenAt": "2026-12-20T04:24:43.699Z",
-      "lastSeenAt": "2026-12-20T04:24:43.699Z",
-      "seenCount": 1
-    },
-    {
-      "id": "a21020a29ab15051",
-      "country": "Espana",
-      "source": "El Pais",
-      "sourceType": "Generalista",
-      "topic": "Economia politica",
-      "priority": "Media",
-      "title": "La Fiscalía Europea investiga a un diputado electo y exjefe de la Oficina Técnica de Vox",
-      "summary": "La UDEF no pudo descargar el correo electrónico del antiguo asesor de Vox porque está aforado",
-      "url": "https://elpais.com/espana/2026-12-18/la-fiscalia-europea-investiga-a-un-diputado-y-exjefe-de-la-oficina-tecnica-de-vox.html",
-      "publishedAt": "Fri, 18 Dec 2026 19:36:20 GMT",
-      "politicalScore": 6,
-      "eventKey": "espana-economia-politica-espana-economia-politica-fiscalia",
-      "firstSeenAt": "2026-12-20T04:24:43.699Z",
-      "lastSeenAt": "2026-12-20T04:24:43.699Z",
-      "seenCount": 1
-    },
-    {
-      "id": "540b7ff6699fd759",
-      "country": "Nicaragua",
-      "source": "Confidencial",
-      "sourceType": "Investigacion",
-      "topic": "Diplomacia",
-      "priority": "Media",
-      "title": "¿Qué hay detrás de la ruptura de Colombia con Cuba y Nicaragua?",
-      "summary": "Un nuevo rumbo en la política exterior de Colombia. Así lo dejó claro el presidente Abelardo de la Espriella al anunciar la ruptura formal de relaciones diplomáticas con Cuba y Nicaragua. El mandatario ordenó el lunes 14 de diciembre al personal diplomático de",
-      "url": "https://confidencial.digital/mundo/que-hay-detras-de-la-ruptura-de-colombia-con-cuba-y-nicaragua/",
-      "publishedAt": "Thu, 17 Dec 2026 15:00:00 +0000",
-      "politicalScore": 6,
-      "eventKey": "nicaragua-diplomacia-nicaragua-diplomacia-detras-ruptura",
-      "firstSeenAt": "2026-12-20T04:24:43.699Z",
-      "lastSeenAt": "2026-12-20T04:24:43.699Z",
+      "firstSeenAt": "2026-12-20T11:50:59.487Z",
+      "lastSeenAt": "2026-12-20T11:50:59.487Z",
       "seenCount": 1
     },
     {
@@ -730,8 +650,25 @@
       "publishedAt": "Wed, 16 Dec 2026 17:50:25 +0000",
       "politicalScore": 6,
       "eventKey": "chile-probidad-chile-probidad-declaracion-agencia",
-      "firstSeenAt": "2026-12-20T04:24:43.699Z",
-      "lastSeenAt": "2026-12-20T04:24:43.699Z",
+      "firstSeenAt": "2026-12-20T11:50:59.487Z",
+      "lastSeenAt": "2026-12-20T11:50:59.487Z",
+      "seenCount": 1
+    },
+    {
+      "id": "d633dd48765ff9b4",
+      "country": "Argentina",
+      "source": "La Nacion",
+      "sourceType": "Generalista",
+      "topic": "Economia politica",
+      "priority": "Media",
+      "title": "Cristian Auguadra, de los negocios inmobiliarios a jefe de la SIDE",
+      "summary": "Los cambios en su declaración jurada, actividad inmobiliaria en Argentina y las ventas de departamentos en Estados Unidos donde presuntamente aparece su firma",
+      "url": "https://www.lanacion.com.ar/politica/cristian-auguadra-de-los-negocios-inmobiliarios-a-jefe-de-la-side-nid20122026/",
+      "publishedAt": "Sun, 20 Dec 2026 10:25:50 +0000",
+      "politicalScore": 5,
+      "eventKey": "argentina-economia-politica-argentina-economia-politica-cristian",
+      "firstSeenAt": "2026-12-20T11:50:59.487Z",
+      "lastSeenAt": "2026-12-20T11:50:59.487Z",
       "seenCount": 1
     },
     {
@@ -747,25 +684,8 @@
       "publishedAt": "Sat, 19 Dec 2026 17:38:42 +0000",
       "politicalScore": 5,
       "eventKey": "nicaragua-instituciones-nicaragua-instituciones-nick-srnicek",
-      "firstSeenAt": "2026-12-20T04:24:43.699Z",
-      "lastSeenAt": "2026-12-20T04:24:43.699Z",
-      "seenCount": 1
-    },
-    {
-      "id": "ebd28ba89752d1ca",
-      "country": "Venezuela",
-      "source": "Efecto Cocuyo",
-      "sourceType": "Digital",
-      "topic": "Diplomacia",
-      "priority": "Media",
-      "title": "Trump asegura que algo &#8220;muy dramático&#8221; ocurrirá en Cuba antes de dos años",
-      "summary": "\"Ustedes verán los resultados en lugar de solo palabras\", dijo el Presidente de Estados Unidos a los periodistas",
-      "url": "https://efectococuyo.com/internacionales/trump-asegura-que-algo-muy-dramatico-ocurrira-en-cuba-antes-de-dos-anos/",
-      "publishedAt": "Sat, 19 Dec 2026 13:57:18 +0000",
-      "politicalScore": 5,
-      "eventKey": "venezuela-diplomacia-venezuela-diplomacia-trump-asegura",
-      "firstSeenAt": "2026-12-20T04:24:43.699Z",
-      "lastSeenAt": "2026-12-20T04:24:43.699Z",
+      "firstSeenAt": "2026-12-20T11:50:59.487Z",
+      "lastSeenAt": "2026-12-20T11:50:59.487Z",
       "seenCount": 1
     },
     {
@@ -781,8 +701,8 @@
       "publishedAt": "Sat, 19 Dec 2026 11:55:19 +0100",
       "politicalScore": 5,
       "eventKey": "espana-gobernabilidad-espana-gobernabilidad-hijas-zapatero",
-      "firstSeenAt": "2026-12-20T04:24:43.699Z",
-      "lastSeenAt": "2026-12-20T04:24:43.699Z",
+      "firstSeenAt": "2026-12-20T11:50:59.487Z",
+      "lastSeenAt": "2026-12-20T11:50:59.487Z",
       "seenCount": 1
     },
     {
@@ -798,8 +718,8 @@
       "publishedAt": "Fri, 18 Dec 2026 20:50:22 +0000",
       "politicalScore": 5,
       "eventKey": "cuba-diplomacia-cuba-diplomacia-hombre-moscu",
-      "firstSeenAt": "2026-12-20T04:24:43.699Z",
-      "lastSeenAt": "2026-12-20T04:24:43.699Z",
+      "firstSeenAt": "2026-12-20T11:50:59.487Z",
+      "lastSeenAt": "2026-12-20T11:50:59.487Z",
       "seenCount": 1
     },
     {
@@ -815,25 +735,8 @@
       "publishedAt": "Fri, 18 Dec 2026 15:47:45 +0000",
       "politicalScore": 5,
       "eventKey": "chile-probidad-chile-probidad-deficiencias-prometia",
-      "firstSeenAt": "2026-12-20T04:24:43.699Z",
-      "lastSeenAt": "2026-12-20T04:24:43.699Z",
-      "seenCount": 1
-    },
-    {
-      "id": "aca3b2ca670fb30f",
-      "country": "Espana",
-      "source": "El Pais",
-      "sourceType": "Generalista",
-      "topic": "Gobernabilidad",
-      "priority": "Media",
-      "title": "El diputado de Vox José María Sánchez omite informar al Congreso que cobra del Parlamento Europeo",
-      "summary": "El parlamentario asegura que tiene una “relación mercantil” con el grupo ultra en Bruselas, pero cpbra una “módica cantidad” con carácter regular",
-      "url": "https://elpais.com/espana/2026-12-18/el-diputado-de-vox-jose-maria-sanchez-oculta-al-congreso-que-cobra-del-parlamento-europeo.html",
-      "publishedAt": "Fri, 18 Dec 2026 10:14:53 GMT",
-      "politicalScore": 5,
-      "eventKey": "espana-gobernabilidad-espana-gobernabilidad-diputado-jose",
-      "firstSeenAt": "2026-12-20T04:24:43.699Z",
-      "lastSeenAt": "2026-12-20T04:24:43.699Z",
+      "firstSeenAt": "2026-12-20T11:50:59.487Z",
+      "lastSeenAt": "2026-12-20T11:50:59.487Z",
       "seenCount": 1
     },
     {
@@ -849,8 +752,42 @@
       "publishedAt": "Fri, 18 Dec 2026 08:00:26 +0000",
       "politicalScore": 5,
       "eventKey": "chile-probidad-chile-probidad-cuatro-mitos",
-      "firstSeenAt": "2026-12-20T04:24:43.699Z",
-      "lastSeenAt": "2026-12-20T04:24:43.699Z",
+      "firstSeenAt": "2026-12-20T11:50:59.487Z",
+      "lastSeenAt": "2026-12-20T11:50:59.487Z",
+      "seenCount": 1
+    },
+    {
+      "id": "04ec70923e4feb56",
+      "country": "Peru",
+      "source": "El Comercio",
+      "sourceType": "Generalista",
+      "topic": "Gobernabilidad",
+      "priority": "Media",
+      "title": "Iber Maraví: testigo clave que lo acusó, fingió estar muerto y ahora tiene otra identidad",
+      "summary": "En julio de 1981, agentes de la entonces Policía de Investigaciones del Perú (PIP) detuvieron en Ayacucho a Juan Alarcón Gutiérrez, un estudiante universitario de 24 años. Durante los interrogatorios, el joven confesó su militancia en Sendero Luminoso y detall",
+      "url": "https://elcomercio.pe/politica/iber-maravi-testigo-clave-juan-alarcon-doble-identidad-reniec-pnp-juntos-por-el-peru-terrorismo-noticia/",
+      "publishedAt": "Sun, 20 Dec 2026 11:00:01 +0000",
+      "politicalScore": 4,
+      "eventKey": "peru-gobernabilidad-peru-gobernabilidad-iber-maravi",
+      "firstSeenAt": "2026-12-20T11:50:59.487Z",
+      "lastSeenAt": "2026-12-20T11:50:59.487Z",
+      "seenCount": 1
+    },
+    {
+      "id": "e5709ebc755297c6",
+      "country": "Argentina",
+      "source": "La Nacion",
+      "sourceType": "Generalista",
+      "topic": "Economia politica",
+      "priority": "Media",
+      "title": "El actual jefe de la SIDE, Cristian Auguadra, gestionó bienes de la familia de Lázaro Báez",
+      "summary": "Asesoró al hijo menor y a la exesposa del presunto testaferro de los Kirchner tras el divorcio y el reparto de los bienes gananciales, incluso cuando ya era el “Señor 5″ de la inteligencia argentina",
+      "url": "https://www.lanacion.com.ar/politica/el-actual-jefe-de-la-side-cristian-auguadra-gestiono-bienes-de-la-familia-de-lazaro-baez-nid20122026/",
+      "publishedAt": "Sun, 20 Dec 2026 06:49:56 +0000",
+      "politicalScore": 4,
+      "eventKey": "argentina-economia-politica-argentina-economia-politica-actual",
+      "firstSeenAt": "2026-12-20T11:50:59.487Z",
+      "lastSeenAt": "2026-12-20T11:50:59.487Z",
       "seenCount": 1
     },
     {
@@ -866,8 +803,8 @@
       "publishedAt": "Sat, 19 Dec 2026 23:07:45 +0000",
       "politicalScore": 4,
       "eventKey": "argentina-economia-politica-argentina-economia-politica-dirigentes",
-      "firstSeenAt": "2026-12-20T04:24:43.699Z",
-      "lastSeenAt": "2026-12-20T04:24:43.699Z",
+      "firstSeenAt": "2026-12-20T11:50:59.487Z",
+      "lastSeenAt": "2026-12-20T11:50:59.487Z",
       "seenCount": 1
     },
     {
@@ -883,8 +820,8 @@
       "publishedAt": "Sat, 19 Dec 2026 19:03:30 +0000",
       "politicalScore": 4,
       "eventKey": "cuba-diplomacia-cuba-diplomacia-china-sale",
-      "firstSeenAt": "2026-12-20T04:24:43.699Z",
-      "lastSeenAt": "2026-12-20T04:24:43.699Z",
+      "firstSeenAt": "2026-12-20T11:50:59.487Z",
+      "lastSeenAt": "2026-12-20T11:50:59.487Z",
       "seenCount": 1
     },
     {
@@ -900,8 +837,8 @@
       "publishedAt": "Sat, 19 Dec 2026 08:00:40 +0000",
       "politicalScore": 4,
       "eventKey": "chile-probidad-chile-probidad-nacional-femicidio",
-      "firstSeenAt": "2026-12-20T04:24:43.699Z",
-      "lastSeenAt": "2026-12-20T04:24:43.699Z",
+      "firstSeenAt": "2026-12-20T11:50:59.487Z",
+      "lastSeenAt": "2026-12-20T11:50:59.487Z",
       "seenCount": 1
     },
     {
@@ -917,8 +854,8 @@
       "publishedAt": "Sat, 19 Dec 2026 07:10:00 +0000",
       "politicalScore": 4,
       "eventKey": "nicaragua-instituciones-nicaragua-instituciones-soberanias-transaccionales",
-      "firstSeenAt": "2026-12-20T04:24:43.699Z",
-      "lastSeenAt": "2026-12-20T04:24:43.699Z",
+      "firstSeenAt": "2026-12-20T11:50:59.487Z",
+      "lastSeenAt": "2026-12-20T11:50:59.487Z",
       "seenCount": 1
     },
     {
@@ -934,42 +871,8 @@
       "publishedAt": "Sat, 19 Dec 2026 07:05:00 +0000",
       "politicalScore": 4,
       "eventKey": "nicaragua-diplomacia-nicaragua-diplomacia-ruptura-relaciones",
-      "firstSeenAt": "2026-12-20T04:24:43.699Z",
-      "lastSeenAt": "2026-12-20T04:24:43.699Z",
-      "seenCount": 1
-    },
-    {
-      "id": "833f35aaf0149abd",
-      "country": "Argentina",
-      "source": "La Nacion",
-      "sourceType": "Generalista",
-      "topic": "Economia politica",
-      "priority": "Media",
-      "title": "Milei definió el episodio en YPF como un “intento de atentado” y reveló que hubo otro envío a un funcionario",
-      "summary": "“Son infinitos los intereses enquistados de gente muy peligrosa que se cree con el derecho de seguir robándole a los argentinos”, manifestó el mandatario",
-      "url": "https://www.lanacion.com.ar/politica/milei-definio-el-episodio-en-ypf-como-un-intento-de-atentado-y-revelo-que-hubo-otro-envio-a-un-nid18122026/",
-      "publishedAt": "Fri, 18 Dec 2026 23:54:51 +0000",
-      "politicalScore": 4,
-      "eventKey": "argentina-economia-politica-argentina-economia-politica-milei",
-      "firstSeenAt": "2026-12-20T04:24:43.699Z",
-      "lastSeenAt": "2026-12-20T04:24:43.699Z",
-      "seenCount": 1
-    },
-    {
-      "id": "6d167e1abbd43fca",
-      "country": "Venezuela",
-      "source": "Efecto Cocuyo",
-      "sourceType": "Digital",
-      "topic": "Diplomacia",
-      "priority": "Media",
-      "title": "Delcy Rodríguez obtiene inmunidad soberana en EEUU mientras Maduro intenta probarla en juicio",
-      "summary": "Un juez de Estados Unidos reconoció este viernes la &#8220;inmunidad soberana&#8221; de la gobernante encargada de Venezuela, Delcy Rodríguez, y desestimó las reclamaciones civiles por tortura presentadas en su contra. La decisión contrasta con la situación de",
-      "url": "https://efectococuyo.com/internacionales/delcy-rodriguez-obtiene-inmunidad-soberana-en-eeuu-mientras-maduro-intenta-probarla-en-juicio/",
-      "publishedAt": "Fri, 18 Dec 2026 23:07:04 +0000",
-      "politicalScore": 4,
-      "eventKey": "venezuela-diplomacia-venezuela-diplomacia-delcy-rodriguez",
-      "firstSeenAt": "2026-12-20T04:24:43.699Z",
-      "lastSeenAt": "2026-12-20T04:24:43.699Z",
+      "firstSeenAt": "2026-12-20T11:50:59.487Z",
+      "lastSeenAt": "2026-12-20T11:50:59.487Z",
       "seenCount": 1
     },
     {
@@ -985,8 +888,8 @@
       "publishedAt": "Fri, 18 Dec 2026 07:10:00 +0000",
       "politicalScore": 4,
       "eventKey": "nicaragua-instituciones-nicaragua-instituciones-codictadora-ilegitimidad",
-      "firstSeenAt": "2026-12-20T04:24:43.699Z",
-      "lastSeenAt": "2026-12-20T04:24:43.699Z",
+      "firstSeenAt": "2026-12-20T11:50:59.487Z",
+      "lastSeenAt": "2026-12-20T11:50:59.487Z",
       "seenCount": 1
     },
     {
@@ -1002,8 +905,8 @@
       "publishedAt": "Fri, 18 Dec 2026 07:05:00 +0000",
       "politicalScore": 4,
       "eventKey": "nicaragua-instituciones-nicaragua-instituciones-mensaje-navidad",
-      "firstSeenAt": "2026-12-20T04:24:43.699Z",
-      "lastSeenAt": "2026-12-20T04:24:43.699Z",
+      "firstSeenAt": "2026-12-20T11:50:59.487Z",
+      "lastSeenAt": "2026-12-20T11:50:59.487Z",
       "seenCount": 1
     },
     {
@@ -1019,8 +922,25 @@
       "publishedAt": "Thu, 26 Nov 2026 23:22:30 GMT",
       "politicalScore": 4,
       "eventKey": "espana-gobernabilidad-espana-gobernabilidad-debate-vicepresidentes",
-      "firstSeenAt": "2026-12-20T04:24:43.699Z",
-      "lastSeenAt": "2026-12-20T04:24:43.699Z",
+      "firstSeenAt": "2026-12-20T11:50:59.487Z",
+      "lastSeenAt": "2026-12-20T11:50:59.487Z",
+      "seenCount": 1
+    },
+    {
+      "id": "7aa7fdf8240eb1ac",
+      "country": "Nicaragua",
+      "source": "Confidencial",
+      "sourceType": "Investigacion",
+      "topic": "Instituciones",
+      "priority": "Media",
+      "title": "Régimen abre “universidades para emprendedores” sin requisitos mínimos",
+      "summary": "La dictadura Ortega-Murillo inauguró cinco supuestas “universidades de emprendedores” a nivel nacional que no cuentan con los requisitos mínimos para ser consideradas casas de estudios superiores, no tienen programas de educación e investigación sólidos y vari",
+      "url": "https://confidencial.digital/analisis/regimen-abre-universidades-para-emprendedores-sin-requisitos-minimos/",
+      "publishedAt": "Sun, 20 Dec 2026 06:10:00 +0000",
+      "politicalScore": 3,
+      "eventKey": "nicaragua-instituciones-nicaragua-instituciones-regimen-abre",
+      "firstSeenAt": "2026-12-20T11:50:59.487Z",
+      "lastSeenAt": "2026-12-20T11:50:59.487Z",
       "seenCount": 1
     },
     {
@@ -1036,8 +956,8 @@
       "publishedAt": "Sat, 19 Dec 2026 21:30:00 +0000",
       "politicalScore": 3,
       "eventKey": "nicaragua-instituciones-nicaragua-instituciones-bebidas-alternativa",
-      "firstSeenAt": "2026-12-20T04:24:43.699Z",
-      "lastSeenAt": "2026-12-20T04:24:43.699Z",
+      "firstSeenAt": "2026-12-20T11:50:59.487Z",
+      "lastSeenAt": "2026-12-20T11:50:59.487Z",
       "seenCount": 1
     },
     {
@@ -1053,8 +973,8 @@
       "publishedAt": "Sat, 19 Dec 2026 15:00:00 +0000",
       "politicalScore": 3,
       "eventKey": "nicaragua-instituciones-nicaragua-instituciones-cuba-venezuela",
-      "firstSeenAt": "2026-12-20T04:24:43.699Z",
-      "lastSeenAt": "2026-12-20T04:24:43.699Z",
+      "firstSeenAt": "2026-12-20T11:50:59.487Z",
+      "lastSeenAt": "2026-12-20T11:50:59.487Z",
       "seenCount": 1
     },
     {
@@ -1070,8 +990,8 @@
       "publishedAt": "Sat, 19 Dec 2026 14:38:20 +0000",
       "politicalScore": 3,
       "eventKey": "cuba-sociedad-cuba-sociedad-turista-aleman",
-      "firstSeenAt": "2026-12-20T04:24:43.699Z",
-      "lastSeenAt": "2026-12-20T04:24:43.699Z",
+      "firstSeenAt": "2026-12-20T11:50:59.487Z",
+      "lastSeenAt": "2026-12-20T11:50:59.487Z",
       "seenCount": 1
     },
     {
@@ -1087,25 +1007,8 @@
       "publishedAt": "Sat, 19 Dec 2026 08:00:30 +0000",
       "politicalScore": 3,
       "eventKey": "chile-economia-politica-chile-economia-politica-estancamiento",
-      "firstSeenAt": "2026-12-20T04:24:43.699Z",
-      "lastSeenAt": "2026-12-20T04:24:43.699Z",
-      "seenCount": 1
-    },
-    {
-      "id": "ca929e51f173090e",
-      "country": "Venezuela",
-      "source": "Efecto Cocuyo",
-      "sourceType": "Digital",
-      "topic": "Instituciones",
-      "priority": "Media",
-      "title": "Laboratorio de Paz exige cooperación con la CPI tras órdenes de arresto contra Hernández Dala y Granko Arteaga",
-      "summary": "La ONG z calificó como un «hito histórico» la decisión de la Corte Penal Internacional",
-      "url": "https://efectococuyo.com/la-humanidad/laboratorio-de-paz-exige-cooperacion-con-la-cpi-tras-ordenes-de-arresto-contra-hernandez-dala-y-granko-arteaga/",
-      "publishedAt": "Fri, 18 Dec 2026 23:17:02 +0000",
-      "politicalScore": 3,
-      "eventKey": "venezuela-instituciones-venezuela-instituciones-laboratorio-exige",
-      "firstSeenAt": "2026-12-20T04:24:43.699Z",
-      "lastSeenAt": "2026-12-20T04:24:43.699Z",
+      "firstSeenAt": "2026-12-20T11:50:59.487Z",
+      "lastSeenAt": "2026-12-20T11:50:59.487Z",
       "seenCount": 1
     },
     {
@@ -1121,8 +1024,8 @@
       "publishedAt": "Fri, 18 Dec 2026 21:16:14 +0000",
       "politicalScore": 3,
       "eventKey": "cuba-sociedad-cuba-sociedad-detenida-tiempo",
-      "firstSeenAt": "2026-12-20T04:24:43.699Z",
-      "lastSeenAt": "2026-12-20T04:24:43.699Z",
+      "firstSeenAt": "2026-12-20T11:50:59.487Z",
+      "lastSeenAt": "2026-12-20T11:50:59.487Z",
       "seenCount": 1
     },
     {
@@ -1138,8 +1041,8 @@
       "publishedAt": "Fri, 18 Dec 2026 19:30:42 +0000",
       "politicalScore": 3,
       "eventKey": "cuba-diplomacia-cuba-diplomacia-sanciona-primera",
-      "firstSeenAt": "2026-12-20T04:24:43.699Z",
-      "lastSeenAt": "2026-12-20T04:24:43.699Z",
+      "firstSeenAt": "2026-12-20T11:50:59.487Z",
+      "lastSeenAt": "2026-12-20T11:50:59.487Z",
       "seenCount": 1
     },
     {
@@ -1155,8 +1058,8 @@
       "publishedAt": "Fri, 18 Dec 2026 15:55:14 +0000",
       "politicalScore": 3,
       "eventKey": "chile-economia-politica-chile-economia-politica-factores",
-      "firstSeenAt": "2026-12-20T04:24:43.699Z",
-      "lastSeenAt": "2026-12-20T04:24:43.699Z",
+      "firstSeenAt": "2026-12-20T11:50:59.487Z",
+      "lastSeenAt": "2026-12-20T11:50:59.487Z",
       "seenCount": 1
     },
     {
@@ -1172,8 +1075,8 @@
       "publishedAt": "Fri, 18 Dec 2026 08:00:08 +0000",
       "politicalScore": 3,
       "eventKey": "chile-probidad-chile-probidad-menos-alumnos",
-      "firstSeenAt": "2026-12-20T04:24:43.699Z",
-      "lastSeenAt": "2026-12-20T04:24:43.699Z",
+      "firstSeenAt": "2026-12-20T11:50:59.487Z",
+      "lastSeenAt": "2026-12-20T11:50:59.487Z",
       "seenCount": 1
     },
     {
@@ -1189,8 +1092,8 @@
       "publishedAt": "Fri, 18 Dec 2026 06:28:00 +0000",
       "politicalScore": 3,
       "eventKey": "nicaragua-instituciones-nicaragua-instituciones-enatrel-oculta",
-      "firstSeenAt": "2026-12-20T04:24:43.699Z",
-      "lastSeenAt": "2026-12-20T04:24:43.699Z",
+      "firstSeenAt": "2026-12-20T11:50:59.487Z",
+      "lastSeenAt": "2026-12-20T11:50:59.487Z",
       "seenCount": 1
     },
     {
@@ -1206,25 +1109,8 @@
       "publishedAt": "Fri, 18 Dec 2026 00:02:07 +0000",
       "politicalScore": 3,
       "eventKey": "chile-probidad-chile-probidad-bronces-permitia",
-      "firstSeenAt": "2026-12-20T04:24:43.699Z",
-      "lastSeenAt": "2026-12-20T04:24:43.699Z",
-      "seenCount": 1
-    },
-    {
-      "id": "bbdc04eab6cf1c3a",
-      "country": "Nicaragua",
-      "source": "Confidencial",
-      "sourceType": "Investigacion",
-      "topic": "Instituciones",
-      "priority": "Media",
-      "title": "Destituyen al comisionado general retirado Iván Escobar de la dirección de aeropuertos",
-      "summary": "La dictadura orteguista destituyó al comisionado general en retiro, Iván Escobar Ramírez, quien era director general desde 2023 de la Empresa Administradora de Aeropuertos Nacionales e Internacionales (EAAI) y reestructuró a los directivos. Escobar Ramírez era",
-      "url": "https://confidencial.digital/noticias/destituyen-al-comisionado-general-retirado-ivan-escobar-de-la-direccion-de-aeropuertos/",
-      "publishedAt": "Thu, 17 Dec 2026 22:19:11 +0000",
-      "politicalScore": 3,
-      "eventKey": "nicaragua-instituciones-nicaragua-instituciones-destituyen-comisionado",
-      "firstSeenAt": "2026-12-20T04:24:43.699Z",
-      "lastSeenAt": "2026-12-20T04:24:43.699Z",
+      "firstSeenAt": "2026-12-20T11:50:59.487Z",
+      "lastSeenAt": "2026-12-20T11:50:59.487Z",
       "seenCount": 1
     },
     {
@@ -1240,8 +1126,8 @@
       "publishedAt": "Thu, 17 Dec 2026 14:33:35 +0000",
       "politicalScore": 3,
       "eventKey": "chile-probidad-chile-probidad-bronces-costo",
-      "firstSeenAt": "2026-12-20T04:24:43.699Z",
-      "lastSeenAt": "2026-12-20T04:24:43.699Z",
+      "firstSeenAt": "2026-12-20T11:50:59.487Z",
+      "lastSeenAt": "2026-12-20T11:50:59.487Z",
       "seenCount": 1
     },
     {
@@ -1257,8 +1143,8 @@
       "publishedAt": "Thu, 17 Dec 2026 08:00:16 +0000",
       "politicalScore": 3,
       "eventKey": "chile-probidad-chile-probidad-maternidad-deberia",
-      "firstSeenAt": "2026-12-20T04:24:43.699Z",
-      "lastSeenAt": "2026-12-20T04:24:43.699Z",
+      "firstSeenAt": "2026-12-20T11:50:59.487Z",
+      "lastSeenAt": "2026-12-20T11:50:59.487Z",
       "seenCount": 1
     },
     {
@@ -1274,8 +1160,8 @@
       "publishedAt": "Wed, 16 Dec 2026 16:15:43 +0000",
       "politicalScore": 3,
       "eventKey": "chile-probidad-chile-probidad-informe-advierte",
-      "firstSeenAt": "2026-12-20T04:24:43.699Z",
-      "lastSeenAt": "2026-12-20T04:24:43.699Z",
+      "firstSeenAt": "2026-12-20T11:50:59.487Z",
+      "lastSeenAt": "2026-12-20T11:50:59.487Z",
       "seenCount": 1
     },
     {
@@ -1291,8 +1177,8 @@
       "publishedAt": "Wed, 16 Dec 2026 15:12:45 +0000",
       "politicalScore": 3,
       "eventKey": "chile-probidad-chile-probidad-cinco-proyectos",
-      "firstSeenAt": "2026-12-20T04:24:43.699Z",
-      "lastSeenAt": "2026-12-20T04:24:43.699Z",
+      "firstSeenAt": "2026-12-20T11:50:59.487Z",
+      "lastSeenAt": "2026-12-20T11:50:59.487Z",
       "seenCount": 1
     }
   ]
