@@ -1,23 +1,19 @@
 {
-  "generatedAt": "2026-12-20T21:18:25.043Z",
-  "count": 60,
+  "generatedAt": "2026-12-21T04:51:30.553Z",
+  "count": 66,
   "failures": [
-    {
-      "source": "efecto-cocuyo-venezuela",
-      "error": "403 Forbidden"
-    },
     {
       "source": "primicias-ecuador",
       "error": "Maximum nested tags exceeded"
     }
   ],
   "stats": {
-    "generatedAt": "2026-12-20T21:18:25.043Z",
-    "activeSignals": 60,
-    "archiveSignals": 118,
-    "countriesCovered": 8,
-    "highPrioritySignals": 22,
-    "averagePoliticalScore": 5.72
+    "generatedAt": "2026-12-21T04:51:30.553Z",
+    "activeSignals": 66,
+    "archiveSignals": 124,
+    "countriesCovered": 9,
+    "highPrioritySignals": 24,
+    "averagePoliticalScore": 5.62
   },
   "briefings": [
     {
@@ -57,13 +53,30 @@
       "leadUrl": "https://www.lanacion.com.ar/politica/los-candidatos-libertarios-entre-la-disciplina-partidaria-y-el-deseo-de-jugar-en-las-elecciones-nid20122026/",
       "focusTopics": [
         "Elecciones",
+        "Instituciones",
         "Economia politica"
       ],
       "topSources": [
         "La Nacion"
       ],
-      "signalCount": 12,
-      "summary": "Foco en Elecciones, Economia politica. Vigilar La Nacion y La Nacion."
+      "signalCount": 11,
+      "summary": "Foco en Elecciones, Instituciones, Economia politica. Vigilar La Nacion y La Nacion."
+    },
+    {
+      "country": "Espana",
+      "priority": "Alta",
+      "leadTitle": "Sánchez ultima la herencia a Feijóo",
+      "leadUrl": "https://elpais.com/espana/2026-12-21/sanchez-ultima-la-herencia-a-feijoo.html",
+      "focusTopics": [
+        "Gobernabilidad",
+        "Economia politica"
+      ],
+      "topSources": [
+        "El Pais",
+        "El Mundo"
+      ],
+      "signalCount": 8,
+      "summary": "Foco en Gobernabilidad, Economia politica. Vigilar El Pais y El Pais."
     },
     {
       "country": "Colombia",
@@ -72,59 +85,30 @@
       "leadUrl": "https://www.lasillavacia.com/silla-nacional/claves-politicas-de-una-tributaria-que-acerco-al-gobierno-y-al-congreso/",
       "focusTopics": [
         "Instituciones",
-        "Gobernabilidad"
+        "Gobernabilidad",
+        "Diplomacia"
       ],
       "topSources": [
         "La Silla Vacia"
       ],
-      "signalCount": 6,
-      "summary": "Foco en Instituciones, Gobernabilidad. Vigilar La Silla Vacia y La Silla Vacia."
-    },
-    {
-      "country": "Espana",
-      "priority": "Alta",
-      "leadTitle": "El PP y Vox ultiman su primer reparto de poder con el control de las Cortes",
-      "leadUrl": "https://elpais.com/espana/2026-12-20/el-pp-y-vox-ultiman-su-primer-reparto-de-poder-con-el-control-de-las-cortes.html",
-      "focusTopics": [
-        "Instituciones",
-        "Economia politica",
-        "Gobernabilidad"
-      ],
-      "topSources": [
-        "El Pais",
-        "El Mundo"
-      ],
-      "signalCount": 4,
-      "summary": "Foco en Instituciones, Economia politica, Gobernabilidad. Vigilar El Pais y El Pais."
+      "signalCount": 5,
+      "summary": "Foco en Instituciones, Gobernabilidad, Diplomacia. Vigilar La Silla Vacia y La Silla Vacia."
     },
     {
       "country": "Uruguay",
       "priority": "Alta",
-      "leadTitle": "Presidente de la Unasev se reunirá este lunes con representantes de Tesla por regulación vehicular",
-      "leadUrl": "https://ladiaria.com.uy/politica/articulo/2026/12/presidente-de-la-unasev-se-reunira-este-lunes-con-representantes-de-tesla-por-regulacion-vehicular/",
+      "leadTitle": "Para Casa Grande, cualquier proyecto “que siga excediendo” los límites del uso del suelo no está “dentro de lo sustentable”",
+      "leadUrl": "https://ladiaria.com.uy/politica/articulo/2026/12/para-casa-grande-cualquier-proyecto-que-siga-excediendo-los-limites-del-uso-del-suelo-no-esta-dentro-de-lo-sustentable/",
       "focusTopics": [
         "Elecciones",
-        "Instituciones"
+        "Economia politica",
+        "Seguridad"
       ],
       "topSources": [
         "La Diaria"
       ],
-      "signalCount": 3,
-      "summary": "Foco en Elecciones, Instituciones. Vigilar La Diaria y La Diaria."
-    },
-    {
-      "country": "Peru",
-      "priority": "Alta",
-      "leadTitle": "El Niño nos dejó mudos, una crónica de Fernando Vivas sobre la estrategia comunical del Gobierno",
-      "leadUrl": "https://elcomercio.pe/politica/el-nino-nos-dejo-mudos-una-cronica-de-fernando-vivas-sobre-la-estrategia-comunical-del-gobierno-de-keiko-fujimori-noticia/",
-      "focusTopics": [
-        "Gobernabilidad"
-      ],
-      "topSources": [
-        "El Comercio"
-      ],
-      "signalCount": 1,
-      "summary": "Foco en Gobernabilidad. Vigilar El Comercio."
+      "signalCount": 5,
+      "summary": "Foco en Elecciones, Economia politica, Seguridad. Vigilar La Diaria y La Diaria."
     },
     {
       "country": "Cuba",
@@ -140,6 +124,35 @@
       ],
       "signalCount": 6,
       "summary": "Foco en Economia politica, Diplomacia. Vigilar 14ymedio y 14ymedio."
+    },
+    {
+      "country": "Peru",
+      "priority": "Media",
+      "leadTitle": "Donald Trump | Senado de Estados Unidos renueva una ley que permite espiar a extranjeros sin orden judicial",
+      "leadUrl": "https://elcomercio.pe/mundo/eeuu/donald-trump-senado-de-estados-unidos-renueva-una-ley-que-permite-espiar-a-extranjeros-sin-una-orden-judicial-ultimas-noticia/",
+      "focusTopics": [
+        "Gobernabilidad",
+        "Seguridad"
+      ],
+      "topSources": [
+        "El Comercio"
+      ],
+      "signalCount": 2,
+      "summary": "Foco en Gobernabilidad, Seguridad. Vigilar El Comercio y El Comercio."
+    },
+    {
+      "country": "Venezuela",
+      "priority": "Media",
+      "leadTitle": "Vente Venezuela denuncia detención arbitraria de su dirigente político Alberto Avilé",
+      "leadUrl": "https://efectococuyo.com/la-humanidad/vente-venezuela-denuncia-detencion-arbitraria-de-su-dirigente-politico-alberto-avile/",
+      "focusTopics": [
+        "Instituciones"
+      ],
+      "topSources": [
+        "Efecto Cocuyo"
+      ],
+      "signalCount": 1,
+      "summary": "Foco en Instituciones. Vigilar Efecto Cocuyo."
     }
   ],
   "signals": [
@@ -156,8 +169,8 @@
       "publishedAt": "Sun, 20 Dec 2026 04:17:02 +0000",
       "politicalScore": 13,
       "eventKey": "nicaragua-elecciones-nicaragua-elecciones-advierte-intensificaran",
-      "firstSeenAt": "2026-12-20T21:18:25.043Z",
-      "lastSeenAt": "2026-12-20T21:18:25.043Z",
+      "firstSeenAt": "2026-12-21T04:51:30.553Z",
+      "lastSeenAt": "2026-12-21T04:51:30.553Z",
       "seenCount": 1
     },
     {
@@ -173,8 +186,8 @@
       "publishedAt": "Sun, 20 Dec 2026 19:48:01 +0000",
       "politicalScore": 12,
       "eventKey": "argentina-elecciones-argentina-elecciones-candidatos-libertarios",
-      "firstSeenAt": "2026-12-20T21:18:25.043Z",
-      "lastSeenAt": "2026-12-20T21:18:25.043Z",
+      "firstSeenAt": "2026-12-21T04:51:30.553Z",
+      "lastSeenAt": "2026-12-21T04:51:30.553Z",
       "seenCount": 1
     },
     {
@@ -190,42 +203,59 @@
       "publishedAt": "Sun, 20 Dec 2026 06:00:00 +0000",
       "politicalScore": 12,
       "eventKey": "colombia-instituciones-colombia-instituciones-claves-politicas",
-      "firstSeenAt": "2026-12-20T21:18:25.043Z",
-      "lastSeenAt": "2026-12-20T21:18:25.043Z",
+      "firstSeenAt": "2026-12-21T04:51:30.553Z",
+      "lastSeenAt": "2026-12-21T04:51:30.553Z",
       "seenCount": 1
     },
     {
-      "id": "e2e484bff1f7fceb",
-      "country": "Espana",
-      "source": "El Pais",
+      "id": "a24ffe6a99cdc84c",
+      "country": "Argentina",
+      "source": "La Nacion",
       "sourceType": "Generalista",
       "topic": "Instituciones",
       "priority": "Alta",
-      "title": "El PP y Vox ultiman su primer reparto de poder con el control de las Cortes",
-      "summary": "Los populares dan por hecho que cerrarán antes del miércoles el acuerdo para las mesas del Congreso y el Senado, mientras siguen abiertas las negociaciones en secreto sobre el programa y la composición del Gobierno",
-      "url": "https://elpais.com/espana/2026-12-20/el-pp-y-vox-ultiman-su-primer-reparto-de-poder-con-el-control-de-las-cortes.html",
-      "publishedAt": "Sun, 20 Dec 2026 04:30:01 GMT",
+      "title": "Intendentes irán a la Corte Suprema contra el gobierno nacional por los subsidios al transporte",
+      "summary": "Encabezan la movida el cordobés Daniel Passerini y el rosarino Pablo Javkin; el máximo tribunal hace dos meses aceptó un planteo del gobernador bonaerense Kicillof",
+      "url": "https://www.lanacion.com.ar/politica/intendentes-iran-a-la-corte-suprema-contra-el-gobierno-nacional-por-los-subsidios-al-transporte-nid20122026/",
+      "publishedAt": "Sun, 20 Dec 2026 21:26:30 +0000",
       "politicalScore": 11,
-      "eventKey": "espana-instituciones-espana-instituciones-ultiman-primer",
-      "firstSeenAt": "2026-12-20T21:18:25.043Z",
-      "lastSeenAt": "2026-12-20T21:18:25.043Z",
+      "eventKey": "argentina-instituciones-argentina-instituciones-intendentes-iran",
+      "firstSeenAt": "2026-12-21T04:51:30.553Z",
+      "lastSeenAt": "2026-12-21T04:51:30.553Z",
       "seenCount": 1
     },
     {
-      "id": "93d14cc2a351bb35",
+      "id": "4fbac97ed2e0c46b",
+      "country": "Espana",
+      "source": "El Pais",
+      "sourceType": "Generalista",
+      "topic": "Gobernabilidad",
+      "priority": "Alta",
+      "title": "Sánchez ultima la herencia a Feijóo",
+      "summary": "La nueva mayoría en el Congreso será la encargada de convalidar o derogar los reales decretos leyes que aprueba este lunes el Gobierno en funciones",
+      "url": "https://elpais.com/espana/2026-12-21/sanchez-ultima-la-herencia-a-feijoo.html",
+      "publishedAt": "Mon, 21 Dec 2026 04:30:01 GMT",
+      "politicalScore": 10,
+      "eventKey": "espana-gobernabilidad-espana-gobernabilidad-sanchez-ultima",
+      "firstSeenAt": "2026-12-21T04:51:30.553Z",
+      "lastSeenAt": "2026-12-21T04:51:30.553Z",
+      "seenCount": 1
+    },
+    {
+      "id": "11a072659cdf3d39",
       "country": "Argentina",
       "source": "La Nacion",
       "sourceType": "Generalista",
       "topic": "Economia politica",
       "priority": "Alta",
-      "title": "El Gobierno investiga los explosivos contra YPF y Parques Nacionales: intenta determinar el origen y si existe conexidad",
-      "summary": "Trabajan áreas de inteligencia y antiterrorismo que dependen de la Casa Rosada; en tanto, hay una causa judicial que llevan el juez Lijo y el fiscal Pollicita, con ayuda de la Policía de la Ciudad",
-      "url": "https://www.lanacion.com.ar/politica/el-gobierno-investiga-los-explosivos-contra-ypf-y-parques-nacionales-intenta-determinar-el-origen-y-nid19122026/",
-      "publishedAt": "Sat, 19 Dec 2026 22:57:16 +0000",
-      "politicalScore": 11,
-      "eventKey": "argentina-economia-politica-argentina-economia-politica-gobierno",
-      "firstSeenAt": "2026-12-20T21:18:25.043Z",
-      "lastSeenAt": "2026-12-20T21:18:25.043Z",
+      "title": "Presupuesto 2027: el Gobierno concedió $2,6 billones a aliados y gobernadores a cambio suspender las PASO y otras reformas",
+      "summary": "La suba del gasto no alterará el resultado superavitario estimado para el año próximo; habrá más recursos para universidades, discapacidad y exenciones impositivas",
+      "url": "https://www.lanacion.com.ar/politica/presupuesto-2027-el-gobierno-concedio-26-billones-a-aliados-y-gobernadores-a-cambio-suspender-las-nid20122026/",
+      "publishedAt": "Mon, 21 Dec 2026 00:35:19 +0000",
+      "politicalScore": 10,
+      "eventKey": "argentina-economia-politica-argentina-economia-politica-presupuesto",
+      "firstSeenAt": "2026-12-21T04:51:30.553Z",
+      "lastSeenAt": "2026-12-21T04:51:30.553Z",
       "seenCount": 1
     },
     {
@@ -241,8 +271,59 @@
       "publishedAt": "Sun, 20 Dec 2026 13:27:52 +0000",
       "politicalScore": 10,
       "eventKey": "argentina-economia-politica-argentina-economia-politica-calendario",
-      "firstSeenAt": "2026-12-20T21:18:25.043Z",
-      "lastSeenAt": "2026-12-20T21:18:25.043Z",
+      "firstSeenAt": "2026-12-21T04:51:30.553Z",
+      "lastSeenAt": "2026-12-21T04:51:30.553Z",
+      "seenCount": 1
+    },
+    {
+      "id": "40ba2cada9767131",
+      "country": "Argentina",
+      "source": "La Nacion",
+      "sourceType": "Generalista",
+      "topic": "Economia politica",
+      "priority": "Alta",
+      "title": "La CGT cierra el año con un mini paro de cuatro horas y la promesa del Gobierno de abrir un canal de diálogo",
+      "summary": "Sin poder ni consenso para activar una huelga general, la central obrera busca frenar la actividad entre las 10 y las 14; se espera que la protesta tenga poco impacto; Pettovello citó a los sindicalistas para el 29 de diciembre",
+      "url": "https://www.lanacion.com.ar/politica/la-cgt-cierra-el-ano-con-un-mini-paro-de-cuatro-horas-y-la-promesa-del-gobierno-de-abrir-un-canal-de-nid21122026/",
+      "publishedAt": "Mon, 21 Dec 2026 03:01:00 +0000",
+      "politicalScore": 9,
+      "eventKey": "argentina-economia-politica-argentina-economia-politica-cierra",
+      "firstSeenAt": "2026-12-21T04:51:30.553Z",
+      "lastSeenAt": "2026-12-21T04:51:30.553Z",
+      "seenCount": 1
+    },
+    {
+      "id": "df65c991305a136b",
+      "country": "Uruguay",
+      "source": "La Diaria",
+      "sourceType": "Analisis",
+      "topic": "Elecciones",
+      "priority": "Alta",
+      "title": "Para Casa Grande, cualquier proyecto “que siga excediendo” los límites del uso del suelo no está “dentro de lo sustentable”",
+      "summary": "Los reparos de las bases del FA por las inversiones privadas en energía llegaron a la agrupación nacional del gobierno de esa fuerza política; en San José aseguran que la inversión de Solaria es “muy bienvenida”. En la última agrupación nacional de gobierno de",
+      "url": "https://ladiaria.com.uy/politica/articulo/2026/12/para-casa-grande-cualquier-proyecto-que-siga-excediendo-los-limites-del-uso-del-suelo-no-esta-dentro-de-lo-sustentable/",
+      "publishedAt": "Sun, 20 Dec 2026 21:31:22 -0300",
+      "politicalScore": 9,
+      "eventKey": "uruguay-elecciones-uruguay-elecciones-casa-grande",
+      "firstSeenAt": "2026-12-21T04:51:30.553Z",
+      "lastSeenAt": "2026-12-21T04:51:30.553Z",
+      "seenCount": 1
+    },
+    {
+      "id": "0562470ee3917681",
+      "country": "Uruguay",
+      "source": "La Diaria",
+      "sourceType": "Analisis",
+      "topic": "Economia politica",
+      "priority": "Alta",
+      "title": "Cuidados, espacio marítimo, bioeconomía y más: las “misiones” de la Estrategia Nacional de Desarrollo que se presentan el martes",
+      "summary": "Actores sociales, empresariales y de gobierno acordaron un conjunto de “áreas temáticas transversales” sobre las que se definirán “instrumentos de política e indicadores concretos” Este martes en el Parlamento, exactamente a un año de la primera reunión del pr",
+      "url": "https://ladiaria.com.uy/politica/articulo/2026/12/cuidados-espacio-maritimo-bioeconomia-y-mas-las-misiones-de-la-estrategia-nacional-de-desarrollo-que-se-presentan-el-martes/",
+      "publishedAt": "Sun, 20 Dec 2026 20:46:10 -0300",
+      "politicalScore": 9,
+      "eventKey": "uruguay-economia-politica-uruguay-economia-politica-cuidados",
+      "firstSeenAt": "2026-12-21T04:51:30.553Z",
+      "lastSeenAt": "2026-12-21T04:51:30.553Z",
       "seenCount": 1
     },
     {
@@ -258,59 +339,8 @@
       "publishedAt": "Sun, 20 Dec 2026 20:12:31 +0000",
       "politicalScore": 9,
       "eventKey": "argentina-elecciones-argentina-elecciones-filo-peronismo",
-      "firstSeenAt": "2026-12-20T21:18:25.043Z",
-      "lastSeenAt": "2026-12-20T21:18:25.043Z",
-      "seenCount": 1
-    },
-    {
-      "id": "234f45d1c13361c3",
-      "country": "Uruguay",
-      "source": "La Diaria",
-      "sourceType": "Analisis",
-      "topic": "Elecciones",
-      "priority": "Alta",
-      "title": "Presidente de la Unasev se reunirá este lunes con representantes de Tesla por regulación vehicular",
-      "summary": "“Que tengas la posibilidad de conducir en un nivel 2 no te exime de la responsabilidad legal”, dijo Metediera frente a la posibilidad de siniestros en casos de conducción automática. “It’s driving by itself”, anuncian los videos promocionales al inicio de la p",
-      "url": "https://ladiaria.com.uy/politica/articulo/2026/12/presidente-de-la-unasev-se-reunira-este-lunes-con-representantes-de-tesla-por-regulacion-vehicular/",
-      "publishedAt": "Sun, 20 Dec 2026 16:44:44 -0300",
-      "politicalScore": 9,
-      "eventKey": "uruguay-elecciones-uruguay-elecciones-presidente-unasev",
-      "firstSeenAt": "2026-12-20T21:18:25.043Z",
-      "lastSeenAt": "2026-12-20T21:18:25.043Z",
-      "seenCount": 1
-    },
-    {
-      "id": "4d79757942a5bb42",
-      "country": "Argentina",
-      "source": "La Nacion",
-      "sourceType": "Generalista",
-      "topic": "Economia politica",
-      "priority": "Alta",
-      "title": "En el primer año de Tapia al frente de Ceamse, el gasto en sueldos de altos cargos creció 44% por arriba de la inflación",
-      "summary": "El dato surge de los estados contables de la empresa que se encarga del tratamiento de los residuos urbanos en el área metropolitana; los vínculos del presidente de la AFA con los intendentes y la posibilidad de una candidatura",
-      "url": "https://www.lanacion.com.ar/politica/en-el-primer-ano-de-tapia-al-frente-de-ceamse-el-gasto-en-sueldos-de-altos-cargos-crecio-44-por-nid20122026/",
-      "publishedAt": "Sun, 20 Dec 2026 10:16:09 +0000",
-      "politicalScore": 9,
-      "eventKey": "argentina-economia-politica-argentina-economia-politica-primer",
-      "firstSeenAt": "2026-12-20T21:18:25.043Z",
-      "lastSeenAt": "2026-12-20T21:18:25.043Z",
-      "seenCount": 1
-    },
-    {
-      "id": "aad3f4a1b72621c7",
-      "country": "Argentina",
-      "source": "La Nacion",
-      "sourceType": "Generalista",
-      "topic": "Elecciones",
-      "priority": "Alta",
-      "title": "Roberto Fernández retuvo el control de la UTA, el poderoso gremio de los colectiveros",
-      "summary": "A los 82 años, logró su quinta reelección gracias a la atomización de la oposición, que compitió con tres listas; el gremio no adhiere el lunes al mini paro de la CGT",
-      "url": "https://www.lanacion.com.ar/politica/roberto-fernandez-retuvo-el-control-de-la-uta-el-poderoso-gremio-de-los-colectiveros-nid19122026/",
-      "publishedAt": "Sat, 19 Dec 2026 16:08:18 +0000",
-      "politicalScore": 9,
-      "eventKey": "argentina-elecciones-argentina-elecciones-roberto-fernandez",
-      "firstSeenAt": "2026-12-20T21:18:25.043Z",
-      "lastSeenAt": "2026-12-20T21:18:25.043Z",
+      "firstSeenAt": "2026-12-21T04:51:30.553Z",
+      "lastSeenAt": "2026-12-21T04:51:30.553Z",
       "seenCount": 1
     },
     {
@@ -326,59 +356,59 @@
       "publishedAt": "Fri, 18 Dec 2026 14:45:00 +0000",
       "politicalScore": 9,
       "eventKey": "nicaragua-instituciones-nicaragua-instituciones-jueza-pospone",
-      "firstSeenAt": "2026-12-20T21:18:25.043Z",
-      "lastSeenAt": "2026-12-20T21:18:25.043Z",
+      "firstSeenAt": "2026-12-21T04:51:30.553Z",
+      "lastSeenAt": "2026-12-21T04:51:30.553Z",
       "seenCount": 1
     },
     {
-      "id": "2c58ee4d07b5d63a",
-      "country": "Colombia",
-      "source": "La Silla Vacia",
-      "sourceType": "Analisis",
-      "topic": "Gobernabilidad",
-      "priority": "Alta",
-      "title": "Así quedó la tributaria de Abelardo: cuánto recoge y cuánto le toca a usted",
-      "summary": "Quedó entre $52,7 billones (Senado) y $54,8 (Cámara), hasta 31% menos de lo que pedía el gobierno. Falta la conciliación. Los hogares más pobres son los que más ponen. The post Así quedó la tributaria de Abelardo: cuánto recoge y cuánto le toca a usted appeare",
-      "url": "https://www.lasillavacia.com/silla-nacional/asi-quedo-la-tributaria-de-abelardo-cuanto-recoge-y-cuanto-le-toca-a-usted/",
-      "publishedAt": "Sat, 19 Dec 2026 23:30:00 +0000",
-      "politicalScore": 8,
-      "eventKey": "colombia-gobernabilidad-colombia-gobernabilidad-quedo-tributaria",
-      "firstSeenAt": "2026-12-20T21:18:25.043Z",
-      "lastSeenAt": "2026-12-20T21:18:25.043Z",
-      "seenCount": 1
-    },
-    {
-      "id": "35a56bf0f8fbeb87",
+      "id": "978052bbf5fc7d72",
       "country": "Uruguay",
       "source": "La Diaria",
       "sourceType": "Analisis",
-      "topic": "Instituciones",
+      "topic": "Seguridad",
       "priority": "Alta",
-      "title": "Consulado uruguayo sigue con atención el caso de una militante de los derechos humanos uruguaya detenida en Argentina",
-      "summary": "Organizaciones de derechos humanos de ambos países repudiaron la detención de Ana María Parnas, de 75 años de edad, que la Justicia argentina vincula a la fuga del italiano Leonardo Bertulazzi. El consulado uruguayo en Argentina sigue con atención el caso de A",
-      "url": "https://ladiaria.com.uy/politica/articulo/2026/12/consulado-uruguayo-sigue-con-atencion-el-caso-de-una-militante-de-los-derechos-humanos-uruguaya-detenida-en-argentina/",
-      "publishedAt": "Sat, 19 Dec 2026 14:53:08 -0300",
+      "title": "INAU sobre violencia territorial: “Cualquier proyecto socioeducativo aporta a que la dinámica barrial funcione de manera distinta”",
+      "summary": "La presidenta del INAU, Claudia Romero, dijo que están trabajando con Naciones Unidas para analizar las distintas situaciones de explotación sexual en los centros y así “trabajar en acciones específicas” El jueves de la semana pasada, un adolescente de 17 años",
+      "url": "https://ladiaria.com.uy/politica/articulo/2026/12/inau-sobre-violencia-territorial-cualquier-proyecto-socioeducativo-aporta-a-que-la-dinamica-barrial-funcione-de-manera-distinta/",
+      "publishedAt": "Sun, 20 Dec 2026 20:33:34 -0300",
       "politicalScore": 8,
-      "eventKey": "uruguay-instituciones-uruguay-instituciones-consulado-uruguayo",
-      "firstSeenAt": "2026-12-20T21:18:25.043Z",
-      "lastSeenAt": "2026-12-20T21:18:25.043Z",
+      "eventKey": "uruguay-seguridad-uruguay-seguridad-inau-violencia",
+      "firstSeenAt": "2026-12-21T04:51:30.553Z",
+      "lastSeenAt": "2026-12-21T04:51:30.553Z",
       "seenCount": 1
     },
     {
-      "id": "ebeb49360c5db06c",
-      "country": "Peru",
-      "source": "El Comercio",
+      "id": "179422431b773559",
+      "country": "Espana",
+      "source": "El Pais",
       "sourceType": "Generalista",
-      "topic": "Gobernabilidad",
+      "topic": "Economia politica",
       "priority": "Alta",
-      "title": "El Niño nos dejó mudos, una crónica de Fernando Vivas sobre la estrategia comunical del Gobierno",
-      "summary": "En el Perú burocrático hasta el miedo se combate con normas. Hoy estamos aterrados, especialmente los costeños, por el Niño terrible. Para curarnos del susto y de todos los males nacionales, el 28 de agosto la Res. Ministerial N.309-2026-PCM estableció “una id",
-      "url": "https://elcomercio.pe/politica/el-nino-nos-dejo-mudos-una-cronica-de-fernando-vivas-sobre-la-estrategia-comunical-del-gobierno-de-keiko-fujimori-noticia/",
-      "publishedAt": "Sun, 20 Dec 2026 21:15:00 +0000",
+      "title": "El Gobierno indulta este lunes al ex fiscal general del Estado",
+      "summary": "La medida de gracia para Álvaro García Ortiz se aprobará en el último Consejo de Ministros del año. El PP, indignado: “La condescendencia de Sánchez con el delito es enfermiza”",
+      "url": "https://elpais.com/espana/2026-12-20/el-gobierno-indulta-este-lunes-al-ex-fiscal-general-del-estado.html",
+      "publishedAt": "Sun, 20 Dec 2026 21:05:47 GMT",
+      "politicalScore": 8,
+      "eventKey": "espana-economia-politica-espana-economia-politica-gobierno",
+      "firstSeenAt": "2026-12-21T04:51:30.553Z",
+      "lastSeenAt": "2026-12-21T04:51:30.553Z",
+      "seenCount": 1
+    },
+    {
+      "id": "884811c9ed8e810e",
+      "country": "Argentina",
+      "source": "La Nacion",
+      "sourceType": "Generalista",
+      "topic": "Economia politica",
+      "priority": "Alta",
+      "title": "Solo en Off | Mario Firmenich y una presentación fantasma de su libro sobre la militancia",
+      "summary": "Michetti, entre Lacunza y Milei; el Presidente, entre luces bajas y autógrafos en Boca Ratón; nadie se quiso perder la despedida de Mirtha Legrand",
+      "url": "https://www.lanacion.com.ar/politica/solo-en-off-mario-firmenich-y-una-presentacion-fantasma-de-su-libro-sobre-la-militancia-nid21122026/",
+      "publishedAt": "Mon, 21 Dec 2026 03:01:00 +0000",
       "politicalScore": 7,
-      "eventKey": "peru-gobernabilidad-peru-gobernabilidad-nino-dejo",
-      "firstSeenAt": "2026-12-20T21:18:25.043Z",
-      "lastSeenAt": "2026-12-20T21:18:25.043Z",
+      "eventKey": "argentina-economia-politica-argentina-economia-politica-solo",
+      "firstSeenAt": "2026-12-21T04:51:30.553Z",
+      "lastSeenAt": "2026-12-21T04:51:30.553Z",
       "seenCount": 1
     },
     {
@@ -394,8 +424,8 @@
       "publishedAt": "Sun, 20 Dec 2026 19:00:01 +0000",
       "politicalScore": 7,
       "eventKey": "argentina-economia-politica-argentina-economia-politica-horacio",
-      "firstSeenAt": "2026-12-20T21:18:25.043Z",
-      "lastSeenAt": "2026-12-20T21:18:25.043Z",
+      "firstSeenAt": "2026-12-21T04:51:30.553Z",
+      "lastSeenAt": "2026-12-21T04:51:30.553Z",
       "seenCount": 1
     },
     {
@@ -411,8 +441,25 @@
       "publishedAt": "Sun, 20 Dec 2026 18:22:53 +0000",
       "politicalScore": 7,
       "eventKey": "nicaragua-instituciones-nicaragua-instituciones-ortega-cierra",
-      "firstSeenAt": "2026-12-20T21:18:25.043Z",
-      "lastSeenAt": "2026-12-20T21:18:25.043Z",
+      "firstSeenAt": "2026-12-21T04:51:30.553Z",
+      "lastSeenAt": "2026-12-21T04:51:30.553Z",
+      "seenCount": 1
+    },
+    {
+      "id": "f030e20b388efad4",
+      "country": "Espana",
+      "source": "El Mundo",
+      "sourceType": "Generalista",
+      "topic": "Economia politica",
+      "priority": "Alta",
+      "title": "El PP reduce a \"24 páginas y un Excel\" el \"conocimiento\" aportado en el traspaso de poderes y el Gobierno responde: \"Es exactamente lo que solicitaron\"",
+      "summary": "Vox lo califica de \"tomadura de pelo\" / En Génova y Bambú protestan por la ausencia de información sobre la posible concesión del indulto al ex fiscal general&nbsp; Leer",
+      "url": "https://www.elmundo.es/espana/2026/12/20/6b27ff38e85ece6a588b4595.html",
+      "publishedAt": "Sun, 20 Dec 2026 17:37:53 +0100",
+      "politicalScore": 7,
+      "eventKey": "espana-economia-politica-espana-economia-politica-reduce",
+      "firstSeenAt": "2026-12-21T04:51:30.553Z",
+      "lastSeenAt": "2026-12-21T04:51:30.553Z",
       "seenCount": 1
     },
     {
@@ -428,8 +475,8 @@
       "publishedAt": "Sun, 20 Dec 2026 13:28:12 +0000",
       "politicalScore": 7,
       "eventKey": "argentina-economia-politica-argentina-economia-politica-calendario",
-      "firstSeenAt": "2026-12-20T21:18:25.043Z",
-      "lastSeenAt": "2026-12-20T21:18:25.043Z",
+      "firstSeenAt": "2026-12-21T04:51:30.553Z",
+      "lastSeenAt": "2026-12-21T04:51:30.553Z",
       "seenCount": 1
     },
     {
@@ -445,25 +492,8 @@
       "publishedAt": "Sun, 20 Dec 2026 13:28:08 +0000",
       "politicalScore": 7,
       "eventKey": "argentina-economia-politica-argentina-economia-politica-calendario",
-      "firstSeenAt": "2026-12-20T21:18:25.043Z",
-      "lastSeenAt": "2026-12-20T21:18:25.043Z",
-      "seenCount": 1
-    },
-    {
-      "id": "6b80a46b08bb04bd",
-      "country": "Espana",
-      "source": "El Pais",
-      "sourceType": "Generalista",
-      "topic": "Economia politica",
-      "priority": "Alta",
-      "title": "Todo listo para el indulto al ex fiscal general: “No podemos no hacerlo”",
-      "summary": "El Gobierno tiene a punto los argumentos jurídicos para aplicar la medida a García Ortiz, a la espera de la decisión de Sánchez. El Consejo de Ministros del lunes prorrogará medidas sociales",
-      "url": "https://elpais.com/espana/2026-12-20/todo-listo-para-el-indulto-al-ex-fiscal-general-no-podemos-no-hacerlo.html",
-      "publishedAt": "Sun, 20 Dec 2026 04:30:01 GMT",
-      "politicalScore": 7,
-      "eventKey": "espana-economia-politica-espana-economia-politica-todo",
-      "firstSeenAt": "2026-12-20T21:18:25.043Z",
-      "lastSeenAt": "2026-12-20T21:18:25.043Z",
+      "firstSeenAt": "2026-12-21T04:51:30.553Z",
+      "lastSeenAt": "2026-12-21T04:51:30.553Z",
       "seenCount": 1
     },
     {
@@ -479,8 +509,25 @@
       "publishedAt": "Thu, 17 Dec 2026 22:59:16 +0000",
       "politicalScore": 7,
       "eventKey": "chile-economia-politica-chile-economia-politica-sale",
-      "firstSeenAt": "2026-12-20T21:18:25.043Z",
-      "lastSeenAt": "2026-12-20T21:18:25.043Z",
+      "firstSeenAt": "2026-12-21T04:51:30.553Z",
+      "lastSeenAt": "2026-12-21T04:51:30.553Z",
+      "seenCount": 1
+    },
+    {
+      "id": "15a636e3f8741821",
+      "country": "Espana",
+      "source": "El Mundo",
+      "sourceType": "Generalista",
+      "topic": "Elecciones",
+      "priority": "Alta",
+      "title": "El diálogo de PP y Vox encara la recta definitiva con el primer 'test' público mientras Abascal se reserva la decisión clave",
+      "summary": "Este miércoles se constituyen las Cortes y la elección de los miembros de las mesas de las Cámaras medirá el estado de la relación entre las derechas&nbsp; Leer",
+      "url": "https://www.elmundo.es/espana/2026/12/21/6b2843d4e85ecea0368b4575.html",
+      "publishedAt": "Mon, 21 Dec 2026 00:00:26 +0100",
+      "politicalScore": 6,
+      "eventKey": "espana-elecciones-espana-elecciones-dialogo-encara",
+      "firstSeenAt": "2026-12-21T04:51:30.553Z",
+      "lastSeenAt": "2026-12-21T04:51:30.553Z",
       "seenCount": 1
     },
     {
@@ -496,8 +543,8 @@
       "publishedAt": "Sat, 19 Dec 2026 16:54:34 +0000",
       "politicalScore": 6,
       "eventKey": "nicaragua-seguridad-nicaragua-seguridad-relaciones-cuba",
-      "firstSeenAt": "2026-12-20T21:18:25.043Z",
-      "lastSeenAt": "2026-12-20T21:18:25.043Z",
+      "firstSeenAt": "2026-12-21T04:51:30.553Z",
+      "lastSeenAt": "2026-12-21T04:51:30.553Z",
       "seenCount": 1
     },
     {
@@ -513,25 +560,42 @@
       "publishedAt": "Fri, 18 Dec 2026 15:15:00 +0000",
       "politicalScore": 5,
       "eventKey": "nicaragua-seguridad-nicaragua-seguridad-anuncia-ordenes",
-      "firstSeenAt": "2026-12-20T21:18:25.043Z",
-      "lastSeenAt": "2026-12-20T21:18:25.043Z",
+      "firstSeenAt": "2026-12-21T04:51:30.553Z",
+      "lastSeenAt": "2026-12-21T04:51:30.553Z",
       "seenCount": 1
     },
     {
-      "id": "24c552e9e991c441",
-      "country": "Uruguay",
-      "source": "La Diaria",
-      "sourceType": "Analisis",
-      "topic": "Elecciones",
+      "id": "3f156ea31624e790",
+      "country": "Espana",
+      "source": "El Pais",
+      "sourceType": "Generalista",
+      "topic": "Gobernabilidad",
       "priority": "Media",
-      "title": "Falleció la exministra de Vivienda Eneida de León",
-      "summary": "El Frente Amplio la recordó como “una destacada arquitecta y militante comprometida con el servicio público y la construcción de una sociedad más justa”. Este domingo, a los 83 años, falleció Eneida de León, exministra de Vivienda, Ordenamiento Territorial y M",
-      "url": "https://ladiaria.com.uy/politica/articulo/2026/12/fallecio-la-exministra-de-vivienda-eneida-de-leon/",
-      "publishedAt": "Sun, 20 Dec 2026 16:21:43 -0300",
+      "title": "Mariano Torcal: “El que se la juega de verdad en el gobierno de coalición es el PP”",
+      "summary": "El politólogo descarta que la polarización vaya a bajar y advierte de las consecuencias de las “charlas basura” de los líderes políticos que sugieren un pucherazo electoral",
+      "url": "https://elpais.com/espana/elecciones-generales/2026-12-21/mariano-torcal-el-que-se-la-juega-de-verdad-en-el-gobierno-de-coalicion-es-el-pp.html",
+      "publishedAt": "Mon, 21 Dec 2026 04:30:01 GMT",
       "politicalScore": 6,
-      "eventKey": "uruguay-elecciones-uruguay-elecciones-fallecio-exministra",
-      "firstSeenAt": "2026-12-20T21:18:25.043Z",
-      "lastSeenAt": "2026-12-20T21:18:25.043Z",
+      "eventKey": "espana-gobernabilidad-espana-gobernabilidad-mariano-torcal",
+      "firstSeenAt": "2026-12-21T04:51:30.553Z",
+      "lastSeenAt": "2026-12-21T04:51:30.553Z",
+      "seenCount": 1
+    },
+    {
+      "id": "1fb9f32146e92b31",
+      "country": "Peru",
+      "source": "El Comercio",
+      "sourceType": "Generalista",
+      "topic": "Gobernabilidad",
+      "priority": "Media",
+      "title": "Donald Trump | Senado de Estados Unidos renueva una ley que permite espiar a extranjeros sin orden judicial",
+      "summary": "El Senado estadounidense renovó este domingo una sección de la Ley de Vigilancia de Inteligencia Extranjera (FISA, en inglés) que permite intervenir comunicaciones de personas en el extranjero sin una orden judicial.",
+      "url": "https://elcomercio.pe/mundo/eeuu/donald-trump-senado-de-estados-unidos-renueva-una-ley-que-permite-espiar-a-extranjeros-sin-una-orden-judicial-ultimas-noticia/",
+      "publishedAt": "Mon, 21 Dec 2026 04:20:30 +0000",
+      "politicalScore": 6,
+      "eventKey": "peru-gobernabilidad-peru-gobernabilidad-donald-trump",
+      "firstSeenAt": "2026-12-21T04:51:30.553Z",
+      "lastSeenAt": "2026-12-21T04:51:30.553Z",
       "seenCount": 1
     },
     {
@@ -547,8 +611,8 @@
       "publishedAt": "Sat, 19 Dec 2026 18:19:05 +0000",
       "politicalScore": 6,
       "eventKey": "cuba-economia-politica-cuba-economia-politica-diputados",
-      "firstSeenAt": "2026-12-20T21:18:25.043Z",
-      "lastSeenAt": "2026-12-20T21:18:25.043Z",
+      "firstSeenAt": "2026-12-21T04:51:30.553Z",
+      "lastSeenAt": "2026-12-21T04:51:30.553Z",
       "seenCount": 1
     },
     {
@@ -564,8 +628,8 @@
       "publishedAt": "Sat, 19 Dec 2026 11:03:20 +0000",
       "politicalScore": 6,
       "eventKey": "chile-probidad-chile-probidad-caida-primer",
-      "firstSeenAt": "2026-12-20T21:18:25.043Z",
-      "lastSeenAt": "2026-12-20T21:18:25.043Z",
+      "firstSeenAt": "2026-12-21T04:51:30.553Z",
+      "lastSeenAt": "2026-12-21T04:51:30.553Z",
       "seenCount": 1
     },
     {
@@ -581,8 +645,8 @@
       "publishedAt": "Wed, 16 Dec 2026 17:50:25 +0000",
       "politicalScore": 6,
       "eventKey": "chile-probidad-chile-probidad-declaracion-agencia",
-      "firstSeenAt": "2026-12-20T21:18:25.043Z",
-      "lastSeenAt": "2026-12-20T21:18:25.043Z",
+      "firstSeenAt": "2026-12-21T04:51:30.553Z",
+      "lastSeenAt": "2026-12-21T04:51:30.553Z",
       "seenCount": 1
     },
     {
@@ -598,8 +662,8 @@
       "publishedAt": "Sun, 20 Dec 2026 16:49:57 +0000",
       "politicalScore": 5,
       "eventKey": "colombia-gobernabilidad-colombia-gobernabilidad-norte-santander",
-      "firstSeenAt": "2026-12-20T21:18:25.043Z",
-      "lastSeenAt": "2026-12-20T21:18:25.043Z",
+      "firstSeenAt": "2026-12-21T04:51:30.553Z",
+      "lastSeenAt": "2026-12-21T04:51:30.553Z",
       "seenCount": 1
     },
     {
@@ -615,25 +679,8 @@
       "publishedAt": "Sun, 20 Dec 2026 14:24:52 +0000",
       "politicalScore": 5,
       "eventKey": "colombia-diplomacia-colombia-diplomacia-senado-rechaza",
-      "firstSeenAt": "2026-12-20T21:18:25.043Z",
-      "lastSeenAt": "2026-12-20T21:18:25.043Z",
-      "seenCount": 1
-    },
-    {
-      "id": "d633dd48765ff9b4",
-      "country": "Argentina",
-      "source": "La Nacion",
-      "sourceType": "Generalista",
-      "topic": "Economia politica",
-      "priority": "Media",
-      "title": "Cristian Auguadra, de los negocios inmobiliarios a jefe de la SIDE",
-      "summary": "Los cambios en su declaración jurada, actividad inmobiliaria en Argentina y las ventas de departamentos en Estados Unidos donde presuntamente aparece su firma",
-      "url": "https://www.lanacion.com.ar/politica/cristian-auguadra-de-los-negocios-inmobiliarios-a-jefe-de-la-side-nid20122026/",
-      "publishedAt": "Sun, 20 Dec 2026 10:25:50 +0000",
-      "politicalScore": 5,
-      "eventKey": "argentina-economia-politica-argentina-economia-politica-cristian",
-      "firstSeenAt": "2026-12-20T21:18:25.043Z",
-      "lastSeenAt": "2026-12-20T21:18:25.043Z",
+      "firstSeenAt": "2026-12-21T04:51:30.553Z",
+      "lastSeenAt": "2026-12-21T04:51:30.553Z",
       "seenCount": 1
     },
     {
@@ -649,25 +696,8 @@
       "publishedAt": "Sat, 19 Dec 2026 17:38:42 +0000",
       "politicalScore": 5,
       "eventKey": "nicaragua-instituciones-nicaragua-instituciones-nick-srnicek",
-      "firstSeenAt": "2026-12-20T21:18:25.043Z",
-      "lastSeenAt": "2026-12-20T21:18:25.043Z",
-      "seenCount": 1
-    },
-    {
-      "id": "94875b62d6004572",
-      "country": "Espana",
-      "source": "El Mundo",
-      "sourceType": "Generalista",
-      "topic": "Gobernabilidad",
-      "priority": "Media",
-      "title": "Las hijas de Zapatero cobraron facturas de 15.000 euros mensuales de una empresa fantasma hasta días antes de la imputación del ex presidente",
-      "summary": "Envían al juez facturas por 1.081.740€ entre 2020 y 2026 de las firmas que habrían pagado comisiones por el rescate de Plus Ultra&nbsp; Leer",
-      "url": "https://www.elmundo.es/espana/2026/12/18/6b257ee7e85eceaf4d8b45d2.html",
-      "publishedAt": "Sat, 19 Dec 2026 11:55:19 +0100",
-      "politicalScore": 5,
-      "eventKey": "espana-gobernabilidad-espana-gobernabilidad-hijas-zapatero",
-      "firstSeenAt": "2026-12-20T21:18:25.043Z",
-      "lastSeenAt": "2026-12-20T21:18:25.043Z",
+      "firstSeenAt": "2026-12-21T04:51:30.553Z",
+      "lastSeenAt": "2026-12-21T04:51:30.553Z",
       "seenCount": 1
     },
     {
@@ -683,8 +713,8 @@
       "publishedAt": "Fri, 18 Dec 2026 20:50:22 +0000",
       "politicalScore": 5,
       "eventKey": "cuba-diplomacia-cuba-diplomacia-hombre-moscu",
-      "firstSeenAt": "2026-12-20T21:18:25.043Z",
-      "lastSeenAt": "2026-12-20T21:18:25.043Z",
+      "firstSeenAt": "2026-12-21T04:51:30.553Z",
+      "lastSeenAt": "2026-12-21T04:51:30.553Z",
       "seenCount": 1
     },
     {
@@ -700,8 +730,8 @@
       "publishedAt": "Fri, 18 Dec 2026 15:47:45 +0000",
       "politicalScore": 5,
       "eventKey": "chile-probidad-chile-probidad-deficiencias-prometia",
-      "firstSeenAt": "2026-12-20T21:18:25.043Z",
-      "lastSeenAt": "2026-12-20T21:18:25.043Z",
+      "firstSeenAt": "2026-12-21T04:51:30.553Z",
+      "lastSeenAt": "2026-12-21T04:51:30.553Z",
       "seenCount": 1
     },
     {
@@ -717,8 +747,76 @@
       "publishedAt": "Fri, 18 Dec 2026 08:00:26 +0000",
       "politicalScore": 5,
       "eventKey": "chile-probidad-chile-probidad-cuatro-mitos",
-      "firstSeenAt": "2026-12-20T21:18:25.043Z",
-      "lastSeenAt": "2026-12-20T21:18:25.043Z",
+      "firstSeenAt": "2026-12-21T04:51:30.553Z",
+      "lastSeenAt": "2026-12-21T04:51:30.553Z",
+      "seenCount": 1
+    },
+    {
+      "id": "e818637873403a2e",
+      "country": "Espana",
+      "source": "El Pais",
+      "sourceType": "Generalista",
+      "topic": "Diplomacia",
+      "priority": "Media",
+      "title": "Josep Borrell: “Por experiencia sé que las primarias las carga el diablo y no suelen ser procesos pacíficos”",
+      "summary": "“El argumento de que necesitamos un liderazgo nacional fuerte para que los locales también lo sean no me convence mucho”, asegura el exjefe de la diplomacia europea y exministro con Pedro Sánchez y Felipe González",
+      "url": "https://elpais.com/espana/elecciones-generales/2026-12-21/josep-borrell-por-experiencia-se-que-las-primarias-las-carga-el-diablo-y-no-suelen-ser-procesos-pacificos.html",
+      "publishedAt": "Mon, 21 Dec 2026 04:30:01 GMT",
+      "politicalScore": 4,
+      "eventKey": "espana-diplomacia-espana-diplomacia-josep-borrell",
+      "firstSeenAt": "2026-12-21T04:51:30.553Z",
+      "lastSeenAt": "2026-12-21T04:51:30.553Z",
+      "seenCount": 1
+    },
+    {
+      "id": "429988f64f64a3e3",
+      "country": "Espana",
+      "source": "El Pais",
+      "sourceType": "Generalista",
+      "topic": "Economia politica",
+      "priority": "Media",
+      "title": "El papeleo inunda el ‘caso Montoro’: “Las defensas lo han paralizado”",
+      "summary": "La Fiscalía y otras acusaciones critican las estrategias y “artimañas” de los imputados para tratar de anular las pesquisas “a toda costa”",
+      "url": "https://elpais.com/espana/2026-12-21/el-papeleo-inunda-el-caso-montoro-las-defensas-lo-han-paralizado.html",
+      "publishedAt": "Mon, 21 Dec 2026 04:30:01 GMT",
+      "politicalScore": 4,
+      "eventKey": "espana-economia-politica-espana-economia-politica-papeleo",
+      "firstSeenAt": "2026-12-21T04:51:30.553Z",
+      "lastSeenAt": "2026-12-21T04:51:30.553Z",
+      "seenCount": 1
+    },
+    {
+      "id": "c744b16061a1b41a",
+      "country": "Peru",
+      "source": "El Comercio",
+      "sourceType": "Generalista",
+      "topic": "Seguridad",
+      "priority": "Media",
+      "title": "El 80% considera que la minería ilegal representa un grave riesgo para el país",
+      "summary": "La minería ilegal, en los últimos años, ha extendido sus tentáculos y en asociación con el crimen organizado se ha convertido en uno de los principales males del país. El 80% de los ciudadanos considera que esta actividad representa, en la actualidad, una amen",
+      "url": "https://elcomercio.pe/politica/el-80-considera-que-la-mineria-ilegal-representa-un-grave-riesgo-para-el-pais-noticia/",
+      "publishedAt": "Mon, 21 Dec 2026 03:00:51 +0000",
+      "politicalScore": 4,
+      "eventKey": "peru-seguridad-peru-seguridad-considera-mineria",
+      "firstSeenAt": "2026-12-21T04:51:30.553Z",
+      "lastSeenAt": "2026-12-21T04:51:30.553Z",
+      "seenCount": 1
+    },
+    {
+      "id": "7d758c97b8ff5f59",
+      "country": "Argentina",
+      "source": "La Nacion",
+      "sourceType": "Generalista",
+      "topic": "Economia politica",
+      "priority": "Media",
+      "title": "Nahuel Gallo: el gendarme que volvió del infierno venezolano",
+      "summary": "Ultima actualizacion de La Nacion.",
+      "url": "https://www.lanacion.com.ar/politica/nahuel-gallo-el-gendarme-que-volvio-del-infierno-venezolano-nid20122026/",
+      "publishedAt": "Mon, 21 Dec 2026 02:55:00 +0000",
+      "politicalScore": 4,
+      "eventKey": "argentina-economia-politica-argentina-economia-politica-nahuel",
+      "firstSeenAt": "2026-12-21T04:51:30.553Z",
+      "lastSeenAt": "2026-12-21T04:51:30.553Z",
       "seenCount": 1
     },
     {
@@ -734,8 +832,8 @@
       "publishedAt": "Sun, 20 Dec 2026 16:00:00 +0000",
       "politicalScore": 4,
       "eventKey": "colombia-gobernabilidad-colombia-gobernabilidad-guajira-elige",
-      "firstSeenAt": "2026-12-20T21:18:25.043Z",
-      "lastSeenAt": "2026-12-20T21:18:25.043Z",
+      "firstSeenAt": "2026-12-21T04:51:30.553Z",
+      "lastSeenAt": "2026-12-21T04:51:30.553Z",
       "seenCount": 1
     },
     {
@@ -751,42 +849,8 @@
       "publishedAt": "Sun, 20 Dec 2026 12:32:12 +0000",
       "politicalScore": 4,
       "eventKey": "chile-probidad-chile-probidad-antes-postular",
-      "firstSeenAt": "2026-12-20T21:18:25.043Z",
-      "lastSeenAt": "2026-12-20T21:18:25.043Z",
-      "seenCount": 1
-    },
-    {
-      "id": "e5709ebc755297c6",
-      "country": "Argentina",
-      "source": "La Nacion",
-      "sourceType": "Generalista",
-      "topic": "Economia politica",
-      "priority": "Media",
-      "title": "El actual jefe de la SIDE, Cristian Auguadra, gestionó bienes de la familia de Lázaro Báez",
-      "summary": "Asesoró al hijo menor y a la exesposa del presunto testaferro de los Kirchner tras el divorcio y el reparto de los bienes gananciales, incluso cuando ya era el “Señor 5″ de la inteligencia argentina",
-      "url": "https://www.lanacion.com.ar/politica/el-actual-jefe-de-la-side-cristian-auguadra-gestiono-bienes-de-la-familia-de-lazaro-baez-nid20122026/",
-      "publishedAt": "Sun, 20 Dec 2026 06:49:56 +0000",
-      "politicalScore": 4,
-      "eventKey": "argentina-economia-politica-argentina-economia-politica-actual",
-      "firstSeenAt": "2026-12-20T21:18:25.043Z",
-      "lastSeenAt": "2026-12-20T21:18:25.043Z",
-      "seenCount": 1
-    },
-    {
-      "id": "004df5765efaa8b4",
-      "country": "Argentina",
-      "source": "La Nacion",
-      "sourceType": "Generalista",
-      "topic": "Economia politica",
-      "priority": "Media",
-      "title": "Dirigentes políticos publicaron sentidos mensajes por la muerte de Luis Landriscina: “Nos hizo sentir el orgullo de pertenecer a esta tierra”",
-      "summary": "Desde el gobernador de Chaco a dirigentes del peronismo y el PRO, todos destacaron la sabiduría popular y los “consejos” del artista; también hubo mensajes desde Uruguay",
-      "url": "https://www.lanacion.com.ar/politica/dirigentes-politicos-publicaron-sentidos-mensajes-por-la-muerte-de-luis-landriscina-nos-hizo-sentir-nid19122026/",
-      "publishedAt": "Sat, 19 Dec 2026 23:07:45 +0000",
-      "politicalScore": 4,
-      "eventKey": "argentina-economia-politica-argentina-economia-politica-dirigentes",
-      "firstSeenAt": "2026-12-20T21:18:25.043Z",
-      "lastSeenAt": "2026-12-20T21:18:25.043Z",
+      "firstSeenAt": "2026-12-21T04:51:30.553Z",
+      "lastSeenAt": "2026-12-21T04:51:30.553Z",
       "seenCount": 1
     },
     {
@@ -802,8 +866,8 @@
       "publishedAt": "Sat, 19 Dec 2026 19:03:30 +0000",
       "politicalScore": 4,
       "eventKey": "cuba-diplomacia-cuba-diplomacia-china-sale",
-      "firstSeenAt": "2026-12-20T21:18:25.043Z",
-      "lastSeenAt": "2026-12-20T21:18:25.043Z",
+      "firstSeenAt": "2026-12-21T04:51:30.553Z",
+      "lastSeenAt": "2026-12-21T04:51:30.553Z",
       "seenCount": 1
     },
     {
@@ -819,8 +883,8 @@
       "publishedAt": "Sat, 19 Dec 2026 08:00:40 +0000",
       "politicalScore": 4,
       "eventKey": "chile-probidad-chile-probidad-nacional-femicidio",
-      "firstSeenAt": "2026-12-20T21:18:25.043Z",
-      "lastSeenAt": "2026-12-20T21:18:25.043Z",
+      "firstSeenAt": "2026-12-21T04:51:30.553Z",
+      "lastSeenAt": "2026-12-21T04:51:30.553Z",
       "seenCount": 1
     },
     {
@@ -836,8 +900,8 @@
       "publishedAt": "Sat, 19 Dec 2026 07:10:00 +0000",
       "politicalScore": 4,
       "eventKey": "nicaragua-instituciones-nicaragua-instituciones-soberanias-transaccionales",
-      "firstSeenAt": "2026-12-20T21:18:25.043Z",
-      "lastSeenAt": "2026-12-20T21:18:25.043Z",
+      "firstSeenAt": "2026-12-21T04:51:30.553Z",
+      "lastSeenAt": "2026-12-21T04:51:30.553Z",
       "seenCount": 1
     },
     {
@@ -853,8 +917,8 @@
       "publishedAt": "Sat, 19 Dec 2026 07:05:00 +0000",
       "politicalScore": 4,
       "eventKey": "nicaragua-diplomacia-nicaragua-diplomacia-ruptura-relaciones",
-      "firstSeenAt": "2026-12-20T21:18:25.043Z",
-      "lastSeenAt": "2026-12-20T21:18:25.043Z",
+      "firstSeenAt": "2026-12-21T04:51:30.553Z",
+      "lastSeenAt": "2026-12-21T04:51:30.553Z",
       "seenCount": 1
     },
     {
@@ -870,8 +934,8 @@
       "publishedAt": "Fri, 18 Dec 2026 07:10:00 +0000",
       "politicalScore": 4,
       "eventKey": "nicaragua-instituciones-nicaragua-instituciones-codictadora-ilegitimidad",
-      "firstSeenAt": "2026-12-20T21:18:25.043Z",
-      "lastSeenAt": "2026-12-20T21:18:25.043Z",
+      "firstSeenAt": "2026-12-21T04:51:30.553Z",
+      "lastSeenAt": "2026-12-21T04:51:30.553Z",
       "seenCount": 1
     },
     {
@@ -887,8 +951,8 @@
       "publishedAt": "Fri, 18 Dec 2026 07:05:00 +0000",
       "politicalScore": 4,
       "eventKey": "nicaragua-instituciones-nicaragua-instituciones-mensaje-navidad",
-      "firstSeenAt": "2026-12-20T21:18:25.043Z",
-      "lastSeenAt": "2026-12-20T21:18:25.043Z",
+      "firstSeenAt": "2026-12-21T04:51:30.553Z",
+      "lastSeenAt": "2026-12-21T04:51:30.553Z",
       "seenCount": 1
     },
     {
@@ -904,8 +968,76 @@
       "publishedAt": "Thu, 26 Nov 2026 23:22:30 GMT",
       "politicalScore": 4,
       "eventKey": "espana-gobernabilidad-espana-gobernabilidad-debate-vicepresidentes",
-      "firstSeenAt": "2026-12-20T21:18:25.043Z",
-      "lastSeenAt": "2026-12-20T21:18:25.043Z",
+      "firstSeenAt": "2026-12-21T04:51:30.553Z",
+      "lastSeenAt": "2026-12-21T04:51:30.553Z",
+      "seenCount": 1
+    },
+    {
+      "id": "11e64043630e41fa",
+      "country": "Uruguay",
+      "source": "La Diaria",
+      "sourceType": "Analisis",
+      "topic": "Elecciones",
+      "priority": "Media",
+      "title": "La hipotética renta petrolera: buscando Namibia y soñando con Noruega",
+      "summary": "Antes de discutir cómo ahorrar la hipotética renta petrolera, deberíamos conversar sobre tres grandes interrogantes: quién controla el ritmo de extracción y cómo se reparten los beneficios, qué política industrial convertiría la renta en capacidades productiva",
+      "url": "https://ladiaria.com.uy/opinion/articulo/2026/12/la-hipotetica-renta-petrolera-buscando-namibia-y-sonando-con-noruega/",
+      "publishedAt": "Mon, 21 Dec 2026 00:05:15 -0300",
+      "politicalScore": 3,
+      "eventKey": "uruguay-elecciones-uruguay-elecciones-hipotetica-renta",
+      "firstSeenAt": "2026-12-21T04:51:30.553Z",
+      "lastSeenAt": "2026-12-21T04:51:30.553Z",
+      "seenCount": 1
+    },
+    {
+      "id": "f5c2aeebcf0dd5ba",
+      "country": "Uruguay",
+      "source": "La Diaria",
+      "sourceType": "Analisis",
+      "topic": "Elecciones",
+      "priority": "Media",
+      "title": "“Niños” eran los de antes: las inundaciones de 1959",
+      "summary": "¿Nunca les pasó, al hablar con algún septuagenario o más de “cómo está lloviendo, qué desastre con las inundaciones”, qué les respondiera, en especial si es alguien del interior del país, “no, m’hijo, llover llovió en el 59, esas sí fueron inundaciones”? Es qu",
+      "url": "https://ladiaria.com.uy/opinion/articulo/2026/12/ninos-eran-los-de-antes-las-inundaciones-de-1959/",
+      "publishedAt": "Mon, 21 Dec 2026 00:05:15 -0300",
+      "politicalScore": 3,
+      "eventKey": "uruguay-elecciones-uruguay-elecciones-ninos-eran",
+      "firstSeenAt": "2026-12-21T04:51:30.553Z",
+      "lastSeenAt": "2026-12-21T04:51:30.553Z",
+      "seenCount": 1
+    },
+    {
+      "id": "c080889f92530cfc",
+      "country": "Venezuela",
+      "source": "Efecto Cocuyo",
+      "sourceType": "Digital",
+      "topic": "Instituciones",
+      "priority": "Media",
+      "title": "Vente Venezuela denuncia detención arbitraria de su dirigente político Alberto Avilé",
+      "summary": "Este domingo 20, Avilés fue llevado al Palacio de Justicia de Puerto Ordaz para una audiencia preliminar",
+      "url": "https://efectococuyo.com/la-humanidad/vente-venezuela-denuncia-detencion-arbitraria-de-su-dirigente-politico-alberto-avile/",
+      "publishedAt": "Sun, 20 Dec 2026 22:08:29 +0000",
+      "politicalScore": 3,
+      "eventKey": "venezuela-instituciones-venezuela-instituciones-vente-denuncia",
+      "firstSeenAt": "2026-12-21T04:51:30.553Z",
+      "lastSeenAt": "2026-12-21T04:51:30.553Z",
+      "seenCount": 1
+    },
+    {
+      "id": "a05f8f98a8e35d90",
+      "country": "Nicaragua",
+      "source": "Confidencial",
+      "sourceType": "Investigacion",
+      "topic": "Instituciones",
+      "priority": "Media",
+      "title": "Avengers: Doomsday: ¿cuántos vengadores son demasiados?",
+      "summary": "El próximo estreno de Avengers: Doomsday viene envuelto no sólo en la agitada expectación de sus fans sino también en un cierto escepticismo. Entre otras controversias, se ha hablado del “problema de la pasarela”: la película promete una treintena de personaje",
+      "url": "https://confidencial.digital/revista-niu/avengers-doomsday-cuantos-vengadores-son-demasiados/",
+      "publishedAt": "Sun, 20 Dec 2026 21:39:19 +0000",
+      "politicalScore": 3,
+      "eventKey": "nicaragua-instituciones-nicaragua-instituciones-avengers-doomsday",
+      "firstSeenAt": "2026-12-21T04:51:30.553Z",
+      "lastSeenAt": "2026-12-21T04:51:30.553Z",
       "seenCount": 1
     },
     {
@@ -921,8 +1053,8 @@
       "publishedAt": "Sun, 20 Dec 2026 19:04:44 +0000",
       "politicalScore": 3,
       "eventKey": "chile-probidad-chile-probidad-joselo-osses",
-      "firstSeenAt": "2026-12-20T21:18:25.043Z",
-      "lastSeenAt": "2026-12-20T21:18:25.043Z",
+      "firstSeenAt": "2026-12-21T04:51:30.553Z",
+      "lastSeenAt": "2026-12-21T04:51:30.553Z",
       "seenCount": 1
     },
     {
@@ -938,8 +1070,8 @@
       "publishedAt": "Sun, 20 Dec 2026 16:41:25 +0000",
       "politicalScore": 3,
       "eventKey": "colombia-diplomacia-colombia-diplomacia-romper-cuba",
-      "firstSeenAt": "2026-12-20T21:18:25.043Z",
-      "lastSeenAt": "2026-12-20T21:18:25.043Z",
+      "firstSeenAt": "2026-12-21T04:51:30.553Z",
+      "lastSeenAt": "2026-12-21T04:51:30.553Z",
       "seenCount": 1
     },
     {
@@ -955,8 +1087,8 @@
       "publishedAt": "Sun, 20 Dec 2026 14:50:08 +0000",
       "politicalScore": 3,
       "eventKey": "cuba-diplomacia-cuba-diplomacia-florida-straits",
-      "firstSeenAt": "2026-12-20T21:18:25.043Z",
-      "lastSeenAt": "2026-12-20T21:18:25.043Z",
+      "firstSeenAt": "2026-12-21T04:51:30.553Z",
+      "lastSeenAt": "2026-12-21T04:51:30.553Z",
       "seenCount": 1
     },
     {
@@ -972,8 +1104,8 @@
       "publishedAt": "Sun, 20 Dec 2026 06:10:00 +0000",
       "politicalScore": 3,
       "eventKey": "nicaragua-instituciones-nicaragua-instituciones-regimen-abre",
-      "firstSeenAt": "2026-12-20T21:18:25.043Z",
-      "lastSeenAt": "2026-12-20T21:18:25.043Z",
+      "firstSeenAt": "2026-12-21T04:51:30.553Z",
+      "lastSeenAt": "2026-12-21T04:51:30.553Z",
       "seenCount": 1
     },
     {
@@ -989,8 +1121,8 @@
       "publishedAt": "Sat, 19 Dec 2026 21:30:00 +0000",
       "politicalScore": 3,
       "eventKey": "nicaragua-instituciones-nicaragua-instituciones-bebidas-alternativa",
-      "firstSeenAt": "2026-12-20T21:18:25.043Z",
-      "lastSeenAt": "2026-12-20T21:18:25.043Z",
+      "firstSeenAt": "2026-12-21T04:51:30.553Z",
+      "lastSeenAt": "2026-12-21T04:51:30.553Z",
       "seenCount": 1
     },
     {
@@ -1006,8 +1138,8 @@
       "publishedAt": "Sat, 19 Dec 2026 15:00:00 +0000",
       "politicalScore": 3,
       "eventKey": "nicaragua-instituciones-nicaragua-instituciones-cuba-venezuela",
-      "firstSeenAt": "2026-12-20T21:18:25.043Z",
-      "lastSeenAt": "2026-12-20T21:18:25.043Z",
+      "firstSeenAt": "2026-12-21T04:51:30.553Z",
+      "lastSeenAt": "2026-12-21T04:51:30.553Z",
       "seenCount": 1
     },
     {
@@ -1023,8 +1155,8 @@
       "publishedAt": "Sat, 19 Dec 2026 14:38:20 +0000",
       "politicalScore": 3,
       "eventKey": "cuba-sociedad-cuba-sociedad-turista-aleman",
-      "firstSeenAt": "2026-12-20T21:18:25.043Z",
-      "lastSeenAt": "2026-12-20T21:18:25.043Z",
+      "firstSeenAt": "2026-12-21T04:51:30.553Z",
+      "lastSeenAt": "2026-12-21T04:51:30.553Z",
       "seenCount": 1
     },
     {
@@ -1040,8 +1172,8 @@
       "publishedAt": "Sat, 19 Dec 2026 08:00:30 +0000",
       "politicalScore": 3,
       "eventKey": "chile-economia-politica-chile-economia-politica-estancamiento",
-      "firstSeenAt": "2026-12-20T21:18:25.043Z",
-      "lastSeenAt": "2026-12-20T21:18:25.043Z",
+      "firstSeenAt": "2026-12-21T04:51:30.553Z",
+      "lastSeenAt": "2026-12-21T04:51:30.553Z",
       "seenCount": 1
     },
     {
@@ -1057,8 +1189,8 @@
       "publishedAt": "Fri, 18 Dec 2026 19:30:42 +0000",
       "politicalScore": 3,
       "eventKey": "cuba-diplomacia-cuba-diplomacia-sanciona-primera",
-      "firstSeenAt": "2026-12-20T21:18:25.043Z",
-      "lastSeenAt": "2026-12-20T21:18:25.043Z",
+      "firstSeenAt": "2026-12-21T04:51:30.553Z",
+      "lastSeenAt": "2026-12-21T04:51:30.553Z",
       "seenCount": 1
     },
     {
@@ -1074,8 +1206,8 @@
       "publishedAt": "Fri, 18 Dec 2026 15:55:14 +0000",
       "politicalScore": 3,
       "eventKey": "chile-economia-politica-chile-economia-politica-factores",
-      "firstSeenAt": "2026-12-20T21:18:25.043Z",
-      "lastSeenAt": "2026-12-20T21:18:25.043Z",
+      "firstSeenAt": "2026-12-21T04:51:30.553Z",
+      "lastSeenAt": "2026-12-21T04:51:30.553Z",
       "seenCount": 1
     },
     {
@@ -1091,25 +1223,8 @@
       "publishedAt": "Fri, 18 Dec 2026 08:00:08 +0000",
       "politicalScore": 3,
       "eventKey": "chile-probidad-chile-probidad-menos-alumnos",
-      "firstSeenAt": "2026-12-20T21:18:25.043Z",
-      "lastSeenAt": "2026-12-20T21:18:25.043Z",
-      "seenCount": 1
-    },
-    {
-      "id": "e18b0c1ae28c9504",
-      "country": "Nicaragua",
-      "source": "Confidencial",
-      "sourceType": "Investigacion",
-      "topic": "Instituciones",
-      "priority": "Media",
-      "title": "Enatrel oculta costo de once monumentos metálicos ordenados por capricho de Murillo",
-      "summary": "La Empresa Nacional de Transmisión Eléctrica (Enatrel) pasó de plantar “chayopalos” en distintos departamentos de Nicaragua a instalar estructuras metálicas con fotografías impresas de personajes vinculados al sandinismo. Estos “monumentos” se financian con fo",
-      "url": "https://confidencial.digital/analisis/ocultan-costo-de-estructuras-metalicas-instaladas-en-nicaragua/",
-      "publishedAt": "Fri, 18 Dec 2026 06:28:00 +0000",
-      "politicalScore": 3,
-      "eventKey": "nicaragua-instituciones-nicaragua-instituciones-enatrel-oculta",
-      "firstSeenAt": "2026-12-20T21:18:25.043Z",
-      "lastSeenAt": "2026-12-20T21:18:25.043Z",
+      "firstSeenAt": "2026-12-21T04:51:30.553Z",
+      "lastSeenAt": "2026-12-21T04:51:30.553Z",
       "seenCount": 1
     },
     {
@@ -1125,8 +1240,8 @@
       "publishedAt": "Fri, 18 Dec 2026 00:02:07 +0000",
       "politicalScore": 3,
       "eventKey": "chile-probidad-chile-probidad-bronces-permitia",
-      "firstSeenAt": "2026-12-20T21:18:25.043Z",
-      "lastSeenAt": "2026-12-20T21:18:25.043Z",
+      "firstSeenAt": "2026-12-21T04:51:30.553Z",
+      "lastSeenAt": "2026-12-21T04:51:30.553Z",
       "seenCount": 1
     },
     {
@@ -1142,8 +1257,8 @@
       "publishedAt": "Thu, 17 Dec 2026 14:33:35 +0000",
       "politicalScore": 3,
       "eventKey": "chile-probidad-chile-probidad-bronces-costo",
-      "firstSeenAt": "2026-12-20T21:18:25.043Z",
-      "lastSeenAt": "2026-12-20T21:18:25.043Z",
+      "firstSeenAt": "2026-12-21T04:51:30.553Z",
+      "lastSeenAt": "2026-12-21T04:51:30.553Z",
       "seenCount": 1
     },
     {
@@ -1159,8 +1274,8 @@
       "publishedAt": "Thu, 17 Dec 2026 08:00:16 +0000",
       "politicalScore": 3,
       "eventKey": "chile-probidad-chile-probidad-maternidad-deberia",
-      "firstSeenAt": "2026-12-20T21:18:25.043Z",
-      "lastSeenAt": "2026-12-20T21:18:25.043Z",
+      "firstSeenAt": "2026-12-21T04:51:30.553Z",
+      "lastSeenAt": "2026-12-21T04:51:30.553Z",
       "seenCount": 1
     }
   ]
