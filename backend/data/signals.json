@@ -1,23 +1,19 @@
 {
-  "generatedAt": "2026-12-24T05:32:59.498Z",
-  "count": 59,
+  "generatedAt": "2026-12-24T13:32:17.465Z",
+  "count": 62,
   "failures": [
-    {
-      "source": "efecto-cocuyo-venezuela",
-      "error": "403 Forbidden"
-    },
     {
       "source": "primicias-ecuador",
       "error": "Maximum nested tags exceeded"
     }
   ],
   "stats": {
-    "generatedAt": "2026-12-24T05:32:59.498Z",
-    "activeSignals": 59,
-    "archiveSignals": 117,
-    "countriesCovered": 7,
-    "highPrioritySignals": 21,
-    "averagePoliticalScore": 5.59
+    "generatedAt": "2026-12-24T13:32:17.465Z",
+    "activeSignals": 62,
+    "archiveSignals": 120,
+    "countriesCovered": 9,
+    "highPrioritySignals": 23,
+    "averagePoliticalScore": 5.68
   },
   "briefings": [
     {
@@ -32,14 +28,14 @@
       "topSources": [
         "Confidencial"
       ],
-      "signalCount": 15,
+      "signalCount": 13,
       "summary": "Foco en Instituciones, Economia politica. Vigilar Confidencial y Confidencial."
     },
     {
       "country": "Argentina",
       "priority": "Alta",
-      "leadTitle": "El Tribunal Superior de Justicia porteño revocó la absolución del dirigente de izquierda Alejandro Bodart por sus tuits contra Israel",
-      "leadUrl": "https://www.lanacion.com.ar/politica/el-tribunal-superior-de-justicia-porteno-revoco-la-absolucion-del-dirigente-de-izquierda-alejandro-nid23122026/",
+      "leadTitle": "Córdoba: el gobernador Llaryora logró una reforma electoral y tendrá más margen para definir cuándo se vota",
+      "leadUrl": "https://www.lanacion.com.ar/politica/cordoba-el-gobernador-llaryora-logro-una-reforma-electoral-y-tendra-mas-margen-para-definir-cuando-nid24122026/",
       "focusTopics": [
         "Economia politica"
       ],
@@ -62,7 +58,7 @@
       "topSources": [
         "La Diaria"
       ],
-      "signalCount": 6,
+      "signalCount": 5,
       "summary": "Foco en Economia politica, Seguridad, Elecciones. Vigilar La Diaria y La Diaria."
     },
     {
@@ -103,13 +99,29 @@
       "leadUrl": "https://www.14ymedio.com/cuba/guerra-psicologica-ee-uu-crea_1_1134835.html",
       "focusTopics": [
         "Seguridad",
+        "Economia politica",
         "Sociedad"
       ],
       "topSources": [
         "14ymedio"
       ],
       "signalCount": 3,
-      "summary": "Foco en Seguridad, Sociedad. Vigilar 14ymedio y 14ymedio."
+      "summary": "Foco en Seguridad, Economia politica, Sociedad. Vigilar 14ymedio y 14ymedio."
+    },
+    {
+      "country": "Peru",
+      "priority": "Alta",
+      "leadTitle": "Más de S/770 mil en pagos a trabajadores: el costo para el Estado de los despachos de los diputados suspendidos",
+      "leadUrl": "https://elcomercio.pe/politica/mas-de-s770-mil-en-pagos-a-trabajadores-el-costo-para-el-estado-de-los-despachos-de-dos-diputados-suspendidos-noticia/",
+      "focusTopics": [
+        "Gobernabilidad",
+        "Economia politica"
+      ],
+      "topSources": [
+        "El Comercio"
+      ],
+      "signalCount": 2,
+      "summary": "Foco en Gobernabilidad, Economia politica. Vigilar El Comercio y El Comercio."
     },
     {
       "country": "Chile",
@@ -125,6 +137,22 @@
       ],
       "signalCount": 13,
       "summary": "Foco en Probidad, Economia politica. Vigilar CIPER y CIPER."
+    },
+    {
+      "country": "Venezuela",
+      "priority": "Media",
+      "leadTitle": "Autoridades estadounidenses liberan al migrante venezolano baleado por un agente de ICE en Texas",
+      "leadUrl": "https://efectococuyo.com/internacionales/autoridades-estadounidenses-liberan-al-migrante-venezolano-baleado-por-un-agente-de-ice-en-texas/",
+      "focusTopics": [
+        "Economia politica",
+        "Seguridad",
+        "Diplomacia"
+      ],
+      "topSources": [
+        "Efecto Cocuyo"
+      ],
+      "signalCount": 4,
+      "summary": "Foco en Economia politica, Seguridad, Diplomacia. Vigilar Efecto Cocuyo y Efecto Cocuyo."
     }
   ],
   "signals": [
@@ -141,8 +169,8 @@
       "publishedAt": "Wed, 23 Dec 2026 20:24:03 -0300",
       "politicalScore": 12,
       "eventKey": "uruguay-economia-politica-uruguay-economia-politica-perrone",
-      "firstSeenAt": "2026-12-24T05:32:59.498Z",
-      "lastSeenAt": "2026-12-24T05:32:59.498Z",
+      "firstSeenAt": "2026-12-24T13:32:17.465Z",
+      "lastSeenAt": "2026-12-24T13:32:17.465Z",
       "seenCount": 1
     },
     {
@@ -158,25 +186,25 @@
       "publishedAt": "Wed, 23 Dec 2026 20:17:03 -0300",
       "politicalScore": 12,
       "eventKey": "uruguay-seguridad-uruguay-seguridad-poder-ejecutivo",
-      "firstSeenAt": "2026-12-24T05:32:59.498Z",
-      "lastSeenAt": "2026-12-24T05:32:59.498Z",
+      "firstSeenAt": "2026-12-24T13:32:17.465Z",
+      "lastSeenAt": "2026-12-24T13:32:17.465Z",
       "seenCount": 1
     },
     {
-      "id": "4e9cd912f13297a7",
+      "id": "6149dab1df4d39b2",
       "country": "Argentina",
       "source": "La Nacion",
       "sourceType": "Generalista",
       "topic": "Economia politica",
       "priority": "Alta",
-      "title": "El Tribunal Superior de Justicia porteño revocó la absolución del dirigente de izquierda Alejandro Bodart por sus tuits contra Israel",
-      "summary": "Mandó a dictar un nuevo fallo; admitió un recurso de la fiscalía",
-      "url": "https://www.lanacion.com.ar/politica/el-tribunal-superior-de-justicia-porteno-revoco-la-absolucion-del-dirigente-de-izquierda-alejandro-nid23122026/",
-      "publishedAt": "Wed, 23 Dec 2026 21:02:47 +0000",
-      "politicalScore": 12,
-      "eventKey": "argentina-economia-politica-argentina-economia-politica-tribunal",
-      "firstSeenAt": "2026-12-24T05:32:59.498Z",
-      "lastSeenAt": "2026-12-24T05:32:59.498Z",
+      "title": "Córdoba: el gobernador Llaryora logró una reforma electoral y tendrá más margen para definir cuándo se vota",
+      "summary": "El plazo de la convocatoria a las urnas se redujo de 90 a 60 días; la oposición se retiró del recinto",
+      "url": "https://www.lanacion.com.ar/politica/cordoba-el-gobernador-llaryora-logro-una-reforma-electoral-y-tendra-mas-margen-para-definir-cuando-nid24122026/",
+      "publishedAt": "Thu, 24 Dec 2026 11:47:37 +0000",
+      "politicalScore": 11,
+      "eventKey": "argentina-economia-politica-argentina-economia-politica-cordoba",
+      "firstSeenAt": "2026-12-24T13:32:17.465Z",
+      "lastSeenAt": "2026-12-24T13:32:17.465Z",
       "seenCount": 1
     },
     {
@@ -192,8 +220,8 @@
       "publishedAt": "Wed, 23 Dec 2026 13:24:29 +0100",
       "politicalScore": 11,
       "eventKey": "espana-economia-politica-espana-economia-politica-guerra",
-      "firstSeenAt": "2026-12-24T05:32:59.498Z",
-      "lastSeenAt": "2026-12-24T05:32:59.498Z",
+      "firstSeenAt": "2026-12-24T13:32:17.465Z",
+      "lastSeenAt": "2026-12-24T13:32:17.465Z",
       "seenCount": 1
     },
     {
@@ -209,8 +237,8 @@
       "publishedAt": "Wed, 23 Dec 2026 20:53:28 -0300",
       "politicalScore": 10,
       "eventKey": "uruguay-elecciones-uruguay-elecciones-mifa-sector",
-      "firstSeenAt": "2026-12-24T05:32:59.498Z",
-      "lastSeenAt": "2026-12-24T05:32:59.498Z",
+      "firstSeenAt": "2026-12-24T13:32:17.465Z",
+      "lastSeenAt": "2026-12-24T13:32:17.465Z",
       "seenCount": 1
     },
     {
@@ -226,8 +254,25 @@
       "publishedAt": "Wed, 23 Dec 2026 21:58:28 +0000",
       "politicalScore": 10,
       "eventKey": "argentina-economia-politica-argentina-economia-politica-medidas",
-      "firstSeenAt": "2026-12-24T05:32:59.498Z",
-      "lastSeenAt": "2026-12-24T05:32:59.498Z",
+      "firstSeenAt": "2026-12-24T13:32:17.465Z",
+      "lastSeenAt": "2026-12-24T13:32:17.465Z",
+      "seenCount": 1
+    },
+    {
+      "id": "89b10bef3935c4e7",
+      "country": "Peru",
+      "source": "El Comercio",
+      "sourceType": "Generalista",
+      "topic": "Gobernabilidad",
+      "priority": "Alta",
+      "title": "Más de S/770 mil en pagos a trabajadores: el costo para el Estado de los despachos de los diputados suspendidos",
+      "summary": "Julián Pérez Mallqui y Heber López fueron suspendidos por 120 días de legislatura, pero sus despachos parlamentarios podrían seguir generando gastos al Estado. El pago de sus trabajadores representaría más de S/770 mil entre enero y julio de 2027, según una pr",
+      "url": "https://elcomercio.pe/politica/mas-de-s770-mil-en-pagos-a-trabajadores-el-costo-para-el-estado-de-los-despachos-de-dos-diputados-suspendidos-noticia/",
+      "publishedAt": "Thu, 24 Dec 2026 13:13:03 +0000",
+      "politicalScore": 9,
+      "eventKey": "peru-gobernabilidad-peru-gobernabilidad-pagos-trabajadores",
+      "firstSeenAt": "2026-12-24T13:32:17.465Z",
+      "lastSeenAt": "2026-12-24T13:32:17.465Z",
       "seenCount": 1
     },
     {
@@ -243,8 +288,8 @@
       "publishedAt": "Thu, 24 Dec 2026 04:30:01 GMT",
       "politicalScore": 9,
       "eventKey": "espana-economia-politica-espana-economia-politica-rechazo",
-      "firstSeenAt": "2026-12-24T05:32:59.498Z",
-      "lastSeenAt": "2026-12-24T05:32:59.498Z",
+      "firstSeenAt": "2026-12-24T13:32:17.465Z",
+      "lastSeenAt": "2026-12-24T13:32:17.465Z",
       "seenCount": 1
     },
     {
@@ -260,8 +305,8 @@
       "publishedAt": "Wed, 23 Dec 2026 20:18:05 -0300",
       "politicalScore": 8,
       "eventKey": "uruguay-seguridad-uruguay-seguridad-celac-lamento",
-      "firstSeenAt": "2026-12-24T05:32:59.498Z",
-      "lastSeenAt": "2026-12-24T05:32:59.498Z",
+      "firstSeenAt": "2026-12-24T13:32:17.465Z",
+      "lastSeenAt": "2026-12-24T13:32:17.465Z",
       "seenCount": 1
     },
     {
@@ -277,8 +322,8 @@
       "publishedAt": "Wed, 23 Dec 2026 22:46:20 +0000",
       "politicalScore": 8,
       "eventKey": "argentina-economia-politica-argentina-economia-politica-dura",
-      "firstSeenAt": "2026-12-24T05:32:59.498Z",
-      "lastSeenAt": "2026-12-24T05:32:59.498Z",
+      "firstSeenAt": "2026-12-24T13:32:17.465Z",
+      "lastSeenAt": "2026-12-24T13:32:17.465Z",
       "seenCount": 1
     },
     {
@@ -294,8 +339,25 @@
       "publishedAt": "Wed, 23 Dec 2026 22:26:21 +0000",
       "politicalScore": 8,
       "eventKey": "argentina-instituciones-argentina-instituciones-jueces-comodoro",
-      "firstSeenAt": "2026-12-24T05:32:59.498Z",
-      "lastSeenAt": "2026-12-24T05:32:59.498Z",
+      "firstSeenAt": "2026-12-24T13:32:17.465Z",
+      "lastSeenAt": "2026-12-24T13:32:17.465Z",
+      "seenCount": 1
+    },
+    {
+      "id": "e26d144e8fb7f126",
+      "country": "Argentina",
+      "source": "La Nacion",
+      "sourceType": "Generalista",
+      "topic": "Economia politica",
+      "priority": "Alta",
+      "title": "Una relación asimétrica ante la necesidad económica",
+      "summary": "Pese a su retórica antiestatal, el Gobierno debió recurrir otra vez a la ayuda de EE.UU. y China; los problemas de Santiago Caputo en la reformulación de la SIDE",
+      "url": "https://www.lanacion.com.ar/politica/cruje-la-maquina-libertaria-nid23122026/",
+      "publishedAt": "Thu, 24 Dec 2026 06:04:18 +0000",
+      "politicalScore": 7,
+      "eventKey": "argentina-economia-politica-argentina-economia-politica-relacion",
+      "firstSeenAt": "2026-12-24T13:32:17.465Z",
+      "lastSeenAt": "2026-12-24T13:32:17.465Z",
       "seenCount": 1
     },
     {
@@ -311,8 +373,8 @@
       "publishedAt": "Thu, 24 Dec 2026 01:54:32 +0000",
       "politicalScore": 7,
       "eventKey": "argentina-economia-politica-argentina-economia-politica-entrevista",
-      "firstSeenAt": "2026-12-24T05:32:59.498Z",
-      "lastSeenAt": "2026-12-24T05:32:59.498Z",
+      "firstSeenAt": "2026-12-24T13:32:17.465Z",
+      "lastSeenAt": "2026-12-24T13:32:17.465Z",
       "seenCount": 1
     },
     {
@@ -328,8 +390,8 @@
       "publishedAt": "Thu, 24 Dec 2026 01:42:40 +0000",
       "politicalScore": 7,
       "eventKey": "argentina-economia-politica-argentina-economia-politica-pedro",
-      "firstSeenAt": "2026-12-24T05:32:59.498Z",
-      "lastSeenAt": "2026-12-24T05:32:59.498Z",
+      "firstSeenAt": "2026-12-24T13:32:17.465Z",
+      "lastSeenAt": "2026-12-24T13:32:17.465Z",
       "seenCount": 1
     },
     {
@@ -345,8 +407,8 @@
       "publishedAt": "Thu, 24 Dec 2026 00:55:42 +0000",
       "politicalScore": 7,
       "eventKey": "colombia-seguridad-colombia-seguridad-congreso-freno",
-      "firstSeenAt": "2026-12-24T05:32:59.498Z",
-      "lastSeenAt": "2026-12-24T05:32:59.498Z",
+      "firstSeenAt": "2026-12-24T13:32:17.465Z",
+      "lastSeenAt": "2026-12-24T13:32:17.465Z",
       "seenCount": 1
     },
     {
@@ -362,25 +424,8 @@
       "publishedAt": "Thu, 24 Dec 2026 00:41:14 +0000",
       "politicalScore": 7,
       "eventKey": "argentina-economia-politica-argentina-economia-politica-milei",
-      "firstSeenAt": "2026-12-24T05:32:59.498Z",
-      "lastSeenAt": "2026-12-24T05:32:59.498Z",
-      "seenCount": 1
-    },
-    {
-      "id": "e26d144e8fb7f126",
-      "country": "Argentina",
-      "source": "La Nacion",
-      "sourceType": "Generalista",
-      "topic": "Economia politica",
-      "priority": "Alta",
-      "title": "Una relación asimétrica ante la necesidad económica",
-      "summary": "Pese a su retórica antiestatal, el Gobierno debió recurrir otra vez a la ayuda de EE.UU. y China; los problemas de Santiago Caputo en la reformulación de la SIDE",
-      "url": "https://www.lanacion.com.ar/politica/cruje-la-maquina-libertaria-nid23122026/",
-      "publishedAt": "Thu, 24 Dec 2026 00:22:11 +0000",
-      "politicalScore": 7,
-      "eventKey": "argentina-economia-politica-argentina-economia-politica-relacion",
-      "firstSeenAt": "2026-12-24T05:32:59.498Z",
-      "lastSeenAt": "2026-12-24T05:32:59.498Z",
+      "firstSeenAt": "2026-12-24T13:32:17.465Z",
+      "lastSeenAt": "2026-12-24T13:32:17.465Z",
       "seenCount": 1
     },
     {
@@ -396,8 +441,8 @@
       "publishedAt": "Thu, 24 Dec 2026 00:18:53 +0000",
       "politicalScore": 7,
       "eventKey": "argentina-economia-politica-argentina-economia-politica-entrevista",
-      "firstSeenAt": "2026-12-24T05:32:59.498Z",
-      "lastSeenAt": "2026-12-24T05:32:59.498Z",
+      "firstSeenAt": "2026-12-24T13:32:17.465Z",
+      "lastSeenAt": "2026-12-24T13:32:17.465Z",
       "seenCount": 1
     },
     {
@@ -413,8 +458,8 @@
       "publishedAt": "Wed, 23 Dec 2026 07:20:00 +0000",
       "politicalScore": 7,
       "eventKey": "nicaragua-instituciones-nicaragua-instituciones-indultos-cuba",
-      "firstSeenAt": "2026-12-24T05:32:59.498Z",
-      "lastSeenAt": "2026-12-24T05:32:59.498Z",
+      "firstSeenAt": "2026-12-24T13:32:17.465Z",
+      "lastSeenAt": "2026-12-24T13:32:17.465Z",
       "seenCount": 1
     },
     {
@@ -430,8 +475,8 @@
       "publishedAt": "Tue, 22 Dec 2026 15:45:21 +0000",
       "politicalScore": 7,
       "eventKey": "nicaragua-economia-politica-nicaragua-economia-politica-putin",
-      "firstSeenAt": "2026-12-24T05:32:59.498Z",
-      "lastSeenAt": "2026-12-24T05:32:59.498Z",
+      "firstSeenAt": "2026-12-24T13:32:17.465Z",
+      "lastSeenAt": "2026-12-24T13:32:17.465Z",
       "seenCount": 1
     },
     {
@@ -447,8 +492,8 @@
       "publishedAt": "Wed, 23 Dec 2026 14:58:43 GMT",
       "politicalScore": 6,
       "eventKey": "espana-gobernabilidad-espana-gobernabilidad-alvarez-toledo",
-      "firstSeenAt": "2026-12-24T05:32:59.498Z",
-      "lastSeenAt": "2026-12-24T05:32:59.498Z",
+      "firstSeenAt": "2026-12-24T13:32:17.465Z",
+      "lastSeenAt": "2026-12-24T13:32:17.465Z",
       "seenCount": 1
     },
     {
@@ -464,8 +509,25 @@
       "publishedAt": "Thu, 24 Dec 2026 04:30:01 GMT",
       "politicalScore": 5,
       "eventKey": "espana-instituciones-espana-instituciones-abren-primer",
-      "firstSeenAt": "2026-12-24T05:32:59.498Z",
-      "lastSeenAt": "2026-12-24T05:32:59.498Z",
+      "firstSeenAt": "2026-12-24T13:32:17.465Z",
+      "lastSeenAt": "2026-12-24T13:32:17.465Z",
+      "seenCount": 1
+    },
+    {
+      "id": "7e1e70d6117d216e",
+      "country": "Peru",
+      "source": "El Comercio",
+      "sourceType": "Generalista",
+      "topic": "Economia politica",
+      "priority": "Alta",
+      "title": "Derrame en el río Mapocho: ¿por qué se convirtió en el mayor dolor de cabeza político de Kast a solo nueve meses de asumir el poder?",
+      "summary": "El presidente chileno ya tenía que lidiar con altas tasas de desempleo, inflación y delincuencia antes de enfrentarse a la peor crisis ambiental en décadas en el importante río Mapocho",
+      "url": "https://elcomercio.pe/mundo/latinoamerica/derrame-en-los-bronces-por-que-se-convirtio-en-el-mayor-dolor-de-cabeza-politico-de-jose-antonio-kast-a-solo-nueve-meses-de-asumir-el-poder-noticia/",
+      "publishedAt": "Thu, 24 Dec 2026 13:17:05 +0000",
+      "politicalScore": 4,
+      "eventKey": "peru-economia-politica-peru-economia-politica-derrame",
+      "firstSeenAt": "2026-12-24T13:32:17.465Z",
+      "lastSeenAt": "2026-12-24T13:32:17.465Z",
       "seenCount": 1
     },
     {
@@ -481,8 +543,25 @@
       "publishedAt": "Tue, 22 Dec 2026 15:38:35 +0000",
       "politicalScore": 4,
       "eventKey": "cuba-seguridad-cuba-seguridad-guerra-psicologica",
-      "firstSeenAt": "2026-12-24T05:32:59.498Z",
-      "lastSeenAt": "2026-12-24T05:32:59.498Z",
+      "firstSeenAt": "2026-12-24T13:32:17.465Z",
+      "lastSeenAt": "2026-12-24T13:32:17.465Z",
+      "seenCount": 1
+    },
+    {
+      "id": "dfd53c312b4ceb9d",
+      "country": "Argentina",
+      "source": "La Nacion",
+      "sourceType": "Generalista",
+      "topic": "Economia politica",
+      "priority": "Media",
+      "title": "El giro de Milei sobre $LIBRA que contradice su primera versión de los hechos",
+      "summary": "En la entrevista con Rosemblat, admitió lo que el fiscal del caso nunca le preguntó sobre el contrato de la criptomoneda y dio una explicación distinta a lo que había dicho cuando estalló el escándalo; aportó detalles hasta ahora desconocidos sobre la operator",
+      "url": "https://www.lanacion.com.ar/politica/el-giro-de-milei-sobre-libra-que-contradice-su-primera-version-de-los-hechos-nid24122026/",
+      "publishedAt": "Thu, 24 Dec 2026 12:50:37 +0000",
+      "politicalScore": 6,
+      "eventKey": "argentina-economia-politica-argentina-economia-politica-giro",
+      "firstSeenAt": "2026-12-24T13:32:17.465Z",
+      "lastSeenAt": "2026-12-24T13:32:17.465Z",
       "seenCount": 1
     },
     {
@@ -498,8 +577,8 @@
       "publishedAt": "Thu, 24 Dec 2026 02:27:49 +0000",
       "politicalScore": 6,
       "eventKey": "colombia-seguridad-colombia-seguridad-ecopetrol-militarizado",
-      "firstSeenAt": "2026-12-24T05:32:59.498Z",
-      "lastSeenAt": "2026-12-24T05:32:59.498Z",
+      "firstSeenAt": "2026-12-24T13:32:17.465Z",
+      "lastSeenAt": "2026-12-24T13:32:17.465Z",
       "seenCount": 1
     },
     {
@@ -515,8 +594,8 @@
       "publishedAt": "Thu, 24 Dec 2026 00:00:50 +0000",
       "politicalScore": 6,
       "eventKey": "colombia-economia-politica-colombia-economia-politica-otra",
-      "firstSeenAt": "2026-12-24T05:32:59.498Z",
-      "lastSeenAt": "2026-12-24T05:32:59.498Z",
+      "firstSeenAt": "2026-12-24T13:32:17.465Z",
+      "lastSeenAt": "2026-12-24T13:32:17.465Z",
       "seenCount": 1
     },
     {
@@ -532,25 +611,25 @@
       "publishedAt": "Wed, 23 Dec 2026 23:03:33 +0000",
       "politicalScore": 6,
       "eventKey": "chile-probidad-chile-probidad-sernageomin-ordena",
-      "firstSeenAt": "2026-12-24T05:32:59.498Z",
-      "lastSeenAt": "2026-12-24T05:32:59.498Z",
+      "firstSeenAt": "2026-12-24T13:32:17.465Z",
+      "lastSeenAt": "2026-12-24T13:32:17.465Z",
       "seenCount": 1
     },
     {
-      "id": "b4632e3604a38e15",
-      "country": "Argentina",
-      "source": "La Nacion",
-      "sourceType": "Generalista",
+      "id": "e4c84a095d1d54c9",
+      "country": "Venezuela",
+      "source": "Efecto Cocuyo",
+      "sourceType": "Digital",
       "topic": "Economia politica",
       "priority": "Media",
-      "title": "Javier Milei defendió su gestión en una tensa entrevista con Pedro Rosemblat",
-      "summary": "Dijo que iba a cumplir las leyes de discapacidad y financiamiento universitario; responsabilizó al comunicador por las canciones de “alta coimera” a su hermana; duró dos horas y 20 minutos",
-      "url": "https://www.lanacion.com.ar/politica/javier-milei-defendio-su-gestion-en-una-tensa-entrevista-con-pedro-rosemblat-nid23122026/",
-      "publishedAt": "Wed, 23 Dec 2026 21:56:12 +0000",
+      "title": "Autoridades estadounidenses liberan al migrante venezolano baleado por un agente de ICE en Texas",
+      "summary": "La Fiscalía de Travis pidió su liberación para que colabore con la investigación del tiroteo y pase Navidad con su familia.",
+      "url": "https://efectococuyo.com/internacionales/autoridades-estadounidenses-liberan-al-migrante-venezolano-baleado-por-un-agente-de-ice-en-texas/",
+      "publishedAt": "Wed, 23 Dec 2026 21:23:24 +0000",
       "politicalScore": 6,
-      "eventKey": "argentina-economia-politica-argentina-economia-politica-javier",
-      "firstSeenAt": "2026-12-24T05:32:59.498Z",
-      "lastSeenAt": "2026-12-24T05:32:59.498Z",
+      "eventKey": "venezuela-economia-politica-venezuela-economia-politica-autoridades",
+      "firstSeenAt": "2026-12-24T13:32:17.465Z",
+      "lastSeenAt": "2026-12-24T13:32:17.465Z",
       "seenCount": 1
     },
     {
@@ -566,8 +645,8 @@
       "publishedAt": "Wed, 23 Dec 2026 02:49:31 +0000",
       "politicalScore": 6,
       "eventKey": "nicaragua-instituciones-nicaragua-instituciones-muere-clint",
-      "firstSeenAt": "2026-12-24T05:32:59.498Z",
-      "lastSeenAt": "2026-12-24T05:32:59.498Z",
+      "firstSeenAt": "2026-12-24T13:32:17.465Z",
+      "lastSeenAt": "2026-12-24T13:32:17.465Z",
       "seenCount": 1
     },
     {
@@ -583,8 +662,8 @@
       "publishedAt": "Tue, 22 Dec 2026 21:39:10 +0000",
       "politicalScore": 6,
       "eventKey": "chile-probidad-chile-probidad-flavia-liberona",
-      "firstSeenAt": "2026-12-24T05:32:59.498Z",
-      "lastSeenAt": "2026-12-24T05:32:59.498Z",
+      "firstSeenAt": "2026-12-24T13:32:17.465Z",
+      "lastSeenAt": "2026-12-24T13:32:17.465Z",
       "seenCount": 1
     },
     {
@@ -600,8 +679,8 @@
       "publishedAt": "Tue, 22 Dec 2026 07:30:00 +0000",
       "politicalScore": 6,
       "eventKey": "nicaragua-diplomacia-nicaragua-diplomacia-centroamerica-2027",
-      "firstSeenAt": "2026-12-24T05:32:59.498Z",
-      "lastSeenAt": "2026-12-24T05:32:59.498Z",
+      "firstSeenAt": "2026-12-24T13:32:17.465Z",
+      "lastSeenAt": "2026-12-24T13:32:17.465Z",
       "seenCount": 1
     },
     {
@@ -617,8 +696,25 @@
       "publishedAt": "Mon, 21 Dec 2026 23:11:14 +0000",
       "politicalScore": 6,
       "eventKey": "chile-economia-politica-chile-economia-politica-pide",
-      "firstSeenAt": "2026-12-24T05:32:59.498Z",
-      "lastSeenAt": "2026-12-24T05:32:59.498Z",
+      "firstSeenAt": "2026-12-24T13:32:17.465Z",
+      "lastSeenAt": "2026-12-24T13:32:17.465Z",
+      "seenCount": 1
+    },
+    {
+      "id": "4079c9f5a67f35b5",
+      "country": "Cuba",
+      "source": "14ymedio",
+      "sourceType": "Digital",
+      "topic": "Economia politica",
+      "priority": "Media",
+      "title": "Condenas de hasta ocho años para cuatro opositores de Granma por \"propaganda contra el orden constitucional\"",
+      "summary": "La Fiscalía señaló su afición por la música \"subversiva\" a alto volumen y sus vínculos con Cuba Primero, una organización calificada de \"terrorista\" por el régimen",
+      "url": "https://www.14ymedio.com/cuba/condenas-ocho-anos-cuatro-opositores_1_1134944.html",
+      "publishedAt": "Thu, 24 Dec 2026 12:57:11 +0000",
+      "politicalScore": 5,
+      "eventKey": "cuba-economia-politica-cuba-economia-politica-condenas",
+      "firstSeenAt": "2026-12-24T13:32:17.465Z",
+      "lastSeenAt": "2026-12-24T13:32:17.465Z",
       "seenCount": 1
     },
     {
@@ -634,8 +730,8 @@
       "publishedAt": "Thu, 24 Dec 2026 00:35:02 -0300",
       "politicalScore": 5,
       "eventKey": "uruguay-elecciones-uruguay-elecciones-dificil-arte",
-      "firstSeenAt": "2026-12-24T05:32:59.498Z",
-      "lastSeenAt": "2026-12-24T05:32:59.498Z",
+      "firstSeenAt": "2026-12-24T13:32:17.465Z",
+      "lastSeenAt": "2026-12-24T13:32:17.465Z",
       "seenCount": 1
     },
     {
@@ -651,8 +747,8 @@
       "publishedAt": "Thu, 24 Dec 2026 00:35:26 +0000",
       "politicalScore": 5,
       "eventKey": "colombia-economia-politica-colombia-economia-politica-congresistas",
-      "firstSeenAt": "2026-12-24T05:32:59.498Z",
-      "lastSeenAt": "2026-12-24T05:32:59.498Z",
+      "firstSeenAt": "2026-12-24T13:32:17.465Z",
+      "lastSeenAt": "2026-12-24T13:32:17.465Z",
       "seenCount": 1
     },
     {
@@ -668,8 +764,8 @@
       "publishedAt": "Thu, 24 Dec 2026 00:08:56 +0000",
       "politicalScore": 5,
       "eventKey": "colombia-gobernabilidad-colombia-gobernabilidad-detector-gobierno",
-      "firstSeenAt": "2026-12-24T05:32:59.498Z",
-      "lastSeenAt": "2026-12-24T05:32:59.498Z",
+      "firstSeenAt": "2026-12-24T13:32:17.465Z",
+      "lastSeenAt": "2026-12-24T13:32:17.465Z",
       "seenCount": 1
     },
     {
@@ -685,25 +781,25 @@
       "publishedAt": "Wed, 23 Dec 2026 22:22:38 +0000",
       "politicalScore": 5,
       "eventKey": "nicaragua-instituciones-nicaragua-instituciones-indultos-avanza",
-      "firstSeenAt": "2026-12-24T05:32:59.498Z",
-      "lastSeenAt": "2026-12-24T05:32:59.498Z",
+      "firstSeenAt": "2026-12-24T13:32:17.465Z",
+      "lastSeenAt": "2026-12-24T13:32:17.465Z",
       "seenCount": 1
     },
     {
-      "id": "b596e0f67ab6201a",
-      "country": "Nicaragua",
-      "source": "Confidencial",
-      "sourceType": "Investigacion",
-      "topic": "Diplomacia",
+      "id": "890bb1ad6ee6c105",
+      "country": "Venezuela",
+      "source": "Efecto Cocuyo",
+      "sourceType": "Digital",
+      "topic": "Seguridad",
       "priority": "Media",
-      "title": "Reprograman citas para renovar carné de refugio y permisos laborales en Costa Rica",
-      "summary": "La Dirección General de Migración y Extranjería (DGME), de Costa Rica, reprogramó las citas para renovar los carnés de solicitante de refugio y los permisos de trabajo temporales que estaban previstos para 2027 y 2028. Medida que afecta a cerca de 200 000 soli",
-      "url": "https://confidencial.digital/migrantes/migrantes-noticias/reprograman-citas-renovar-carne-refugio-costa-rica/",
-      "publishedAt": "Mon, 21 Dec 2026 18:25:09 +0000",
+      "title": "Hijo de Maduro asegura que hubo &#8220;algún tipo de traición&#8221; en la captura de su padre",
+      "summary": "\"Por la incursión militar, por la manera en que lo capturaron... sabían todo\", dijo Maduro hijo en una conversación con un centro de estudios de Argentina.",
+      "url": "https://efectococuyo.com/politica/hijo-de-maduro-asegura-que-hubo-algun-tipo-de-traicion-en-la-captura-de-su-padre/",
+      "publishedAt": "Wed, 23 Dec 2026 13:43:36 +0000",
       "politicalScore": 5,
-      "eventKey": "nicaragua-diplomacia-nicaragua-diplomacia-reprograman-citas",
-      "firstSeenAt": "2026-12-24T05:32:59.498Z",
-      "lastSeenAt": "2026-12-24T05:32:59.498Z",
+      "eventKey": "venezuela-seguridad-venezuela-seguridad-hijo-maduro",
+      "firstSeenAt": "2026-12-24T13:32:17.465Z",
+      "lastSeenAt": "2026-12-24T13:32:17.465Z",
       "seenCount": 1
     },
     {
@@ -719,8 +815,25 @@
       "publishedAt": "Mon, 21 Dec 2026 11:02:29 +0000",
       "politicalScore": 5,
       "eventKey": "chile-diplomacia-chile-diplomacia-utem-sanciono",
-      "firstSeenAt": "2026-12-24T05:32:59.498Z",
-      "lastSeenAt": "2026-12-24T05:32:59.498Z",
+      "firstSeenAt": "2026-12-24T13:32:17.465Z",
+      "lastSeenAt": "2026-12-24T13:32:17.465Z",
+      "seenCount": 1
+    },
+    {
+      "id": "64e8239b352d8626",
+      "country": "Nicaragua",
+      "source": "Confidencial",
+      "sourceType": "Investigacion",
+      "topic": "Instituciones",
+      "priority": "Media",
+      "title": "Balneario de Nicaragua y ‘mare nostrum’ colombiano",
+      "summary": "Hace más de cinco décadas, el jurista Luis Pasos Argüello acuñó el término de balneario para describir la condición a la que quedaba reducida Nicaragua frente a la política exterior agresiva de Colombia en el mar Caribe. En 1969, cuando Nicaragua iniciaba sus ",
+      "url": "https://confidencial.digital/opinion/balneario-de-nicaragua-y-mare-nostrum-colombiano/",
+      "publishedAt": "Thu, 24 Dec 2026 07:15:00 +0000",
+      "politicalScore": 4,
+      "eventKey": "nicaragua-instituciones-nicaragua-instituciones-balneario-mare",
+      "firstSeenAt": "2026-12-24T13:32:17.465Z",
+      "lastSeenAt": "2026-12-24T13:32:17.465Z",
       "seenCount": 1
     },
     {
@@ -736,8 +849,8 @@
       "publishedAt": "Thu, 24 Dec 2026 01:46:11 +0000",
       "politicalScore": 4,
       "eventKey": "argentina-economia-politica-argentina-economia-politica-pelea",
-      "firstSeenAt": "2026-12-24T05:32:59.498Z",
-      "lastSeenAt": "2026-12-24T05:32:59.498Z",
+      "firstSeenAt": "2026-12-24T13:32:17.465Z",
+      "lastSeenAt": "2026-12-24T13:32:17.465Z",
       "seenCount": 1
     },
     {
@@ -753,8 +866,25 @@
       "publishedAt": "Thu, 24 Dec 2026 00:06:49 +0000",
       "politicalScore": 4,
       "eventKey": "argentina-economia-politica-argentina-economia-politica-momentos",
-      "firstSeenAt": "2026-12-24T05:32:59.498Z",
-      "lastSeenAt": "2026-12-24T05:32:59.498Z",
+      "firstSeenAt": "2026-12-24T13:32:17.465Z",
+      "lastSeenAt": "2026-12-24T13:32:17.465Z",
+      "seenCount": 1
+    },
+    {
+      "id": "56d48142a17d94ff",
+      "country": "Venezuela",
+      "source": "Efecto Cocuyo",
+      "sourceType": "Digital",
+      "topic": "Diplomacia",
+      "priority": "Media",
+      "title": "Miranda Center for Democracy denuncia muertos sin contar y fondos opacos a seis meses de los terremotos",
+      "summary": "El MCD denuncia que el gobierno interino mantiene congelada la cifra de fallecidos desde agosto mientras civiles buscan cuerpos.",
+      "url": "https://efectococuyo.com/la-humanidad/miranda-center-for-democracy-denuncia-muertos-sin-contar-y-fondos-opacos-a-seis-meses-de-los-terremotos/",
+      "publishedAt": "Wed, 23 Dec 2026 20:53:18 +0000",
+      "politicalScore": 4,
+      "eventKey": "venezuela-diplomacia-venezuela-diplomacia-miranda-center",
+      "firstSeenAt": "2026-12-24T13:32:17.465Z",
+      "lastSeenAt": "2026-12-24T13:32:17.465Z",
       "seenCount": 1
     },
     {
@@ -770,8 +900,25 @@
       "publishedAt": "Wed, 23 Dec 2026 15:01:56 +0000",
       "politicalScore": 4,
       "eventKey": "chile-probidad-chile-probidad-consejo-defensa",
-      "firstSeenAt": "2026-12-24T05:32:59.498Z",
-      "lastSeenAt": "2026-12-24T05:32:59.498Z",
+      "firstSeenAt": "2026-12-24T13:32:17.465Z",
+      "lastSeenAt": "2026-12-24T13:32:17.465Z",
+      "seenCount": 1
+    },
+    {
+      "id": "7e2f0c500e9bd6f3",
+      "country": "Venezuela",
+      "source": "Efecto Cocuyo",
+      "sourceType": "Digital",
+      "topic": "Diplomacia",
+      "priority": "Media",
+      "title": "Tensión en Cuba: Moscú alerta a Washington contra &#8220;medidas precipitadas&#8221; contra La Habana",
+      "summary": "\"Los estadounidenses conocen nuestra posición al respecto. Ellos ven que el apoyo de Moscú a La Habana no se ha debilitado en modo alguno\", dijo el viceministro Serguéi Riabkov",
+      "url": "https://efectococuyo.com/internacionales/tension-cuba-moscu-alerta-washington-medidas/",
+      "publishedAt": "Wed, 23 Dec 2026 13:53:56 +0000",
+      "politicalScore": 4,
+      "eventKey": "venezuela-diplomacia-venezuela-diplomacia-tension-cuba",
+      "firstSeenAt": "2026-12-24T13:32:17.465Z",
+      "lastSeenAt": "2026-12-24T13:32:17.465Z",
       "seenCount": 1
     },
     {
@@ -787,8 +934,8 @@
       "publishedAt": "Wed, 23 Dec 2026 12:06:17 +0000",
       "politicalScore": 4,
       "eventKey": "cuba-sociedad-cuba-sociedad-autor-libros",
-      "firstSeenAt": "2026-12-24T05:32:59.498Z",
-      "lastSeenAt": "2026-12-24T05:32:59.498Z",
+      "firstSeenAt": "2026-12-24T13:32:17.465Z",
+      "lastSeenAt": "2026-12-24T13:32:17.465Z",
       "seenCount": 1
     },
     {
@@ -804,8 +951,8 @@
       "publishedAt": "Wed, 23 Dec 2026 07:30:00 +0000",
       "politicalScore": 4,
       "eventKey": "nicaragua-instituciones-nicaragua-instituciones-2026-recuento",
-      "firstSeenAt": "2026-12-24T05:32:59.498Z",
-      "lastSeenAt": "2026-12-24T05:32:59.498Z",
+      "firstSeenAt": "2026-12-24T13:32:17.465Z",
+      "lastSeenAt": "2026-12-24T13:32:17.465Z",
       "seenCount": 1
     },
     {
@@ -821,8 +968,8 @@
       "publishedAt": "Tue, 22 Dec 2026 22:27:49 +0000",
       "politicalScore": 4,
       "eventKey": "nicaragua-instituciones-nicaragua-instituciones-grupo-trabajo",
-      "firstSeenAt": "2026-12-24T05:32:59.498Z",
-      "lastSeenAt": "2026-12-24T05:32:59.498Z",
+      "firstSeenAt": "2026-12-24T13:32:17.465Z",
+      "lastSeenAt": "2026-12-24T13:32:17.465Z",
       "seenCount": 1
     },
     {
@@ -838,25 +985,8 @@
       "publishedAt": "Tue, 22 Dec 2026 14:51:24 +0000",
       "politicalScore": 4,
       "eventKey": "nicaragua-instituciones-nicaragua-instituciones-pasara-2027",
-      "firstSeenAt": "2026-12-24T05:32:59.498Z",
-      "lastSeenAt": "2026-12-24T05:32:59.498Z",
-      "seenCount": 1
-    },
-    {
-      "id": "0210727f9777ee8c",
-      "country": "Nicaragua",
-      "source": "Confidencial",
-      "sourceType": "Investigacion",
-      "topic": "Instituciones",
-      "priority": "Media",
-      "title": "Nueva prueba para detectar el cáncer: ¿qué tan eficaz es?",
-      "summary": "Estados Unidos aprobó un análisis de sangre que permite detectar decenas de tipos de cáncer a la vez. Sin embargo, en dos grandes estudios iniciados en 2021 —uno en Estados Unidos y Canadá y otro en el Reino Unido—, la prueba solo detectó alrededor de uno de c",
-      "url": "https://confidencial.digital/revista-niu/nueva-prueba-para-detectar-el-cancer-que-tan-eficaz-es/",
-      "publishedAt": "Mon, 21 Dec 2026 15:25:53 +0000",
-      "politicalScore": 4,
-      "eventKey": "nicaragua-instituciones-nicaragua-instituciones-nueva-prueba",
-      "firstSeenAt": "2026-12-24T05:32:59.498Z",
-      "lastSeenAt": "2026-12-24T05:32:59.498Z",
+      "firstSeenAt": "2026-12-24T13:32:17.465Z",
+      "lastSeenAt": "2026-12-24T13:32:17.465Z",
       "seenCount": 1
     },
     {
@@ -872,25 +1002,8 @@
       "publishedAt": "Thu, 26 Nov 2026 23:22:30 GMT",
       "politicalScore": 4,
       "eventKey": "espana-gobernabilidad-espana-gobernabilidad-debate-vicepresidentes",
-      "firstSeenAt": "2026-12-24T05:32:59.498Z",
-      "lastSeenAt": "2026-12-24T05:32:59.498Z",
-      "seenCount": 1
-    },
-    {
-      "id": "e68beff5c4da37db",
-      "country": "Uruguay",
-      "source": "La Diaria",
-      "sourceType": "Analisis",
-      "topic": "Elecciones",
-      "priority": "Media",
-      "title": "25 de diciembre, Día de la Familia: ¿de qué familia?",
-      "summary": "El 25 de diciembre, Uruguay celebra el Día de la Familia. Durante buena parte del siglo XX, el modelo fue la familia nuclear, heterosexual y genéticamente vinculada. Hoy reconocemos otras configuraciones, pero la sangre conserva un lugar privilegiado. Esa mane",
-      "url": "https://ladiaria.com.uy/opinion/articulo/2026/12/25-de-diciembre-dia-de-la-familia-de-que-familia/",
-      "publishedAt": "Thu, 24 Dec 2026 00:34:57 -0300",
-      "politicalScore": 3,
-      "eventKey": "uruguay-elecciones-uruguay-elecciones-diciembre-familia",
-      "firstSeenAt": "2026-12-24T05:32:59.498Z",
-      "lastSeenAt": "2026-12-24T05:32:59.498Z",
+      "firstSeenAt": "2026-12-24T13:32:17.465Z",
+      "lastSeenAt": "2026-12-24T13:32:17.465Z",
       "seenCount": 1
     },
     {
@@ -906,8 +1019,8 @@
       "publishedAt": "Thu, 24 Dec 2026 00:18:26 +0000",
       "politicalScore": 3,
       "eventKey": "nicaragua-instituciones-nicaragua-instituciones-dictadura-confisca",
-      "firstSeenAt": "2026-12-24T05:32:59.498Z",
-      "lastSeenAt": "2026-12-24T05:32:59.498Z",
+      "firstSeenAt": "2026-12-24T13:32:17.465Z",
+      "lastSeenAt": "2026-12-24T13:32:17.465Z",
       "seenCount": 1
     },
     {
@@ -923,8 +1036,8 @@
       "publishedAt": "Wed, 23 Dec 2026 15:27:28 +0000",
       "politicalScore": 3,
       "eventKey": "nicaragua-instituciones-nicaragua-instituciones-nino-alcanzara",
-      "firstSeenAt": "2026-12-24T05:32:59.498Z",
-      "lastSeenAt": "2026-12-24T05:32:59.498Z",
+      "firstSeenAt": "2026-12-24T13:32:17.465Z",
+      "lastSeenAt": "2026-12-24T13:32:17.465Z",
       "seenCount": 1
     },
     {
@@ -940,8 +1053,25 @@
       "publishedAt": "Wed, 23 Dec 2026 14:17:18 +0000",
       "politicalScore": 3,
       "eventKey": "chile-probidad-chile-probidad-confirma-investiga",
-      "firstSeenAt": "2026-12-24T05:32:59.498Z",
-      "lastSeenAt": "2026-12-24T05:32:59.498Z",
+      "firstSeenAt": "2026-12-24T13:32:17.465Z",
+      "lastSeenAt": "2026-12-24T13:32:17.465Z",
+      "seenCount": 1
+    },
+    {
+      "id": "d7b38464dff12f0e",
+      "country": "Chile",
+      "source": "CIPER",
+      "sourceType": "Investigacion",
+      "topic": "Probidad",
+      "priority": "Media",
+      "title": "Los Bronces: revisar los supuestos, no solo las multas",
+      "summary": "La entrada Los Bronces: revisar los supuestos, no solo las multas se publicó primero en CIPER Chile .",
+      "url": "https://www.ciperchile.cl/2026/12/23/s-bronces-revisar-los-supuestos-no-solo-las-multas/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=s-bronces-revisar-los-supuestos-no-solo-las-multas",
+      "publishedAt": "Wed, 23 Dec 2026 13:19:33 +0000",
+      "politicalScore": 3,
+      "eventKey": "chile-probidad-chile-probidad-bronces-revisar",
+      "firstSeenAt": "2026-12-24T13:32:17.465Z",
+      "lastSeenAt": "2026-12-24T13:32:17.465Z",
       "seenCount": 1
     },
     {
@@ -957,8 +1087,8 @@
       "publishedAt": "Tue, 22 Dec 2026 21:49:40 +0000",
       "politicalScore": 3,
       "eventKey": "chile-probidad-chile-probidad-mientras-todos",
-      "firstSeenAt": "2026-12-24T05:32:59.498Z",
-      "lastSeenAt": "2026-12-24T05:32:59.498Z",
+      "firstSeenAt": "2026-12-24T13:32:17.465Z",
+      "lastSeenAt": "2026-12-24T13:32:17.465Z",
       "seenCount": 1
     },
     {
@@ -974,8 +1104,8 @@
       "publishedAt": "Tue, 22 Dec 2026 18:43:01 +0000",
       "politicalScore": 3,
       "eventKey": "nicaragua-instituciones-nicaragua-instituciones-inteligencia-artificial",
-      "firstSeenAt": "2026-12-24T05:32:59.498Z",
-      "lastSeenAt": "2026-12-24T05:32:59.498Z",
+      "firstSeenAt": "2026-12-24T13:32:17.465Z",
+      "lastSeenAt": "2026-12-24T13:32:17.465Z",
       "seenCount": 1
     },
     {
@@ -991,8 +1121,8 @@
       "publishedAt": "Tue, 22 Dec 2026 15:28:47 +0000",
       "politicalScore": 3,
       "eventKey": "chile-probidad-chile-probidad-descargas-mapocho",
-      "firstSeenAt": "2026-12-24T05:32:59.498Z",
-      "lastSeenAt": "2026-12-24T05:32:59.498Z",
+      "firstSeenAt": "2026-12-24T13:32:17.465Z",
+      "lastSeenAt": "2026-12-24T13:32:17.465Z",
       "seenCount": 1
     },
     {
@@ -1008,8 +1138,8 @@
       "publishedAt": "Tue, 22 Dec 2026 13:14:12 +0000",
       "politicalScore": 3,
       "eventKey": "chile-probidad-chile-probidad-asignaciones-parlamentarias",
-      "firstSeenAt": "2026-12-24T05:32:59.498Z",
-      "lastSeenAt": "2026-12-24T05:32:59.498Z",
+      "firstSeenAt": "2026-12-24T13:32:17.465Z",
+      "lastSeenAt": "2026-12-24T13:32:17.465Z",
       "seenCount": 1
     },
     {
@@ -1025,42 +1155,8 @@
       "publishedAt": "Tue, 22 Dec 2026 07:50:00 +0000",
       "politicalScore": 3,
       "eventKey": "nicaragua-instituciones-nicaragua-instituciones-retornados-costa",
-      "firstSeenAt": "2026-12-24T05:32:59.498Z",
-      "lastSeenAt": "2026-12-24T05:32:59.498Z",
-      "seenCount": 1
-    },
-    {
-      "id": "edf23f43af0f62d1",
-      "country": "Cuba",
-      "source": "14ymedio",
-      "sourceType": "Digital",
-      "topic": "Seguridad",
-      "priority": "Media",
-      "title": "La violencia en Matanzas se cobra otra vida con la muerte de una madre de tres hijos",
-      "summary": "La mujer sufrió graves lesiones durante un presunto asalto en Colón, en el que murió su pareja y resultó gravemente herido el hijo de este",
-      "url": "https://www.14ymedio.com/cuba/violencia-matanzas-cobra-vida-muerte_1_1134784.html",
-      "publishedAt": "Mon, 21 Dec 2026 19:03:21 +0000",
-      "politicalScore": 3,
-      "eventKey": "cuba-seguridad-cuba-seguridad-violencia-matanzas",
-      "firstSeenAt": "2026-12-24T05:32:59.498Z",
-      "lastSeenAt": "2026-12-24T05:32:59.498Z",
-      "seenCount": 1
-    },
-    {
-      "id": "9693f61e4fa98f26",
-      "country": "Nicaragua",
-      "source": "Confidencial",
-      "sourceType": "Investigacion",
-      "topic": "Economia politica",
-      "priority": "Media",
-      "title": "El papel de la Iglesia católica en “la noche de Cuba”",
-      "summary": "La precaria situación social, económica y política de Cuba ha sido caracterizada por los obispos católicos cubanos en su más reciente mensaje navideño con la metáfora de “la noche de Cuba”, no solo por los largos apagones que marcan la dura realidad del país, ",
-      "url": "https://confidencial.digital/mundo/el-papel-de-la-iglesia-catolica-en-la-noche-de-cuba/",
-      "publishedAt": "Mon, 21 Dec 2026 17:28:50 +0000",
-      "politicalScore": 3,
-      "eventKey": "nicaragua-economia-politica-nicaragua-economia-politica-papel",
-      "firstSeenAt": "2026-12-24T05:32:59.498Z",
-      "lastSeenAt": "2026-12-24T05:32:59.498Z",
+      "firstSeenAt": "2026-12-24T13:32:17.465Z",
+      "lastSeenAt": "2026-12-24T13:32:17.465Z",
       "seenCount": 1
     },
     {
@@ -1076,8 +1172,8 @@
       "publishedAt": "Mon, 21 Dec 2026 15:20:55 +0000",
       "politicalScore": 3,
       "eventKey": "chile-probidad-chile-probidad-contaminacion-mapocho",
-      "firstSeenAt": "2026-12-24T05:32:59.498Z",
-      "lastSeenAt": "2026-12-24T05:32:59.498Z",
+      "firstSeenAt": "2026-12-24T13:32:17.465Z",
+      "lastSeenAt": "2026-12-24T13:32:17.465Z",
       "seenCount": 1
     },
     {
@@ -1093,8 +1189,8 @@
       "publishedAt": "Mon, 21 Dec 2026 15:16:19 +0000",
       "politicalScore": 3,
       "eventKey": "chile-probidad-chile-probidad-gratuidad-universitaria",
-      "firstSeenAt": "2026-12-24T05:32:59.498Z",
-      "lastSeenAt": "2026-12-24T05:32:59.498Z",
+      "firstSeenAt": "2026-12-24T13:32:17.465Z",
+      "lastSeenAt": "2026-12-24T13:32:17.465Z",
       "seenCount": 1
     },
     {
@@ -1110,25 +1206,8 @@
       "publishedAt": "Sun, 20 Dec 2026 21:07:41 +0000",
       "politicalScore": 3,
       "eventKey": "chile-probidad-chile-probidad-carta-viejito",
-      "firstSeenAt": "2026-12-24T05:32:59.498Z",
-      "lastSeenAt": "2026-12-24T05:32:59.498Z",
-      "seenCount": 1
-    },
-    {
-      "id": "485d4923ae1407e4",
-      "country": "Chile",
-      "source": "CIPER",
-      "sourceType": "Investigacion",
-      "topic": "Probidad",
-      "priority": "Media",
-      "title": "Joselo Osses: “Creo que nuestra música también es resistencia a lo que estamos viviendo”",
-      "summary": "La entrada Joselo Osses: “Creo que nuestra música también es resistencia a lo que estamos viviendo” se publicó primero en CIPER Chile .",
-      "url": "https://www.ciperchile.cl/2026/12/20/joselo-osses-creo-que-nuestra-musica-tambien-es-resistencia-a-lo-que-estamos-viviendo/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=joselo-osses-creo-que-nuestra-musica-tambien-es-resistencia-a-lo-que-estamos-viviendo",
-      "publishedAt": "Sun, 20 Dec 2026 19:04:44 +0000",
-      "politicalScore": 3,
-      "eventKey": "chile-probidad-chile-probidad-joselo-osses",
-      "firstSeenAt": "2026-12-24T05:32:59.498Z",
-      "lastSeenAt": "2026-12-24T05:32:59.498Z",
+      "firstSeenAt": "2026-12-24T13:32:17.465Z",
+      "lastSeenAt": "2026-12-24T13:32:17.465Z",
       "seenCount": 1
     }
   ]
