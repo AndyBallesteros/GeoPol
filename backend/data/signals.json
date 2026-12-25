@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T13:23:24.950Z",
+  "generatedAt": "2026-12-25T22:38:07.915Z",
   "count": 57,
   "failures": [
     {
@@ -8,27 +8,43 @@
     }
   ],
   "stats": {
-    "generatedAt": "2026-12-25T13:23:24.950Z",
+    "generatedAt": "2026-12-25T22:38:07.915Z",
     "activeSignals": 57,
     "archiveSignals": 115,
     "countriesCovered": 9,
-    "highPrioritySignals": 17,
+    "highPrioritySignals": 16,
     "averagePoliticalScore": 5.63
   },
   "briefings": [
     {
       "country": "Nicaragua",
       "priority": "Alta",
-      "leadTitle": "Indultos en Cuba",
-      "leadUrl": "https://confidencial.digital/opinion/indultos-en-cuba/",
+      "leadTitle": "China llama a Estados Unidos a dejar de amenazar a Cuba",
+      "leadUrl": "https://confidencial.digital/mundo/china-llama-a-estados-unidos-a-dejar-de-amenazar-a-cuba/",
       "focusTopics": [
+        "Seguridad",
         "Instituciones"
       ],
       "topSources": [
         "Confidencial"
       ],
+      "signalCount": 14,
+      "summary": "Foco en Seguridad, Instituciones. Vigilar Confidencial y Confidencial."
+    },
+    {
+      "country": "Chile",
+      "priority": "Alta",
+      "leadTitle": "Anglo American y el desastre de Los Bronces: una crisis de seguridad pública",
+      "leadUrl": "https://www.ciperchile.cl/2026/12/25/anglo-american-y-el-desastre-de-los-bronces-una-crisis-de-seguridad-publica/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=anglo-american-y-el-desastre-de-los-bronces-una-crisis-de-seguridad-publica",
+      "focusTopics": [
+        "Seguridad",
+        "Probidad"
+      ],
+      "topSources": [
+        "CIPER"
+      ],
       "signalCount": 13,
-      "summary": "Foco en Instituciones. Vigilar Confidencial y Confidencial."
+      "summary": "Foco en Seguridad, Probidad. Vigilar CIPER y CIPER."
     },
     {
       "country": "Argentina",
@@ -42,7 +58,7 @@
       "topSources": [
         "La Nacion"
       ],
-      "signalCount": 12,
+      "signalCount": 11,
       "summary": "Foco en Elecciones, Economia politica. Vigilar La Nacion y La Nacion."
     },
     {
@@ -57,24 +73,8 @@
       "topSources": [
         "La Silla Vacia"
       ],
-      "signalCount": 5,
+      "signalCount": 7,
       "summary": "Foco en Seguridad, Economia politica. Vigilar La Silla Vacia y La Silla Vacia."
-    },
-    {
-      "country": "Peru",
-      "priority": "Alta",
-      "leadTitle": "Semana de representación bajo cuestionamiento: ¿qué cambios proponen desde el Congreso?",
-      "leadUrl": "https://elcomercio.pe/politica/congreso/semana-de-representacion-bajo-cuestionamiento-que-cambios-proponen-desde-el-congreso-noticia/",
-      "focusTopics": [
-        "Diplomacia",
-        "Economia politica",
-        "Gobernabilidad"
-      ],
-      "topSources": [
-        "El Comercio"
-      ],
-      "signalCount": 4,
-      "summary": "Foco en Diplomacia, Economia politica, Gobernabilidad. Vigilar El Comercio y El Comercio."
     },
     {
       "country": "Uruguay",
@@ -83,14 +83,14 @@
       "leadUrl": "https://ladiaria.com.uy/politica/articulo/2026/12/orsi-repaso-logros-del-gobierno-en-este-ano-y-reconocio-que-falta-trabajar-por-la-gente-que-esta-esperando-que-las-cosas-cambien/",
       "focusTopics": [
         "Seguridad",
-        "Elecciones",
-        "Instituciones"
+        "Instituciones",
+        "Elecciones"
       ],
       "topSources": [
         "La Diaria"
       ],
       "signalCount": 3,
-      "summary": "Foco en Seguridad, Elecciones, Instituciones. Vigilar La Diaria y La Diaria."
+      "summary": "Foco en Seguridad, Instituciones, Elecciones. Vigilar La Diaria y La Diaria."
     },
     {
       "country": "Espana",
@@ -125,18 +125,19 @@
       "summary": "Foco en Diplomacia, Seguridad. Vigilar Efecto Cocuyo y Efecto Cocuyo."
     },
     {
-      "country": "Chile",
+      "country": "Peru",
       "priority": "Media",
-      "leadTitle": "Medio ambiente: la contradicción vital del gobierno",
-      "leadUrl": "https://www.ciperchile.cl/2026/12/24/medio-ambiente-la-contradiccion-vital-del-gobierno/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=medio-ambiente-la-contradiccion-vital-del-gobierno",
+      "leadTitle": "Gobierno aprueba medidas económicas extraordinarias para enfrentar el Fenómeno El Niño hasta diciembre de 2027",
+      "leadUrl": "https://elcomercio.pe/economia/peru/gobierno-aprueba-medidas-economicas-extraordinarias-para-enfrentar-el-fenomeno-el-nino-hasta-diciembre-de-2027-l-ultimas-noticia/",
       "focusTopics": [
-        "Probidad"
+        "Economia politica",
+        "Gobernabilidad"
       ],
       "topSources": [
-        "CIPER"
+        "El Comercio"
       ],
-      "signalCount": 13,
-      "summary": "Foco en Probidad. Vigilar CIPER y CIPER."
+      "signalCount": 2,
+      "summary": "Foco en Economia politica, Gobernabilidad. Vigilar El Comercio y El Comercio."
     },
     {
       "country": "Cuba",
@@ -155,23 +156,6 @@
   ],
   "signals": [
     {
-      "id": "13ede993c94cce21",
-      "country": "Peru",
-      "source": "El Comercio",
-      "sourceType": "Generalista",
-      "topic": "Diplomacia",
-      "priority": "Alta",
-      "title": "Semana de representación bajo cuestionamiento: ¿qué cambios proponen desde el Congreso?",
-      "summary": "Integrantes de la mesa directiva de la Cámara de Diputados y parlamentarios de diversas bancadas plantearon la necesidad de establecer mecanismos de control y sanciones para quienes incumplan la semana de representación, creada para que los legisladores recoja",
-      "url": "https://elcomercio.pe/politica/congreso/semana-de-representacion-bajo-cuestionamiento-que-cambios-proponen-desde-el-congreso-noticia/",
-      "publishedAt": "Fri, 25 Dec 2026 11:00:01 +0000",
-      "politicalScore": 13,
-      "eventKey": "peru-diplomacia-peru-diplomacia-semana-representacion",
-      "firstSeenAt": "2026-12-25T13:23:24.950Z",
-      "lastSeenAt": "2026-12-25T13:23:24.950Z",
-      "seenCount": 1
-    },
-    {
       "id": "7183f4b44229b680",
       "country": "Argentina",
       "source": "La Nacion",
@@ -184,8 +168,25 @@
       "publishedAt": "Thu, 24 Dec 2026 21:49:13 +0000",
       "politicalScore": 13,
       "eventKey": "argentina-elecciones-argentina-elecciones-curioso-juego",
-      "firstSeenAt": "2026-12-25T13:23:24.950Z",
-      "lastSeenAt": "2026-12-25T13:23:24.950Z",
+      "firstSeenAt": "2026-12-25T22:38:07.915Z",
+      "lastSeenAt": "2026-12-25T22:38:07.915Z",
+      "seenCount": 1
+    },
+    {
+      "id": "9f0e1e35581aab1c",
+      "country": "Argentina",
+      "source": "La Nacion",
+      "sourceType": "Generalista",
+      "topic": "Economia politica",
+      "priority": "Alta",
+      "title": "Preocupada por la alianza con Trump, China aún espera un “gesto” del gobierno de Milei",
+      "summary": "Desde Beijing festejaron la postergación parlamentaria del acuerdo comercial que firmó la Argentina con Estados Unidos; el viaje del Presidente, una deuda pendiente",
+      "url": "https://www.lanacion.com.ar/politica/preocupada-por-el-avance-en-la-alianza-con-trump-china-aun-espera-un-gesto-del-gobierno-de-milei-nid25122026/",
+      "publishedAt": "Fri, 25 Dec 2026 18:04:29 +0000",
+      "politicalScore": 12,
+      "eventKey": "argentina-economia-politica-argentina-economia-politica-preocupada",
+      "firstSeenAt": "2026-12-25T22:38:07.915Z",
+      "lastSeenAt": "2026-12-25T22:38:07.915Z",
       "seenCount": 1
     },
     {
@@ -201,8 +202,8 @@
       "publishedAt": "Thu, 24 Dec 2026 17:51:23 -0300",
       "politicalScore": 11,
       "eventKey": "uruguay-seguridad-uruguay-seguridad-orsi-repaso",
-      "firstSeenAt": "2026-12-25T13:23:24.950Z",
-      "lastSeenAt": "2026-12-25T13:23:24.950Z",
+      "firstSeenAt": "2026-12-25T22:38:07.915Z",
+      "lastSeenAt": "2026-12-25T22:38:07.915Z",
       "seenCount": 1
     },
     {
@@ -218,8 +219,8 @@
       "publishedAt": "Wed, 23 Dec 2026 13:24:29 +0100",
       "politicalScore": 11,
       "eventKey": "espana-economia-politica-espana-economia-politica-guerra",
-      "firstSeenAt": "2026-12-25T13:23:24.950Z",
-      "lastSeenAt": "2026-12-25T13:23:24.950Z",
+      "firstSeenAt": "2026-12-25T22:38:07.915Z",
+      "lastSeenAt": "2026-12-25T22:38:07.915Z",
       "seenCount": 1
     },
     {
@@ -235,8 +236,42 @@
       "publishedAt": "Thu, 24 Dec 2026 14:07:21 +0000",
       "politicalScore": 10,
       "eventKey": "venezuela-diplomacia-venezuela-diplomacia-quien-pedro",
-      "firstSeenAt": "2026-12-25T13:23:24.950Z",
-      "lastSeenAt": "2026-12-25T13:23:24.950Z",
+      "firstSeenAt": "2026-12-25T22:38:07.915Z",
+      "lastSeenAt": "2026-12-25T22:38:07.915Z",
+      "seenCount": 1
+    },
+    {
+      "id": "797f5bc5f89b6bc0",
+      "country": "Argentina",
+      "source": "La Nacion",
+      "sourceType": "Generalista",
+      "topic": "Economia politica",
+      "priority": "Alta",
+      "title": "Un juez federal declaró inconstitucional una decisión del Gobierno que impide cobrar tasas en las boletas de luz",
+      "summary": "Lo hizo en el caso de una cooperativa de Morteros, en Córdoba; la razón es que el servicio lo controla la provincia y no la Nación; hay fallos contrapuestos",
+      "url": "https://www.lanacion.com.ar/politica/un-juez-federal-declaro-inconstitucional-una-decision-del-gobierno-que-impide-cobrar-tasas-en-las-nid25122026/",
+      "publishedAt": "Fri, 25 Dec 2026 18:47:14 +0000",
+      "politicalScore": 9,
+      "eventKey": "argentina-economia-politica-argentina-economia-politica-juez",
+      "firstSeenAt": "2026-12-25T22:38:07.915Z",
+      "lastSeenAt": "2026-12-25T22:38:07.915Z",
+      "seenCount": 1
+    },
+    {
+      "id": "35154a1dcd8d7ad4",
+      "country": "Argentina",
+      "source": "La Nacion",
+      "sourceType": "Generalista",
+      "topic": "Economia politica",
+      "priority": "Alta",
+      "title": "La injerencia de la política y del poder económico, las razones detrás del fuerte retroceso en la imagen pública de la Justicia",
+      "summary": "El índice de confianza que elaboran la Universidad Torcuato Di Tella y FORES muestra el impacto de las causas de corrupción; se diluyó la mejora que se había registrado desde 2023",
+      "url": "https://www.lanacion.com.ar/politica/la-injerencia-de-la-politica-y-del-poder-economico-las-razones-detras-del-fuerte-retroceso-en-la-nid25122026/",
+      "publishedAt": "Fri, 25 Dec 2026 13:40:19 +0000",
+      "politicalScore": 9,
+      "eventKey": "argentina-economia-politica-argentina-economia-politica-injerencia",
+      "firstSeenAt": "2026-12-25T22:38:07.915Z",
+      "lastSeenAt": "2026-12-25T22:38:07.915Z",
       "seenCount": 1
     },
     {
@@ -252,42 +287,8 @@
       "publishedAt": "Fri, 25 Dec 2026 04:30:01 GMT",
       "politicalScore": 9,
       "eventKey": "espana-elecciones-espana-elecciones-socialistas-creen",
-      "firstSeenAt": "2026-12-25T13:23:24.950Z",
-      "lastSeenAt": "2026-12-25T13:23:24.950Z",
-      "seenCount": 1
-    },
-    {
-      "id": "a8e3548c1d84486b",
-      "country": "Argentina",
-      "source": "La Nacion",
-      "sourceType": "Generalista",
-      "topic": "Economia politica",
-      "priority": "Alta",
-      "title": "El diputado Paulón insistirá con el juicio político a Milei por sus dichos sobre $LIBRA",
-      "summary": "El Presidente aseguró en la entrevista con Pedro Rosemblat que se comprometió a realizar un posteo para difundir el lanzamiento de la criptomoneda y mencionó a Davis y a Novelli",
-      "url": "https://www.lanacion.com.ar/politica/el-diputado-paulon-insistira-con-el-juicio-politico-a-milei-tras-las-nuevas-declaraciones-sobre-nid24122026/",
-      "publishedAt": "Thu, 24 Dec 2026 19:23:49 +0000",
-      "politicalScore": 9,
-      "eventKey": "argentina-economia-politica-argentina-economia-politica-diputado",
-      "firstSeenAt": "2026-12-25T13:23:24.950Z",
-      "lastSeenAt": "2026-12-25T13:23:24.950Z",
-      "seenCount": 1
-    },
-    {
-      "id": "4c47e3ae6d3feb4d",
-      "country": "Uruguay",
-      "source": "La Diaria",
-      "sourceType": "Analisis",
-      "topic": "Elecciones",
-      "priority": "Alta",
-      "title": "El gobierno en 2026",
-      "summary": "Cuando se cumplió el primer año del actual gobierno repasé algunos hechos relevantes que ocurrieron en el primer año de gobierno del expresidente Luis Lacalle Pou . Allí recordé hechos de singular gravedad que se dieron en esa época (2020-2021) y que –por comp",
-      "url": "https://ladiaria.com.uy/opinion/articulo/2026/12/el-gobierno-en-2026/",
-      "publishedAt": "Thu, 24 Dec 2026 13:46:45 -0300",
-      "politicalScore": 9,
-      "eventKey": "uruguay-elecciones-uruguay-elecciones-gobierno-2026",
-      "firstSeenAt": "2026-12-25T13:23:24.950Z",
-      "lastSeenAt": "2026-12-25T13:23:24.950Z",
+      "firstSeenAt": "2026-12-25T22:38:07.915Z",
+      "lastSeenAt": "2026-12-25T22:38:07.915Z",
       "seenCount": 1
     },
     {
@@ -303,8 +304,8 @@
       "publishedAt": "Thu, 24 Dec 2026 18:02:02 -0300",
       "politicalScore": 8,
       "eventKey": "uruguay-instituciones-uruguay-instituciones-tribunal-apelaciones",
-      "firstSeenAt": "2026-12-25T13:23:24.950Z",
-      "lastSeenAt": "2026-12-25T13:23:24.950Z",
+      "firstSeenAt": "2026-12-25T22:38:07.915Z",
+      "lastSeenAt": "2026-12-25T22:38:07.915Z",
       "seenCount": 1
     },
     {
@@ -320,8 +321,25 @@
       "publishedAt": "Thu, 24 Dec 2026 20:13:40 +0000",
       "politicalScore": 8,
       "eventKey": "argentina-economia-politica-argentina-economia-politica-custodiar",
-      "firstSeenAt": "2026-12-25T13:23:24.950Z",
-      "lastSeenAt": "2026-12-25T13:23:24.950Z",
+      "firstSeenAt": "2026-12-25T22:38:07.915Z",
+      "lastSeenAt": "2026-12-25T22:38:07.915Z",
+      "seenCount": 1
+    },
+    {
+      "id": "1e42db73b0a0848e",
+      "country": "Nicaragua",
+      "source": "Confidencial",
+      "sourceType": "Investigacion",
+      "topic": "Seguridad",
+      "priority": "Alta",
+      "title": "China llama a Estados Unidos a dejar de amenazar a Cuba",
+      "summary": "El Gobierno de China instó el viernes 25 de diciembre de 2026 a Washington a poner fin “de inmediato” a las amenazas militares contra Cuba, ante la escalada de tensión desencadenada por las recientes advertencias de autoridades estadounidenses sobre un posible",
+      "url": "https://confidencial.digital/mundo/china-llama-a-estados-unidos-a-dejar-de-amenazar-a-cuba/",
+      "publishedAt": "Fri, 25 Dec 2026 16:00:00 +0000",
+      "politicalScore": 7,
+      "eventKey": "nicaragua-seguridad-nicaragua-seguridad-china-llama",
+      "firstSeenAt": "2026-12-25T22:38:07.915Z",
+      "lastSeenAt": "2026-12-25T22:38:07.915Z",
       "seenCount": 1
     },
     {
@@ -337,8 +355,8 @@
       "publishedAt": "Fri, 25 Dec 2026 02:53:32 +0000",
       "politicalScore": 7,
       "eventKey": "argentina-economia-politica-argentina-economia-politica-detuvo",
-      "firstSeenAt": "2026-12-25T13:23:24.950Z",
-      "lastSeenAt": "2026-12-25T13:23:24.950Z",
+      "firstSeenAt": "2026-12-25T22:38:07.915Z",
+      "lastSeenAt": "2026-12-25T22:38:07.915Z",
       "seenCount": 1
     },
     {
@@ -354,42 +372,8 @@
       "publishedAt": "Fri, 25 Dec 2026 00:49:34 +0000",
       "politicalScore": 7,
       "eventKey": "argentina-economia-politica-argentina-economia-politica-impacto",
-      "firstSeenAt": "2026-12-25T13:23:24.950Z",
-      "lastSeenAt": "2026-12-25T13:23:24.950Z",
-      "seenCount": 1
-    },
-    {
-      "id": "2e7e617c549b4bf9",
-      "country": "Argentina",
-      "source": "La Nacion",
-      "sourceType": "Generalista",
-      "topic": "Economia politica",
-      "priority": "Alta",
-      "title": "Tras el cortocircuito por el índice de pobreza de la UCA, la Iglesia le envió un saludo de Navidad a Milei y pidió diálogo",
-      "summary": "A través de una carta, la Comisión Episcopal Argentina recordó el llamado a la concertación que hizo el papa León XIV durante su visita al país; finalmente, no hubo audiencia con el Presidente",
-      "url": "https://www.lanacion.com.ar/politica/tras-el-cortocircuito-por-el-indice-de-pobreza-de-la-uca-la-iglesia-le-envio-un-saludo-de-navidad-a-nid24122026/",
-      "publishedAt": "Thu, 24 Dec 2026 14:10:08 +0000",
-      "politicalScore": 7,
-      "eventKey": "argentina-economia-politica-argentina-economia-politica-cortocircuito",
-      "firstSeenAt": "2026-12-25T13:23:24.950Z",
-      "lastSeenAt": "2026-12-25T13:23:24.950Z",
-      "seenCount": 1
-    },
-    {
-      "id": "5dd5d95540125026",
-      "country": "Argentina",
-      "source": "La Nacion",
-      "sourceType": "Generalista",
-      "topic": "Economia politica",
-      "priority": "Alta",
-      "title": "La entrevista completa de Milei con Pedro Rosemblat: más de dos horas de cruces, definiciones y polémicas",
-      "summary": "El Presidente dialogó con el streamer en Balcarce 50; los momentos destacados del encuentro y qué dijo el comunicador luego del reportaje",
-      "url": "https://www.lanacion.com.ar/politica/entrevista-de-javier-milei-y-pedro-rosemblat-en-vivo-hora-temas-y-donde-verla-nid23122026/",
-      "publishedAt": "Thu, 24 Dec 2026 13:29:53 +0000",
-      "politicalScore": 7,
-      "eventKey": "argentina-economia-politica-argentina-economia-politica-entrevista",
-      "firstSeenAt": "2026-12-25T13:23:24.950Z",
-      "lastSeenAt": "2026-12-25T13:23:24.950Z",
+      "firstSeenAt": "2026-12-25T22:38:07.915Z",
+      "lastSeenAt": "2026-12-25T22:38:07.915Z",
       "seenCount": 1
     },
     {
@@ -405,8 +389,8 @@
       "publishedAt": "Thu, 24 Dec 2026 00:55:42 +0000",
       "politicalScore": 7,
       "eventKey": "colombia-seguridad-colombia-seguridad-congreso-freno",
-      "firstSeenAt": "2026-12-25T13:23:24.950Z",
-      "lastSeenAt": "2026-12-25T13:23:24.950Z",
+      "firstSeenAt": "2026-12-25T22:38:07.915Z",
+      "lastSeenAt": "2026-12-25T22:38:07.915Z",
       "seenCount": 1
     },
     {
@@ -422,25 +406,93 @@
       "publishedAt": "Wed, 23 Dec 2026 07:20:00 +0000",
       "politicalScore": 7,
       "eventKey": "nicaragua-instituciones-nicaragua-instituciones-indultos-cuba",
-      "firstSeenAt": "2026-12-25T13:23:24.950Z",
-      "lastSeenAt": "2026-12-25T13:23:24.950Z",
+      "firstSeenAt": "2026-12-25T22:38:07.915Z",
+      "lastSeenAt": "2026-12-25T22:38:07.915Z",
       "seenCount": 1
     },
     {
-      "id": "7e1e70d6117d216e",
+      "id": "c53ca6c9598cf3a6",
+      "country": "Chile",
+      "source": "CIPER",
+      "sourceType": "Investigacion",
+      "topic": "Seguridad",
+      "priority": "Alta",
+      "title": "Anglo American y el desastre de Los Bronces: una crisis de seguridad pública",
+      "summary": "La entrada Anglo American y el desastre de Los Bronces: una crisis de seguridad pública se publicó primero en CIPER Chile .",
+      "url": "https://www.ciperchile.cl/2026/12/25/anglo-american-y-el-desastre-de-los-bronces-una-crisis-de-seguridad-publica/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=anglo-american-y-el-desastre-de-los-bronces-una-crisis-de-seguridad-publica",
+      "publishedAt": "Fri, 25 Dec 2026 22:34:14 +0000",
+      "politicalScore": 5,
+      "eventKey": "chile-seguridad-chile-seguridad-anglo-american",
+      "firstSeenAt": "2026-12-25T22:38:07.915Z",
+      "lastSeenAt": "2026-12-25T22:38:07.915Z",
+      "seenCount": 1
+    },
+    {
+      "id": "e8629ce49ef8bec9",
+      "country": "Argentina",
+      "source": "La Nacion",
+      "sourceType": "Generalista",
+      "topic": "Economia politica",
+      "priority": "Media",
+      "title": "Peritan una computadora de Javier Faroni secuestrada hace un año que puede ser clave para las causas de la AFA",
+      "summary": "El dispositivo fue incautado en el allanamiento a su casa, en diciembre de 2025; en total secuestraron 16 dispositivos y cuatro discos externos; una fiscal pidió datos de esa computadora y de las sociedades fantasma de Miami",
+      "url": "https://www.lanacion.com.ar/politica/peritan-una-computadora-de-javier-faroni-secuestrada-hace-un-ano-que-puede-ser-clave-para-las-causas-nid25122026/",
+      "publishedAt": "Fri, 25 Dec 2026 22:17:52 +0000",
+      "politicalScore": 6,
+      "eventKey": "argentina-economia-politica-argentina-economia-politica-peritan",
+      "firstSeenAt": "2026-12-25T22:38:07.915Z",
+      "lastSeenAt": "2026-12-25T22:38:07.915Z",
+      "seenCount": 1
+    },
+    {
+      "id": "6f0c934c4723f278",
+      "country": "Argentina",
+      "source": "La Nacion",
+      "sourceType": "Generalista",
+      "topic": "Diplomacia",
+      "priority": "Media",
+      "title": "Polémica en Mendoza por cambios a la Ley de Acceso a la Información Pública",
+      "summary": "El proyecto, que ya tiene media sanción, busca que se justifique el pedido de datos e incorpora causales de rechazo; advierten sobre un retroceso en transparencia y garantías",
+      "url": "https://www.lanacion.com.ar/politica/polemica-en-mendoza-por-cambios-a-la-ley-de-acceso-a-la-informacion-publica-nid25122026/",
+      "publishedAt": "Fri, 25 Dec 2026 22:07:27 +0000",
+      "politicalScore": 6,
+      "eventKey": "argentina-diplomacia-argentina-diplomacia-polemica-mendoza",
+      "firstSeenAt": "2026-12-25T22:38:07.915Z",
+      "lastSeenAt": "2026-12-25T22:38:07.915Z",
+      "seenCount": 1
+    },
+    {
+      "id": "5cf0c4ea0634b237",
+      "country": "Uruguay",
+      "source": "La Diaria",
+      "sourceType": "Analisis",
+      "topic": "Elecciones",
+      "priority": "Media",
+      "title": "35.000 pasajeros pasaron por Tres Cruces este jueves",
+      "summary": "43% fueron arribos a Montevideo y 57% partidas a los departamentos del interior. En el marco de los festejos por Nochebuena y Navidad, la terminal de ómnibus de Tres Cruces registró un aumento en el movimiento de pasajeros, con personas que llegaron a Montevid",
+      "url": "https://ladiaria.com.uy/politica/articulo/2026/12/35000-pasajeros-pasaron-por-tres-cruces-este-jueves/",
+      "publishedAt": "Fri, 25 Dec 2026 15:15:01 -0300",
+      "politicalScore": 6,
+      "eventKey": "uruguay-elecciones-uruguay-elecciones-pasajeros-pasaron",
+      "firstSeenAt": "2026-12-25T22:38:07.915Z",
+      "lastSeenAt": "2026-12-25T22:38:07.915Z",
+      "seenCount": 1
+    },
+    {
+      "id": "fed9d901e8376ca1",
       "country": "Peru",
       "source": "El Comercio",
       "sourceType": "Generalista",
       "topic": "Economia politica",
-      "priority": "Alta",
-      "title": "Derrame en el río Mapocho: ¿por qué se convirtió en el mayor dolor de cabeza político de Kast a solo nueve meses de asumir el poder?",
-      "summary": "El presidente chileno ya tenía que lidiar con altas tasas de desempleo, inflación y delincuencia antes de enfrentarse a la peor crisis ambiental en décadas en el importante río Mapocho",
-      "url": "https://elcomercio.pe/mundo/latinoamerica/derrame-en-los-bronces-por-que-se-convirtio-en-el-mayor-dolor-de-cabeza-politico-de-jose-antonio-kast-a-solo-nueve-meses-de-asumir-el-poder-noticia/",
-      "publishedAt": "Fri, 25 Dec 2026 11:37:42 +0000",
-      "politicalScore": 4,
-      "eventKey": "peru-economia-politica-peru-economia-politica-derrame",
-      "firstSeenAt": "2026-12-25T13:23:24.950Z",
-      "lastSeenAt": "2026-12-25T13:23:24.950Z",
+      "priority": "Media",
+      "title": "Gobierno aprueba medidas económicas extraordinarias para enfrentar el Fenómeno El Niño hasta diciembre de 2027",
+      "summary": "El Gobierno aprobó, mediante un decreto de Urgencia N°026-2026, publicado este viernes 25 de diciembre en El Peruano, un conjunto de medidas extraordinarias en materia económica y financiera para acelerar las intervenciones frente al Fenómeno El Niño (FEN) 202",
+      "url": "https://elcomercio.pe/economia/peru/gobierno-aprueba-medidas-economicas-extraordinarias-para-enfrentar-el-fenomeno-el-nino-hasta-diciembre-de-2027-l-ultimas-noticia/",
+      "publishedAt": "Fri, 25 Dec 2026 17:05:42 +0000",
+      "politicalScore": 6,
+      "eventKey": "peru-economia-politica-peru-economia-politica-gobierno",
+      "firstSeenAt": "2026-12-25T22:38:07.915Z",
+      "lastSeenAt": "2026-12-25T22:38:07.915Z",
       "seenCount": 1
     },
     {
@@ -456,25 +508,8 @@
       "publishedAt": "Thu, 24 Dec 2026 19:50:10 +0000",
       "politicalScore": 6,
       "eventKey": "argentina-economia-politica-argentina-economia-politica-entrevista",
-      "firstSeenAt": "2026-12-25T13:23:24.950Z",
-      "lastSeenAt": "2026-12-25T13:23:24.950Z",
-      "seenCount": 1
-    },
-    {
-      "id": "7f2c4414ebc2416f",
-      "country": "Argentina",
-      "source": "La Nacion",
-      "sourceType": "Generalista",
-      "topic": "Instituciones",
-      "priority": "Media",
-      "title": "Revés judicial para Juan Grabois en la Cámara de Casación Penal por la toma del Instituto Perón",
-      "summary": "El tribunal dejó en pie su procesamiento y avaló los peritajes sobre su teléfono celular",
-      "url": "https://www.lanacion.com.ar/politica/reves-judicial-para-juan-grabois-en-la-camara-de-casacion-penal-por-la-toma-del-instituto-peron-nid24122026/",
-      "publishedAt": "Thu, 24 Dec 2026 17:37:48 +0000",
-      "politicalScore": 6,
-      "eventKey": "argentina-instituciones-argentina-instituciones-reves-judicial",
-      "firstSeenAt": "2026-12-25T13:23:24.950Z",
-      "lastSeenAt": "2026-12-25T13:23:24.950Z",
+      "firstSeenAt": "2026-12-25T22:38:07.915Z",
+      "lastSeenAt": "2026-12-25T22:38:07.915Z",
       "seenCount": 1
     },
     {
@@ -490,25 +525,8 @@
       "publishedAt": "Thu, 24 Dec 2026 17:18:08 +0000",
       "politicalScore": 6,
       "eventKey": "chile-probidad-chile-probidad-medio-ambiente",
-      "firstSeenAt": "2026-12-25T13:23:24.950Z",
-      "lastSeenAt": "2026-12-25T13:23:24.950Z",
-      "seenCount": 1
-    },
-    {
-      "id": "dfd53c312b4ceb9d",
-      "country": "Argentina",
-      "source": "La Nacion",
-      "sourceType": "Generalista",
-      "topic": "Economia politica",
-      "priority": "Media",
-      "title": "El giro de Milei sobre $LIBRA que contradice su primera versión de los hechos",
-      "summary": "En la entrevista con Rosemblat, admitió lo que el fiscal del caso nunca le preguntó sobre el contrato de la criptomoneda y dio una explicación distinta a lo que había dicho cuando estalló el escándalo; aportó detalles hasta ahora desconocidos sobre la operator",
-      "url": "https://www.lanacion.com.ar/politica/el-giro-de-milei-sobre-libra-que-contradice-su-primera-version-de-los-hechos-nid24122026/",
-      "publishedAt": "Thu, 24 Dec 2026 12:50:37 +0000",
-      "politicalScore": 6,
-      "eventKey": "argentina-economia-politica-argentina-economia-politica-giro",
-      "firstSeenAt": "2026-12-25T13:23:24.950Z",
-      "lastSeenAt": "2026-12-25T13:23:24.950Z",
+      "firstSeenAt": "2026-12-25T22:38:07.915Z",
+      "lastSeenAt": "2026-12-25T22:38:07.915Z",
       "seenCount": 1
     },
     {
@@ -524,8 +542,8 @@
       "publishedAt": "Thu, 24 Dec 2026 02:27:49 +0000",
       "politicalScore": 6,
       "eventKey": "colombia-seguridad-colombia-seguridad-ecopetrol-militarizado",
-      "firstSeenAt": "2026-12-25T13:23:24.950Z",
-      "lastSeenAt": "2026-12-25T13:23:24.950Z",
+      "firstSeenAt": "2026-12-25T22:38:07.915Z",
+      "lastSeenAt": "2026-12-25T22:38:07.915Z",
       "seenCount": 1
     },
     {
@@ -541,8 +559,8 @@
       "publishedAt": "Thu, 24 Dec 2026 00:00:50 +0000",
       "politicalScore": 6,
       "eventKey": "colombia-economia-politica-colombia-economia-politica-otra",
-      "firstSeenAt": "2026-12-25T13:23:24.950Z",
-      "lastSeenAt": "2026-12-25T13:23:24.950Z",
+      "firstSeenAt": "2026-12-25T22:38:07.915Z",
+      "lastSeenAt": "2026-12-25T22:38:07.915Z",
       "seenCount": 1
     },
     {
@@ -558,25 +576,8 @@
       "publishedAt": "Wed, 23 Dec 2026 23:03:33 +0000",
       "politicalScore": 6,
       "eventKey": "chile-probidad-chile-probidad-sernageomin-ordena",
-      "firstSeenAt": "2026-12-25T13:23:24.950Z",
-      "lastSeenAt": "2026-12-25T13:23:24.950Z",
-      "seenCount": 1
-    },
-    {
-      "id": "62e3ec1dafaba9f8",
-      "country": "Nicaragua",
-      "source": "Confidencial",
-      "sourceType": "Investigacion",
-      "topic": "Instituciones",
-      "priority": "Media",
-      "title": "Muere Clint Eastwood, leyenda del cine, a los 96 años",
-      "summary": "El legendario actor y director estadounidense Clint Eastwood, ganador de cuatro premios Óscar y figura clave del western, murió a los 96 años el martes 22 de diciembre de 2026. Eastwood falleció en su casa de Carmel, California, según informó Susie Arons, una ",
-      "url": "https://confidencial.digital/revista-niu/muere-clint-eastwood-leyenda-del-cine-a-los-96-anos/",
-      "publishedAt": "Wed, 23 Dec 2026 02:49:31 +0000",
-      "politicalScore": 6,
-      "eventKey": "nicaragua-instituciones-nicaragua-instituciones-muere-clint",
-      "firstSeenAt": "2026-12-25T13:23:24.950Z",
-      "lastSeenAt": "2026-12-25T13:23:24.950Z",
+      "firstSeenAt": "2026-12-25T22:38:07.915Z",
+      "lastSeenAt": "2026-12-25T22:38:07.915Z",
       "seenCount": 1
     },
     {
@@ -592,8 +593,8 @@
       "publishedAt": "Tue, 22 Dec 2026 21:39:10 +0000",
       "politicalScore": 6,
       "eventKey": "chile-probidad-chile-probidad-flavia-liberona",
-      "firstSeenAt": "2026-12-25T13:23:24.950Z",
-      "lastSeenAt": "2026-12-25T13:23:24.950Z",
+      "firstSeenAt": "2026-12-25T22:38:07.915Z",
+      "lastSeenAt": "2026-12-25T22:38:07.915Z",
       "seenCount": 1
     },
     {
@@ -609,8 +610,42 @@
       "publishedAt": "Mon, 21 Dec 2026 23:11:14 +0000",
       "politicalScore": 6,
       "eventKey": "chile-economia-politica-chile-economia-politica-pide",
-      "firstSeenAt": "2026-12-25T13:23:24.950Z",
-      "lastSeenAt": "2026-12-25T13:23:24.950Z",
+      "firstSeenAt": "2026-12-25T22:38:07.915Z",
+      "lastSeenAt": "2026-12-25T22:38:07.915Z",
+      "seenCount": 1
+    },
+    {
+      "id": "1185c46ddb6c9cd7",
+      "country": "Peru",
+      "source": "El Comercio",
+      "sourceType": "Generalista",
+      "topic": "Gobernabilidad",
+      "priority": "Media",
+      "title": "MTPE crea grupo para elaborar proyecto de ley sobre trabajo en plataformas digitales",
+      "summary": "El Ministerio de Trabajo y Promoción del Empleo (MTPE), mediante la Resolución Ministerial N°404-2026-TR, creó el Grupo de Trabajo Sectorial encargado de elaborar un anteproyecto de ley que regule las condiciones de trabajo de las personas que prestan servicio",
+      "url": "https://elcomercio.pe/economia/peru/mtpe-crea-grupo-para-elaborar-proyecto-de-ley-sobre-trabajo-en-plataformas-digitales-l-ultimas-noticia/",
+      "publishedAt": "Fri, 25 Dec 2026 17:30:28 +0000",
+      "politicalScore": 5,
+      "eventKey": "peru-gobernabilidad-peru-gobernabilidad-mtpe-crea",
+      "firstSeenAt": "2026-12-25T22:38:07.915Z",
+      "lastSeenAt": "2026-12-25T22:38:07.915Z",
+      "seenCount": 1
+    },
+    {
+      "id": "9a96c7a2a8f69730",
+      "country": "Nicaragua",
+      "source": "Confidencial",
+      "sourceType": "Investigacion",
+      "topic": "Seguridad",
+      "priority": "Media",
+      "title": "La IA pone en aprietos a la ciberseguridad y a la banca digital",
+      "summary": "A medida que la inteligencia artificial avanza a un ritmo vertiginoso, surgen preguntas sobre cuán segura es realmente la infraestructura digital que sustenta la banca en línea, las criptomonedas y el sistema financiero en general. A comienzos de este mes, la ",
+      "url": "https://confidencial.digital/revista-niu/la-ia-pone-en-aprietos-a-la-ciberseguridad-y-a-la-banca-digital/",
+      "publishedAt": "Fri, 25 Dec 2026 16:35:06 +0000",
+      "politicalScore": 5,
+      "eventKey": "nicaragua-seguridad-nicaragua-seguridad-pone-aprietos",
+      "firstSeenAt": "2026-12-25T22:38:07.915Z",
+      "lastSeenAt": "2026-12-25T22:38:07.915Z",
       "seenCount": 1
     },
     {
@@ -626,8 +661,8 @@
       "publishedAt": "Thu, 24 Dec 2026 19:51:52 +0000",
       "politicalScore": 5,
       "eventKey": "nicaragua-instituciones-nicaragua-instituciones-dictadura-prohibe",
-      "firstSeenAt": "2026-12-25T13:23:24.950Z",
-      "lastSeenAt": "2026-12-25T13:23:24.950Z",
+      "firstSeenAt": "2026-12-25T22:38:07.915Z",
+      "lastSeenAt": "2026-12-25T22:38:07.915Z",
       "seenCount": 1
     },
     {
@@ -643,8 +678,8 @@
       "publishedAt": "Thu, 24 Dec 2026 18:57:20 +0000",
       "politicalScore": 5,
       "eventKey": "venezuela-diplomacia-venezuela-diplomacia-eeuu-espera",
-      "firstSeenAt": "2026-12-25T13:23:24.950Z",
-      "lastSeenAt": "2026-12-25T13:23:24.950Z",
+      "firstSeenAt": "2026-12-25T22:38:07.915Z",
+      "lastSeenAt": "2026-12-25T22:38:07.915Z",
       "seenCount": 1
     },
     {
@@ -660,8 +695,8 @@
       "publishedAt": "Thu, 24 Dec 2026 15:43:25 +0000",
       "politicalScore": 5,
       "eventKey": "chile-probidad-chile-probidad-horas-riesgo",
-      "firstSeenAt": "2026-12-25T13:23:24.950Z",
-      "lastSeenAt": "2026-12-25T13:23:24.950Z",
+      "firstSeenAt": "2026-12-25T22:38:07.915Z",
+      "lastSeenAt": "2026-12-25T22:38:07.915Z",
       "seenCount": 1
     },
     {
@@ -677,8 +712,8 @@
       "publishedAt": "Thu, 24 Dec 2026 00:35:26 +0000",
       "politicalScore": 5,
       "eventKey": "colombia-economia-politica-colombia-economia-politica-congresistas",
-      "firstSeenAt": "2026-12-25T13:23:24.950Z",
-      "lastSeenAt": "2026-12-25T13:23:24.950Z",
+      "firstSeenAt": "2026-12-25T22:38:07.915Z",
+      "lastSeenAt": "2026-12-25T22:38:07.915Z",
       "seenCount": 1
     },
     {
@@ -694,8 +729,8 @@
       "publishedAt": "Thu, 24 Dec 2026 00:08:56 +0000",
       "politicalScore": 5,
       "eventKey": "colombia-gobernabilidad-colombia-gobernabilidad-detector-gobierno",
-      "firstSeenAt": "2026-12-25T13:23:24.950Z",
-      "lastSeenAt": "2026-12-25T13:23:24.950Z",
+      "firstSeenAt": "2026-12-25T22:38:07.915Z",
+      "lastSeenAt": "2026-12-25T22:38:07.915Z",
       "seenCount": 1
     },
     {
@@ -711,8 +746,42 @@
       "publishedAt": "Wed, 23 Dec 2026 22:22:38 +0000",
       "politicalScore": 5,
       "eventKey": "nicaragua-instituciones-nicaragua-instituciones-indultos-avanza",
-      "firstSeenAt": "2026-12-25T13:23:24.950Z",
-      "lastSeenAt": "2026-12-25T13:23:24.950Z",
+      "firstSeenAt": "2026-12-25T22:38:07.915Z",
+      "lastSeenAt": "2026-12-25T22:38:07.915Z",
+      "seenCount": 1
+    },
+    {
+      "id": "536a71ba98c64720",
+      "country": "Colombia",
+      "source": "La Silla Vacia",
+      "sourceType": "Analisis",
+      "topic": "Seguridad",
+      "priority": "Media",
+      "title": "Educar contra el miedo exige cambiar los colegios, no solo al alumno",
+      "summary": "La educación socioemocional debe ir más allá de gestionar emociones: también debe transformar las prácticas y relaciones de poder que producen miedo y violencia en las escuelas. The post Educar contra el miedo exige cambiar los colegios, no solo al alumno appe",
+      "url": "https://www.lasillavacia.com/red-de-expertos/red-de-la-educacion/educar-contra-el-miedo-exige-cambiar-los-colegios-no-solo-al-alumno/",
+      "publishedAt": "Fri, 25 Dec 2026 15:00:00 +0000",
+      "politicalScore": 4,
+      "eventKey": "colombia-seguridad-colombia-seguridad-educar-miedo",
+      "firstSeenAt": "2026-12-25T22:38:07.915Z",
+      "lastSeenAt": "2026-12-25T22:38:07.915Z",
+      "seenCount": 1
+    },
+    {
+      "id": "b987a4b3145500e4",
+      "country": "Argentina",
+      "source": "La Nacion",
+      "sourceType": "Generalista",
+      "topic": "Economia politica",
+      "priority": "Media",
+      "title": "Misiones: el intendente de Posadas se anota en la pelea por la gobernación y complica a Passalacqua",
+      "summary": "Leonardo “Lalo” Stelatto arma un frente para competir en 2027 que podría incluir al exsuboficial Ramón Amarilla y a peronistas; la sombra de Rovira en el reordenamiento del tablero de la provincia",
+      "url": "https://www.lanacion.com.ar/politica/misiones-el-intendente-de-posadas-se-anota-en-la-pelea-por-la-gobernacion-y-complica-a-passalacqua-nid25122026/",
+      "publishedAt": "Fri, 25 Dec 2026 14:42:09 +0000",
+      "politicalScore": 4,
+      "eventKey": "argentina-economia-politica-argentina-economia-politica-misiones",
+      "firstSeenAt": "2026-12-25T22:38:07.915Z",
+      "lastSeenAt": "2026-12-25T22:38:07.915Z",
       "seenCount": 1
     },
     {
@@ -728,42 +797,8 @@
       "publishedAt": "Fri, 25 Dec 2026 11:53:03 +0000",
       "politicalScore": 4,
       "eventKey": "cuba-elecciones-cuba-elecciones-diaz-canel",
-      "firstSeenAt": "2026-12-25T13:23:24.950Z",
-      "lastSeenAt": "2026-12-25T13:23:24.950Z",
-      "seenCount": 1
-    },
-    {
-      "id": "5dd3eb6b3686cedb",
-      "country": "Peru",
-      "source": "El Comercio",
-      "sourceType": "Generalista",
-      "topic": "Gobernabilidad",
-      "priority": "Media",
-      "title": "¿Por qué el sistema eléctrico en Perú entra en emergencia y cómo la distribución eléctrica se afecta por El Niño?",
-      "summary": "Declaratoria de emergencia anunciado por el gobierno entrará en vigencia el 1 de enero. Problemática se ubica en el área de distribución eléctrica, según especialistas.",
-      "url": "https://elcomercio.pe/economia/sistema-electrico-en-emergencia-como-ha-aumentado-la-demanda-de-la-energia-y-que-area-se-ha-visto-afectada-por-el-nino-noticia/",
-      "publishedAt": "Fri, 25 Dec 2026 11:35:12 +0000",
-      "politicalScore": 4,
-      "eventKey": "peru-gobernabilidad-peru-gobernabilidad-sistema-electrico",
-      "firstSeenAt": "2026-12-25T13:23:24.950Z",
-      "lastSeenAt": "2026-12-25T13:23:24.950Z",
-      "seenCount": 1
-    },
-    {
-      "id": "3b41a5fc1ca3f6ae",
-      "country": "Peru",
-      "source": "El Comercio",
-      "sourceType": "Generalista",
-      "topic": "Gobernabilidad",
-      "priority": "Media",
-      "title": "“No cuenta con poderes vigentes”: ONPE rechaza otorgar más de S/1 millón de financiamiento público a Obras",
-      "summary": "Ultima actualizacion de El Comercio.",
-      "url": "https://elcomercio.pe/politica/no-cuenta-con-poderes-vigentes-onpe-rechaza-otorgar-mas-de-s1-millon-de-financiamiento-publico-a-obras-noticia/",
-      "publishedAt": "Fri, 25 Dec 2026 11:26:04 +0000",
-      "politicalScore": 4,
-      "eventKey": "peru-gobernabilidad-peru-gobernabilidad-cuenta-poderes",
-      "firstSeenAt": "2026-12-25T13:23:24.950Z",
-      "lastSeenAt": "2026-12-25T13:23:24.950Z",
+      "firstSeenAt": "2026-12-25T22:38:07.915Z",
+      "lastSeenAt": "2026-12-25T22:38:07.915Z",
       "seenCount": 1
     },
     {
@@ -779,8 +814,8 @@
       "publishedAt": "Fri, 25 Dec 2026 07:25:00 +0000",
       "politicalScore": 4,
       "eventKey": "nicaragua-instituciones-nicaragua-instituciones-nuevas-formas",
-      "firstSeenAt": "2026-12-25T13:23:24.950Z",
-      "lastSeenAt": "2026-12-25T13:23:24.950Z",
+      "firstSeenAt": "2026-12-25T22:38:07.915Z",
+      "lastSeenAt": "2026-12-25T22:38:07.915Z",
       "seenCount": 1
     },
     {
@@ -796,42 +831,8 @@
       "publishedAt": "Fri, 25 Dec 2026 07:20:00 +0000",
       "politicalScore": 4,
       "eventKey": "nicaragua-instituciones-nicaragua-instituciones-pekin-habana",
-      "firstSeenAt": "2026-12-25T13:23:24.950Z",
-      "lastSeenAt": "2026-12-25T13:23:24.950Z",
-      "seenCount": 1
-    },
-    {
-      "id": "a61467abe3465820",
-      "country": "Argentina",
-      "source": "La Nacion",
-      "sourceType": "Generalista",
-      "topic": "Economia politica",
-      "priority": "Media",
-      "title": "De $32 millones a $1807 millones por concejal: el mapa del gasto legislativo municipal",
-      "summary": "Junín y Río Gallegos representan los dos extremos de una brecha de 56 veces en el costo presupuestario de sus cuerpos legislativos",
-      "url": "https://www.lanacion.com.ar/politica/de-32-millones-a-1807-millones-por-concejal-el-mapa-del-gasto-legislativo-municipal-nid24122026/",
-      "publishedAt": "Thu, 24 Dec 2026 18:10:06 +0000",
-      "politicalScore": 4,
-      "eventKey": "argentina-economia-politica-argentina-economia-politica-millones",
-      "firstSeenAt": "2026-12-25T13:23:24.950Z",
-      "lastSeenAt": "2026-12-25T13:23:24.950Z",
-      "seenCount": 1
-    },
-    {
-      "id": "f5e5daced9a1a1d0",
-      "country": "Argentina",
-      "source": "La Nacion",
-      "sourceType": "Generalista",
-      "topic": "Seguridad",
-      "priority": "Media",
-      "title": "Rechazan excarcelar a los acusados de intentar robar el auto oficial de Horacio Rosatti y detectan extrañas conexiones",
-      "summary": "Lo dispuso la Cámara del Crimen; los dos jóvenes manejaban un auto de un narco santafesino y se alojaron en el mismo hotel que un atacante anterior",
-      "url": "https://www.lanacion.com.ar/politica/rechazan-excarcelar-a-los-acusados-de-intentar-robar-el-auto-oficial-de-horacio-rosatti-y-detectan-nid24122026/",
-      "publishedAt": "Thu, 24 Dec 2026 14:45:39 +0000",
-      "politicalScore": 4,
-      "eventKey": "argentina-seguridad-argentina-seguridad-rechazan-excarcelar",
-      "firstSeenAt": "2026-12-25T13:23:24.950Z",
-      "lastSeenAt": "2026-12-25T13:23:24.950Z",
+      "firstSeenAt": "2026-12-25T22:38:07.915Z",
+      "lastSeenAt": "2026-12-25T22:38:07.915Z",
       "seenCount": 1
     },
     {
@@ -847,8 +848,8 @@
       "publishedAt": "Thu, 24 Dec 2026 07:15:00 +0000",
       "politicalScore": 4,
       "eventKey": "nicaragua-instituciones-nicaragua-instituciones-balneario-mare",
-      "firstSeenAt": "2026-12-25T13:23:24.950Z",
-      "lastSeenAt": "2026-12-25T13:23:24.950Z",
+      "firstSeenAt": "2026-12-25T22:38:07.915Z",
+      "lastSeenAt": "2026-12-25T22:38:07.915Z",
       "seenCount": 1
     },
     {
@@ -864,8 +865,8 @@
       "publishedAt": "Wed, 23 Dec 2026 15:01:56 +0000",
       "politicalScore": 4,
       "eventKey": "chile-probidad-chile-probidad-consejo-defensa",
-      "firstSeenAt": "2026-12-25T13:23:24.950Z",
-      "lastSeenAt": "2026-12-25T13:23:24.950Z",
+      "firstSeenAt": "2026-12-25T22:38:07.915Z",
+      "lastSeenAt": "2026-12-25T22:38:07.915Z",
       "seenCount": 1
     },
     {
@@ -881,25 +882,8 @@
       "publishedAt": "Wed, 23 Dec 2026 07:30:00 +0000",
       "politicalScore": 4,
       "eventKey": "nicaragua-instituciones-nicaragua-instituciones-2026-recuento",
-      "firstSeenAt": "2026-12-25T13:23:24.950Z",
-      "lastSeenAt": "2026-12-25T13:23:24.950Z",
-      "seenCount": 1
-    },
-    {
-      "id": "e04c763909988f1c",
-      "country": "Nicaragua",
-      "source": "Confidencial",
-      "sourceType": "Investigacion",
-      "topic": "Instituciones",
-      "priority": "Media",
-      "title": "Grupo de trabajo de la OEA sobre Nicaragua presentará sus recomendaciones en enero de 2027",
-      "summary": "Un grupo ministerial de nueve países trabaja con la Organización de Estados Americanos (OEA) para elaborar recomendaciones sobre la situación política en Nicaragua, que prevé presentar el 15 de enero de 2027. El Grupo Ministerial de Seguimiento sobre Nicaragua",
-      "url": "https://confidencial.digital/noticias/grupo-de-trabajo-de-la-oea-sobre-nicaragua-presentara-sus-recomendaciones-en-enero-de-2027/",
-      "publishedAt": "Tue, 22 Dec 2026 22:27:49 +0000",
-      "politicalScore": 4,
-      "eventKey": "nicaragua-instituciones-nicaragua-instituciones-grupo-trabajo",
-      "firstSeenAt": "2026-12-25T13:23:24.950Z",
-      "lastSeenAt": "2026-12-25T13:23:24.950Z",
+      "firstSeenAt": "2026-12-25T22:38:07.915Z",
+      "lastSeenAt": "2026-12-25T22:38:07.915Z",
       "seenCount": 1
     },
     {
@@ -915,8 +899,42 @@
       "publishedAt": "Thu, 26 Nov 2026 23:22:30 GMT",
       "politicalScore": 4,
       "eventKey": "espana-gobernabilidad-espana-gobernabilidad-debate-vicepresidentes",
-      "firstSeenAt": "2026-12-25T13:23:24.950Z",
-      "lastSeenAt": "2026-12-25T13:23:24.950Z",
+      "firstSeenAt": "2026-12-25T22:38:07.915Z",
+      "lastSeenAt": "2026-12-25T22:38:07.915Z",
+      "seenCount": 1
+    },
+    {
+      "id": "d1bc7bfea7bdf59d",
+      "country": "Colombia",
+      "source": "La Silla Vacia",
+      "sourceType": "Analisis",
+      "topic": "Gobernabilidad",
+      "priority": "Media",
+      "title": "No basta con que el Estado tenga presencia en el campo",
+      "summary": "El Estado puede estar presente en los territorios rurales sin transformar la vida de sus habitantes. Su presencia debe medirse por lo que realmente garantiza. The post No basta con que el Estado tenga presencia en el campo appeared first on La Silla Vacía .",
+      "url": "https://www.lasillavacia.com/red-de-expertos/red-rural/no-basta-con-que-el-estado-tenga-presencia-en-el-campo/",
+      "publishedAt": "Fri, 25 Dec 2026 19:00:00 +0000",
+      "politicalScore": 3,
+      "eventKey": "colombia-gobernabilidad-colombia-gobernabilidad-basta-estado",
+      "firstSeenAt": "2026-12-25T22:38:07.915Z",
+      "lastSeenAt": "2026-12-25T22:38:07.915Z",
+      "seenCount": 1
+    },
+    {
+      "id": "393300bdd04e45c3",
+      "country": "Nicaragua",
+      "source": "Confidencial",
+      "sourceType": "Investigacion",
+      "topic": "Instituciones",
+      "priority": "Media",
+      "title": "Asilo y ciudadanía: cómo ha cambiado Europa para los migrantes",
+      "summary": "El panorama migratorio en Europa ha cambiado considerablemente desde 2015, cuando más de 1.2 millones de personas solicitaron asilo en países de la Unión Europea (UE). En 2025, esa cifra había descendido a poco más de 800,000. “Ha disminuido el número de llega",
+      "url": "https://confidencial.digital/mundo/asilo-y-ciudadania-como-ha-cambiado-europa-para-los-migrantes/",
+      "publishedAt": "Fri, 25 Dec 2026 16:15:00 +0000",
+      "politicalScore": 3,
+      "eventKey": "nicaragua-instituciones-nicaragua-instituciones-asilo-ciudadania",
+      "firstSeenAt": "2026-12-25T22:38:07.915Z",
+      "lastSeenAt": "2026-12-25T22:38:07.915Z",
       "seenCount": 1
     },
     {
@@ -927,13 +945,13 @@
       "topic": "Seguridad",
       "priority": "Media",
       "title": "Papa León XIV lamenta el aumento de la violencia entre jóvenes y el egoísmo",
-      "summary": "El papa León XIV alerta que la oscuridad nos envuelve aún y exige un despetar de Las conciencias",
+      "summary": "El papa León XIV alerta que la oscuridad nos envuelve aún y exige un despetar de las conciencias",
       "url": "https://efectococuyo.com/internacionales/elon-xiv-lamenta-aumento-violencia-jovenes/",
       "publishedAt": "Fri, 25 Dec 2026 13:21:58 +0000",
       "politicalScore": 3,
       "eventKey": "venezuela-seguridad-venezuela-seguridad-papa-leon",
-      "firstSeenAt": "2026-12-25T13:23:24.950Z",
-      "lastSeenAt": "2026-12-25T13:23:24.950Z",
+      "firstSeenAt": "2026-12-25T22:38:07.915Z",
+      "lastSeenAt": "2026-12-25T22:38:07.915Z",
       "seenCount": 1
     },
     {
@@ -949,8 +967,8 @@
       "publishedAt": "Thu, 24 Dec 2026 15:06:52 +0000",
       "politicalScore": 3,
       "eventKey": "nicaragua-instituciones-nicaragua-instituciones-beatles-stones",
-      "firstSeenAt": "2026-12-25T13:23:24.950Z",
-      "lastSeenAt": "2026-12-25T13:23:24.950Z",
+      "firstSeenAt": "2026-12-25T22:38:07.915Z",
+      "lastSeenAt": "2026-12-25T22:38:07.915Z",
       "seenCount": 1
     },
     {
@@ -966,8 +984,8 @@
       "publishedAt": "Thu, 24 Dec 2026 14:20:00 +0000",
       "politicalScore": 3,
       "eventKey": "nicaragua-instituciones-nicaragua-instituciones-mesas-incompletas",
-      "firstSeenAt": "2026-12-25T13:23:24.950Z",
-      "lastSeenAt": "2026-12-25T13:23:24.950Z",
+      "firstSeenAt": "2026-12-25T22:38:07.915Z",
+      "lastSeenAt": "2026-12-25T22:38:07.915Z",
       "seenCount": 1
     },
     {
@@ -983,8 +1001,8 @@
       "publishedAt": "Thu, 24 Dec 2026 00:18:26 +0000",
       "politicalScore": 3,
       "eventKey": "nicaragua-instituciones-nicaragua-instituciones-dictadura-confisca",
-      "firstSeenAt": "2026-12-25T13:23:24.950Z",
-      "lastSeenAt": "2026-12-25T13:23:24.950Z",
+      "firstSeenAt": "2026-12-25T22:38:07.915Z",
+      "lastSeenAt": "2026-12-25T22:38:07.915Z",
       "seenCount": 1
     },
     {
@@ -1000,8 +1018,8 @@
       "publishedAt": "Wed, 23 Dec 2026 15:27:28 +0000",
       "politicalScore": 3,
       "eventKey": "nicaragua-instituciones-nicaragua-instituciones-nino-alcanzara",
-      "firstSeenAt": "2026-12-25T13:23:24.950Z",
-      "lastSeenAt": "2026-12-25T13:23:24.950Z",
+      "firstSeenAt": "2026-12-25T22:38:07.915Z",
+      "lastSeenAt": "2026-12-25T22:38:07.915Z",
       "seenCount": 1
     },
     {
@@ -1017,8 +1035,8 @@
       "publishedAt": "Wed, 23 Dec 2026 14:17:18 +0000",
       "politicalScore": 3,
       "eventKey": "chile-probidad-chile-probidad-confirma-investiga",
-      "firstSeenAt": "2026-12-25T13:23:24.950Z",
-      "lastSeenAt": "2026-12-25T13:23:24.950Z",
+      "firstSeenAt": "2026-12-25T22:38:07.915Z",
+      "lastSeenAt": "2026-12-25T22:38:07.915Z",
       "seenCount": 1
     },
     {
@@ -1034,8 +1052,8 @@
       "publishedAt": "Wed, 23 Dec 2026 13:19:33 +0000",
       "politicalScore": 3,
       "eventKey": "chile-probidad-chile-probidad-bronces-revisar",
-      "firstSeenAt": "2026-12-25T13:23:24.950Z",
-      "lastSeenAt": "2026-12-25T13:23:24.950Z",
+      "firstSeenAt": "2026-12-25T22:38:07.915Z",
+      "lastSeenAt": "2026-12-25T22:38:07.915Z",
       "seenCount": 1
     },
     {
@@ -1051,8 +1069,8 @@
       "publishedAt": "Tue, 22 Dec 2026 21:49:40 +0000",
       "politicalScore": 3,
       "eventKey": "chile-probidad-chile-probidad-mientras-todos",
-      "firstSeenAt": "2026-12-25T13:23:24.950Z",
-      "lastSeenAt": "2026-12-25T13:23:24.950Z",
+      "firstSeenAt": "2026-12-25T22:38:07.915Z",
+      "lastSeenAt": "2026-12-25T22:38:07.915Z",
       "seenCount": 1
     },
     {
@@ -1068,8 +1086,8 @@
       "publishedAt": "Tue, 22 Dec 2026 15:28:47 +0000",
       "politicalScore": 3,
       "eventKey": "chile-probidad-chile-probidad-descargas-mapocho",
-      "firstSeenAt": "2026-12-25T13:23:24.950Z",
-      "lastSeenAt": "2026-12-25T13:23:24.950Z",
+      "firstSeenAt": "2026-12-25T22:38:07.915Z",
+      "lastSeenAt": "2026-12-25T22:38:07.915Z",
       "seenCount": 1
     },
     {
@@ -1085,8 +1103,8 @@
       "publishedAt": "Tue, 22 Dec 2026 13:14:12 +0000",
       "politicalScore": 3,
       "eventKey": "chile-probidad-chile-probidad-asignaciones-parlamentarias",
-      "firstSeenAt": "2026-12-25T13:23:24.950Z",
-      "lastSeenAt": "2026-12-25T13:23:24.950Z",
+      "firstSeenAt": "2026-12-25T22:38:07.915Z",
+      "lastSeenAt": "2026-12-25T22:38:07.915Z",
       "seenCount": 1
     },
     {
@@ -1102,25 +1120,8 @@
       "publishedAt": "Mon, 21 Dec 2026 15:20:55 +0000",
       "politicalScore": 3,
       "eventKey": "chile-probidad-chile-probidad-contaminacion-mapocho",
-      "firstSeenAt": "2026-12-25T13:23:24.950Z",
-      "lastSeenAt": "2026-12-25T13:23:24.950Z",
-      "seenCount": 1
-    },
-    {
-      "id": "ca74c023afa8a304",
-      "country": "Chile",
-      "source": "CIPER",
-      "sourceType": "Investigacion",
-      "topic": "Probidad",
-      "priority": "Media",
-      "title": "Gratuidad universitaria: corregir el diseño para defender el derecho",
-      "summary": "La entrada Gratuidad universitaria: corregir el diseño para defender el derecho se publicó primero en CIPER Chile .",
-      "url": "https://www.ciperchile.cl/2026/12/21/gratuidad-universitaria-corregir-el-diseno-para-defender-el-derecho/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=gratuidad-universitaria-corregir-el-diseno-para-defender-el-derecho",
-      "publishedAt": "Mon, 21 Dec 2026 15:16:19 +0000",
-      "politicalScore": 3,
-      "eventKey": "chile-probidad-chile-probidad-gratuidad-universitaria",
-      "firstSeenAt": "2026-12-25T13:23:24.950Z",
-      "lastSeenAt": "2026-12-25T13:23:24.950Z",
+      "firstSeenAt": "2026-12-25T22:38:07.915Z",
+      "lastSeenAt": "2026-12-25T22:38:07.915Z",
       "seenCount": 1
     }
   ]
