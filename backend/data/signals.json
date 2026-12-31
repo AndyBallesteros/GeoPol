@@ -1,19 +1,23 @@
 {
-  "generatedAt": "2026-12-31T05:43:29.636Z",
-  "count": 66,
+  "generatedAt": "2026-12-31T14:08:10.627Z",
+  "count": 60,
   "failures": [
+    {
+      "source": "efecto-cocuyo-venezuela",
+      "error": "403 Forbidden"
+    },
     {
       "source": "primicias-ecuador",
       "error": "Maximum nested tags exceeded"
     }
   ],
   "stats": {
-    "generatedAt": "2026-12-31T05:43:29.636Z",
-    "activeSignals": 66,
-    "archiveSignals": 124,
-    "countriesCovered": 9,
-    "highPrioritySignals": 18,
-    "averagePoliticalScore": 5.48
+    "generatedAt": "2026-12-31T14:08:10.627Z",
+    "activeSignals": 60,
+    "archiveSignals": 118,
+    "countriesCovered": 8,
+    "highPrioritySignals": 17,
+    "averagePoliticalScore": 5.55
   },
   "briefings": [
     {
@@ -34,8 +38,8 @@
     {
       "country": "Nicaragua",
       "priority": "Alta",
-      "leadTitle": "Asamblea aprueba reforma que subordina al Fomav a la “rectoría” del MTI",
-      "leadUrl": "https://confidencial.digital/noticias/asamblea-aprueba-reforma-que-subordina-al-fomav-a-la-rectoria-del-mti/",
+      "leadTitle": "México, entre Cuba y Estados Unidos",
+      "leadUrl": "https://confidencial.digital/opinion/mexico-entre-cuba-y-estados-unidos/",
       "focusTopics": [
         "Instituciones",
         "Seguridad"
@@ -49,7 +53,7 @@
     {
       "country": "Argentina",
       "priority": "Alta",
-      "leadTitle": "Fuerte cruce entre Javier Milei y Gerardo Zamora por un viejo video del presidente bailando en Estados Unidos",
+      "leadTitle": "Fuerte cruce entre Javier Milei y Gerardo Zamora por un video viejo que publicó el senador del Presidente en Estados Unidos",
       "leadUrl": "https://www.lanacion.com.ar/politica/fuerte-cruce-entre-javier-milei-y-gerardo-zamora-por-un-viejo-video-del-presidente-bailando-en-nid30122026/",
       "focusTopics": [
         "Economia politica",
@@ -65,35 +69,19 @@
     {
       "country": "Espana",
       "priority": "Alta",
-      "leadTitle": "Presidentes del PP anticipan sus exigencias al Gobierno de Feijóo",
-      "leadUrl": "https://www.elmundo.es/espana/2026/12/31/6b354eb6e4d4d8b3068b4591.html",
+      "leadTitle": "Covite advierte que los 258 actos de apoyo a ETA en 2026 son el \"caldo de cultivo\" de los nuevos actos de violencia en Euskadi",
+      "leadUrl": "https://www.elmundo.es/pais-vasco/2026/12/30/6b34f654fdddffce758b45a1.html",
       "focusTopics": [
-        "Gobernabilidad",
         "Seguridad",
-        "Diplomacia"
+        "Diplomacia",
+        "Gobernabilidad"
       ],
       "topSources": [
         "El Mundo",
         "El Pais"
       ],
-      "signalCount": 6,
-      "summary": "Foco en Gobernabilidad, Seguridad, Diplomacia. Vigilar El Mundo y El Mundo."
-    },
-    {
-      "country": "Colombia",
-      "priority": "Alta",
-      "leadTitle": "Las inocentadas del 2026",
-      "leadUrl": "https://www.lasillavacia.com/silla-nacional/las-inocentadas-del-2026/",
-      "focusTopics": [
-        "Elecciones",
-        "Gobernabilidad",
-        "Seguridad"
-      ],
-      "topSources": [
-        "La Silla Vacia"
-      ],
       "signalCount": 5,
-      "summary": "Foco en Elecciones, Gobernabilidad, Seguridad. Vigilar La Silla Vacia y La Silla Vacia."
+      "summary": "Foco en Seguridad, Diplomacia, Gobernabilidad. Vigilar El Mundo y El Pais."
     },
     {
       "country": "Uruguay",
@@ -142,19 +130,19 @@
       "summary": "Foco en Economia politica, Seguridad, Sociedad. Vigilar 14ymedio y 14ymedio."
     },
     {
-      "country": "Venezuela",
+      "country": "Colombia",
       "priority": "Media",
-      "leadTitle": "Acceso a la Justicia alerta sobre reimpresión de decreto de indulto en Venezuela que modifica lista de algunos beneficiarios",
-      "leadUrl": "https://efectococuyo.com/la-humanidad/acceso-a-la-justicia-alerta-sobre-reimpresion-de-decreto-de-indulto-en-venezuela-que-modifica-lista-de-algunos-beneficiarios/",
+      "leadTitle": "Lo mejor del periodismo de La Silla Vacía en 2026",
+      "leadUrl": "https://www.lasillavacia.com/silla-nacional/lo-mejor-del-periodismo-de-la-silla-vacia-en-2026/",
       "focusTopics": [
-        "Instituciones",
-        "Diplomacia"
+        "Gobernabilidad",
+        "Seguridad"
       ],
       "topSources": [
-        "Efecto Cocuyo"
+        "La Silla Vacia"
       ],
       "signalCount": 4,
-      "summary": "Foco en Instituciones, Diplomacia. Vigilar Efecto Cocuyo y Efecto Cocuyo."
+      "summary": "Foco en Gobernabilidad, Seguridad. Vigilar La Silla Vacia y La Silla Vacia."
     }
   ],
   "signals": [
@@ -165,14 +153,14 @@
       "sourceType": "Generalista",
       "topic": "Economia politica",
       "priority": "Alta",
-      "title": "Fuerte cruce entre Javier Milei y Gerardo Zamora por un viejo video del presidente bailando en Estados Unidos",
-      "summary": "El senador había acusado al mandatario de participar de un presunto festejo mientras temporales e inundaciones azotan al Litoral argentino; las imágenes datan de marzo",
+      "title": "Fuerte cruce entre Javier Milei y Gerardo Zamora por un video viejo que publicó el senador del Presidente en Estados Unidos",
+      "summary": "El exgobernador acusó falsamente al primer mandatario de estar esta semana bailando mientras las inundaciones azotan al Litoral argentino; las imágenes eran de marzo pasado",
       "url": "https://www.lanacion.com.ar/politica/fuerte-cruce-entre-javier-milei-y-gerardo-zamora-por-un-viejo-video-del-presidente-bailando-en-nid30122026/",
       "publishedAt": "Wed, 30 Dec 2026 22:30:49 +0000",
       "politicalScore": 13,
       "eventKey": "argentina-economia-politica-argentina-economia-politica-fuerte",
-      "firstSeenAt": "2026-12-31T05:43:29.636Z",
-      "lastSeenAt": "2026-12-31T05:43:29.636Z",
+      "firstSeenAt": "2026-12-31T14:08:10.627Z",
+      "lastSeenAt": "2026-12-31T14:08:10.627Z",
       "seenCount": 1
     },
     {
@@ -188,8 +176,8 @@
       "publishedAt": "Thu, 31 Dec 2026 03:09:02 +0000",
       "politicalScore": 12,
       "eventKey": "argentina-seguridad-argentina-seguridad-senador-formoseno",
-      "firstSeenAt": "2026-12-31T05:43:29.636Z",
-      "lastSeenAt": "2026-12-31T05:43:29.636Z",
+      "firstSeenAt": "2026-12-31T14:08:10.627Z",
+      "lastSeenAt": "2026-12-31T14:08:10.627Z",
       "seenCount": 1
     },
     {
@@ -200,13 +188,13 @@
       "topic": "Diplomacia",
       "priority": "Alta",
       "title": "El Gobierno cerró su mejor año en el Congreso, con un 70% de leyes propias y un récord en comparación con gestiones anteriores",
-      "summary": "De las 55 leyes sancionadas en 2026, 39 fueron proyectos del Poder Ejecutivo; fue una cifra superior a la que logró en 2024 y 2025",
+      "summary": "De las 55 sancionadas en 2026, 39 fueron proyectos del Poder Ejecutivo; fue una cifra superior a la que logró en 2024 y 2025",
       "url": "https://www.lanacion.com.ar/politica/el-gobierno-cerro-su-mejor-ano-en-el-congreso-con-un-70-de-leyes-propias-y-un-record-en-comparacion-nid30122026/",
       "publishedAt": "Wed, 30 Dec 2026 22:17:45 +0000",
       "politicalScore": 12,
       "eventKey": "argentina-diplomacia-argentina-diplomacia-gobierno-cerro",
-      "firstSeenAt": "2026-12-31T05:43:29.636Z",
-      "lastSeenAt": "2026-12-31T05:43:29.636Z",
+      "firstSeenAt": "2026-12-31T14:08:10.627Z",
+      "lastSeenAt": "2026-12-31T14:08:10.627Z",
       "seenCount": 1
     },
     {
@@ -222,8 +210,8 @@
       "publishedAt": "Tue, 29 Dec 2026 23:00:36 +0000",
       "politicalScore": 12,
       "eventKey": "chile-economia-politica-chile-economia-politica-tribunal",
-      "firstSeenAt": "2026-12-31T05:43:29.636Z",
-      "lastSeenAt": "2026-12-31T05:43:29.636Z",
+      "firstSeenAt": "2026-12-31T14:08:10.627Z",
+      "lastSeenAt": "2026-12-31T14:08:10.627Z",
       "seenCount": 1
     },
     {
@@ -239,8 +227,8 @@
       "publishedAt": "Thu, 31 Dec 2026 00:50:58 -0300",
       "politicalScore": 11,
       "eventKey": "uruguay-seguridad-uruguay-seguridad-aprobacion-gobierno",
-      "firstSeenAt": "2026-12-31T05:43:29.636Z",
-      "lastSeenAt": "2026-12-31T05:43:29.636Z",
+      "firstSeenAt": "2026-12-31T14:08:10.627Z",
+      "lastSeenAt": "2026-12-31T14:08:10.627Z",
       "seenCount": 1
     },
     {
@@ -256,8 +244,8 @@
       "publishedAt": "Wed, 30 Dec 2026 20:39:14 +0000",
       "politicalScore": 11,
       "eventKey": "argentina-economia-politica-argentina-economia-politica-pese",
-      "firstSeenAt": "2026-12-31T05:43:29.636Z",
-      "lastSeenAt": "2026-12-31T05:43:29.636Z",
+      "firstSeenAt": "2026-12-31T14:08:10.627Z",
+      "lastSeenAt": "2026-12-31T14:08:10.627Z",
       "seenCount": 1
     },
     {
@@ -273,25 +261,25 @@
       "publishedAt": "Thu, 31 Dec 2026 00:54:48 -0300",
       "politicalScore": 10,
       "eventKey": "uruguay-elecciones-uruguay-elecciones-terreno-ganado",
-      "firstSeenAt": "2026-12-31T05:43:29.636Z",
-      "lastSeenAt": "2026-12-31T05:43:29.636Z",
+      "firstSeenAt": "2026-12-31T14:08:10.627Z",
+      "lastSeenAt": "2026-12-31T14:08:10.627Z",
       "seenCount": 1
     },
     {
-      "id": "6aac9bd2fdff8973",
-      "country": "Colombia",
-      "source": "La Silla Vacia",
-      "sourceType": "Analisis",
-      "topic": "Elecciones",
+      "id": "3825263e6903ccbc",
+      "country": "Argentina",
+      "source": "La Nacion",
+      "sourceType": "Generalista",
+      "topic": "Economia politica",
       "priority": "Alta",
-      "title": "Las inocentadas del 2026",
-      "summary": "Entre promesas electorales, políticos en busca de votos y la llegada del nuevo gobierno de Abelardo de la Espriella, el 2026 dejó distintas escenas que parecen una inocentada, pero que pasaron realmente. The post Las inocentadas del 2026 appeared first on La S",
-      "url": "https://www.lasillavacia.com/silla-nacional/las-inocentadas-del-2026/",
-      "publishedAt": "Mon, 28 Dec 2026 22:36:53 +0000",
-      "politicalScore": 10,
-      "eventKey": "colombia-elecciones-colombia-elecciones-inocentadas-2026",
-      "firstSeenAt": "2026-12-31T05:43:29.636Z",
-      "lastSeenAt": "2026-12-31T05:43:29.636Z",
+      "title": "Javier López Biscayart: el juez que inhibió a Adorni fue el primero que investigó al kirchnerismo y ningún presidente lo quiso ascender",
+      "summary": "Es magistrado en lo penal económico desde la creación de ese fuero; levantó la feria judicial para avanzar con la causa contra el exjefe de Gabinete por evasión",
+      "url": "https://www.lanacion.com.ar/politica/javier-lopez-biscayart-el-juez-que-inhibio-a-adorni-fue-el-primero-que-investigo-al-kirchnerismo-y-nid31122026/",
+      "publishedAt": "Thu, 31 Dec 2026 12:10:58 +0000",
+      "politicalScore": 9,
+      "eventKey": "argentina-economia-politica-argentina-economia-politica-javier",
+      "firstSeenAt": "2026-12-31T14:08:10.627Z",
+      "lastSeenAt": "2026-12-31T14:08:10.627Z",
       "seenCount": 1
     },
     {
@@ -307,25 +295,25 @@
       "publishedAt": "Wed, 30 Dec 2026 22:55:23 +0000",
       "politicalScore": 9,
       "eventKey": "peru-gobernabilidad-peru-gobernabilidad-ministerio-educacion",
-      "firstSeenAt": "2026-12-31T05:43:29.636Z",
-      "lastSeenAt": "2026-12-31T05:43:29.636Z",
+      "firstSeenAt": "2026-12-31T14:08:10.627Z",
+      "lastSeenAt": "2026-12-31T14:08:10.627Z",
       "seenCount": 1
     },
     {
-      "id": "97ad2349f4f8a1c2",
-      "country": "Argentina",
-      "source": "La Nacion",
-      "sourceType": "Generalista",
-      "topic": "Seguridad",
+      "id": "0c7c0d5c7f2e6ec5",
+      "country": "Nicaragua",
+      "source": "Confidencial",
+      "sourceType": "Investigacion",
+      "topic": "Instituciones",
       "priority": "Alta",
-      "title": "Con el apoyo a Trump por el ataque a Cuba, el Gobierno queda aislado en los organismos internacionales y el Mercosur",
-      "summary": "Milei fue uno de los pocos mandatarios presentes en Mar a Lago; la ONU, la OEA y el Parlasur condenaron el uso de la violencia, y Brasil se alió con Canadá y México para repudiar el ataque",
-      "url": "https://www.lanacion.com.ar/politica/con-el-apoyo-a-donald-trump-por-el-ataque-a-cuba-el-gobierno-queda-aislado-en-los-organismos-nid30122026/",
-      "publishedAt": "Wed, 30 Dec 2026 19:04:40 +0000",
-      "politicalScore": 9,
-      "eventKey": "argentina-seguridad-argentina-seguridad-apoyo-trump",
-      "firstSeenAt": "2026-12-31T05:43:29.636Z",
-      "lastSeenAt": "2026-12-31T05:43:29.636Z",
+      "title": "México, entre Cuba y Estados Unidos",
+      "summary": "México estaba inmerso en el conflicto entre Cuba y Estados Unidos el año pasado. Tras el ataque de este lunes a La Habana, la luz de los reflectores sube de intensidad. En 2025 México aumentó los envíos de petróleo a la isla, que había iniciado el presidente A",
+      "url": "https://confidencial.digital/opinion/mexico-entre-cuba-y-estados-unidos/",
+      "publishedAt": "Thu, 31 Dec 2026 06:05:00 +0000",
+      "politicalScore": 8,
+      "eventKey": "nicaragua-instituciones-nicaragua-instituciones-mexico-cuba",
+      "firstSeenAt": "2026-12-31T14:08:10.627Z",
+      "lastSeenAt": "2026-12-31T14:08:10.627Z",
       "seenCount": 1
     },
     {
@@ -341,8 +329,8 @@
       "publishedAt": "Wed, 30 Dec 2026 12:50:13 +0000",
       "politicalScore": 8,
       "eventKey": "peru-economia-politica-peru-economia-politica-oficializan",
-      "firstSeenAt": "2026-12-31T05:43:29.636Z",
-      "lastSeenAt": "2026-12-31T05:43:29.636Z",
+      "firstSeenAt": "2026-12-31T14:08:10.627Z",
+      "lastSeenAt": "2026-12-31T14:08:10.627Z",
       "seenCount": 1
     },
     {
@@ -358,8 +346,8 @@
       "publishedAt": "Tue, 29 Dec 2026 17:30:28 +0000",
       "politicalScore": 8,
       "eventKey": "chile-instituciones-chile-instituciones-medio-recortes",
-      "firstSeenAt": "2026-12-31T05:43:29.636Z",
-      "lastSeenAt": "2026-12-31T05:43:29.636Z",
+      "firstSeenAt": "2026-12-31T14:08:10.627Z",
+      "lastSeenAt": "2026-12-31T14:08:10.627Z",
       "seenCount": 1
     },
     {
@@ -375,8 +363,8 @@
       "publishedAt": "Thu, 31 Dec 2026 00:26:27 +0000",
       "politicalScore": 7,
       "eventKey": "argentina-economia-politica-argentina-economia-politica-gobernador",
-      "firstSeenAt": "2026-12-31T05:43:29.636Z",
-      "lastSeenAt": "2026-12-31T05:43:29.636Z",
+      "firstSeenAt": "2026-12-31T14:08:10.627Z",
+      "lastSeenAt": "2026-12-31T14:08:10.627Z",
       "seenCount": 1
     },
     {
@@ -392,8 +380,8 @@
       "publishedAt": "Tue, 29 Dec 2026 20:08:26 +0000",
       "politicalScore": 7,
       "eventKey": "nicaragua-instituciones-nicaragua-instituciones-asamblea-aprueba",
-      "firstSeenAt": "2026-12-31T05:43:29.636Z",
-      "lastSeenAt": "2026-12-31T05:43:29.636Z",
+      "firstSeenAt": "2026-12-31T14:08:10.627Z",
+      "lastSeenAt": "2026-12-31T14:08:10.627Z",
       "seenCount": 1
     },
     {
@@ -409,25 +397,8 @@
       "publishedAt": "Tue, 29 Dec 2026 17:14:47 +0000",
       "politicalScore": 7,
       "eventKey": "nicaragua-seguridad-nicaragua-seguridad-espriella-denuncia",
-      "firstSeenAt": "2026-12-31T05:43:29.636Z",
-      "lastSeenAt": "2026-12-31T05:43:29.636Z",
-      "seenCount": 1
-    },
-    {
-      "id": "d665c43bab550031",
-      "country": "Espana",
-      "source": "El Mundo",
-      "sourceType": "Generalista",
-      "topic": "Gobernabilidad",
-      "priority": "Alta",
-      "title": "Presidentes del PP anticipan sus exigencias al Gobierno de Feijóo",
-      "summary": "Los dirigentes de Baleares, Murcia y Galicia celebran el \"cambio de rumbo\" en España&nbsp; Leer",
-      "url": "https://www.elmundo.es/espana/2026/12/31/6b354eb6e4d4d8b3068b4591.html",
-      "publishedAt": "Thu, 31 Dec 2026 01:18:34 +0100",
-      "politicalScore": 6,
-      "eventKey": "espana-gobernabilidad-espana-gobernabilidad-presidentes-anticipan",
-      "firstSeenAt": "2026-12-31T05:43:29.636Z",
-      "lastSeenAt": "2026-12-31T05:43:29.636Z",
+      "firstSeenAt": "2026-12-31T14:08:10.627Z",
+      "lastSeenAt": "2026-12-31T14:08:10.627Z",
       "seenCount": 1
     },
     {
@@ -443,8 +414,8 @@
       "publishedAt": "Wed, 30 Dec 2026 13:43:25 +0100",
       "politicalScore": 5,
       "eventKey": "espana-seguridad-espana-seguridad-covite-advierte",
-      "firstSeenAt": "2026-12-31T05:43:29.636Z",
-      "lastSeenAt": "2026-12-31T05:43:29.636Z",
+      "firstSeenAt": "2026-12-31T14:08:10.627Z",
+      "lastSeenAt": "2026-12-31T14:08:10.627Z",
       "seenCount": 1
     },
     {
@@ -460,8 +431,25 @@
       "publishedAt": "Tue, 29 Dec 2026 06:15:00 +0000",
       "politicalScore": 5,
       "eventKey": "nicaragua-seguridad-nicaragua-seguridad-cuenta-regresiva",
-      "firstSeenAt": "2026-12-31T05:43:29.636Z",
-      "lastSeenAt": "2026-12-31T05:43:29.636Z",
+      "firstSeenAt": "2026-12-31T14:08:10.627Z",
+      "lastSeenAt": "2026-12-31T14:08:10.627Z",
+      "seenCount": 1
+    },
+    {
+      "id": "79aa4dfc5f10de00",
+      "country": "Argentina",
+      "source": "La Nacion",
+      "sourceType": "Generalista",
+      "topic": "Economia politica",
+      "priority": "Media",
+      "title": "Milei habló con el nuevo primer ministro de Israel tras la salida de Netanyahu",
+      "summary": "Ambos mantuvieron una conversación y tocaron temas como la lucha contra el terrorismo, antisemitismo y la soberanía de las Islas Malvinas",
+      "url": "https://www.lanacion.com.ar/politica/milei-hablo-con-el-nuevo-primer-ministro-de-israel-tras-la-salida-de-netanyahu-nid31122026/",
+      "publishedAt": "Thu, 31 Dec 2026 13:55:32 +0000",
+      "politicalScore": 6,
+      "eventKey": "argentina-economia-politica-argentina-economia-politica-milei",
+      "firstSeenAt": "2026-12-31T14:08:10.627Z",
+      "lastSeenAt": "2026-12-31T14:08:10.627Z",
       "seenCount": 1
     },
     {
@@ -477,8 +465,8 @@
       "publishedAt": "Thu, 31 Dec 2026 00:53:30 -0300",
       "politicalScore": 6,
       "eventKey": "uruguay-elecciones-uruguay-elecciones-siguen-cautela",
-      "firstSeenAt": "2026-12-31T05:43:29.636Z",
-      "lastSeenAt": "2026-12-31T05:43:29.636Z",
+      "firstSeenAt": "2026-12-31T14:08:10.627Z",
+      "lastSeenAt": "2026-12-31T14:08:10.627Z",
       "seenCount": 1
     },
     {
@@ -494,25 +482,8 @@
       "publishedAt": "Wed, 30 Dec 2026 21:22:01 +0000",
       "politicalScore": 6,
       "eventKey": "argentina-economia-politica-argentina-economia-politica-ordenan",
-      "firstSeenAt": "2026-12-31T05:43:29.636Z",
-      "lastSeenAt": "2026-12-31T05:43:29.636Z",
-      "seenCount": 1
-    },
-    {
-      "id": "95b9a9ffd1a24549",
-      "country": "Argentina",
-      "source": "La Nacion",
-      "sourceType": "Generalista",
-      "topic": "Instituciones",
-      "priority": "Media",
-      "title": "La justicia suspendió la derogación del estatuto del periodista",
-      "summary": "La medida se tomó a dos días de la entrada en vigor de la anulación; no apunta a la discusión de fondo",
-      "url": "https://www.lanacion.com.ar/politica/la-justicia-suspendio-la-derogacion-del-estatuto-del-periodista-nid30122026/",
-      "publishedAt": "Wed, 30 Dec 2026 19:31:22 +0000",
-      "politicalScore": 6,
-      "eventKey": "argentina-instituciones-argentina-instituciones-justicia-suspendio",
-      "firstSeenAt": "2026-12-31T05:43:29.636Z",
-      "lastSeenAt": "2026-12-31T05:43:29.636Z",
+      "firstSeenAt": "2026-12-31T14:08:10.627Z",
+      "lastSeenAt": "2026-12-31T14:08:10.627Z",
       "seenCount": 1
     },
     {
@@ -528,8 +499,8 @@
       "publishedAt": "Tue, 29 Dec 2026 21:07:17 +0000",
       "politicalScore": 6,
       "eventKey": "nicaragua-seguridad-nicaragua-seguridad-secretario-general",
-      "firstSeenAt": "2026-12-31T05:43:29.636Z",
-      "lastSeenAt": "2026-12-31T05:43:29.636Z",
+      "firstSeenAt": "2026-12-31T14:08:10.627Z",
+      "lastSeenAt": "2026-12-31T14:08:10.627Z",
       "seenCount": 1
     },
     {
@@ -545,8 +516,25 @@
       "publishedAt": "Mon, 28 Dec 2026 07:20:00 +0000",
       "politicalScore": 6,
       "eventKey": "nicaragua-diplomacia-nicaragua-diplomacia-nadie-habla",
-      "firstSeenAt": "2026-12-31T05:43:29.636Z",
-      "lastSeenAt": "2026-12-31T05:43:29.636Z",
+      "firstSeenAt": "2026-12-31T14:08:10.627Z",
+      "lastSeenAt": "2026-12-31T14:08:10.627Z",
+      "seenCount": 1
+    },
+    {
+      "id": "36d3709b9c28cde0",
+      "country": "Nicaragua",
+      "source": "Confidencial",
+      "sourceType": "Investigacion",
+      "topic": "Instituciones",
+      "priority": "Media",
+      "title": "El Papa León XIV y el despertar de la conciencia en Nicaragua",
+      "summary": "El mensaje de Navidad del Papa León XIV lamenta el estado en el que la humanidad se encuentra, algo a lo que nos hemos referido como el paso del daño colateral al daño descartable. En sus palabras, el Papa reconoce que la luz brilla en las tinieblas y éstas no",
+      "url": "https://confidencial.digital/opinion/el-papa-leon-xiv-y-el-despertar-de-la-conciencia-en-nicaragua/",
+      "publishedAt": "Thu, 31 Dec 2026 06:30:00 +0000",
+      "politicalScore": 5,
+      "eventKey": "nicaragua-instituciones-nicaragua-instituciones-papa-leon",
+      "firstSeenAt": "2026-12-31T14:08:10.627Z",
+      "lastSeenAt": "2026-12-31T14:08:10.627Z",
       "seenCount": 1
     },
     {
@@ -562,8 +550,8 @@
       "publishedAt": "Thu, 31 Dec 2026 04:30:01 GMT",
       "politicalScore": 5,
       "eventKey": "espana-diplomacia-espana-diplomacia-discurso-migratorio",
-      "firstSeenAt": "2026-12-31T05:43:29.636Z",
-      "lastSeenAt": "2026-12-31T05:43:29.636Z",
+      "firstSeenAt": "2026-12-31T14:08:10.627Z",
+      "lastSeenAt": "2026-12-31T14:08:10.627Z",
       "seenCount": 1
     },
     {
@@ -579,8 +567,8 @@
       "publishedAt": "Wed, 30 Dec 2026 22:30:18 +0000",
       "politicalScore": 5,
       "eventKey": "nicaragua-seguridad-nicaragua-seguridad-loteria-nacional",
-      "firstSeenAt": "2026-12-31T05:43:29.636Z",
-      "lastSeenAt": "2026-12-31T05:43:29.636Z",
+      "firstSeenAt": "2026-12-31T14:08:10.627Z",
+      "lastSeenAt": "2026-12-31T14:08:10.627Z",
       "seenCount": 1
     },
     {
@@ -596,25 +584,8 @@
       "publishedAt": "Wed, 30 Dec 2026 19:35:29 +0000",
       "politicalScore": 5,
       "eventKey": "chile-economia-politica-chile-economia-politica-fiscal",
-      "firstSeenAt": "2026-12-31T05:43:29.636Z",
-      "lastSeenAt": "2026-12-31T05:43:29.636Z",
-      "seenCount": 1
-    },
-    {
-      "id": "744b9f9943ea66b3",
-      "country": "Venezuela",
-      "source": "Efecto Cocuyo",
-      "sourceType": "Digital",
-      "topic": "Instituciones",
-      "priority": "Media",
-      "title": "Acceso a la Justicia alerta sobre reimpresión de decreto de indulto en Venezuela que modifica lista de algunos beneficiarios",
-      "summary": "Nuevo documento excluye a 9 indultados y los cambia por otras 9 personas",
-      "url": "https://efectococuyo.com/la-humanidad/acceso-a-la-justicia-alerta-sobre-reimpresion-de-decreto-de-indulto-en-venezuela-que-modifica-lista-de-algunos-beneficiarios/",
-      "publishedAt": "Wed, 30 Dec 2026 15:59:26 +0000",
-      "politicalScore": 5,
-      "eventKey": "venezuela-instituciones-venezuela-instituciones-acceso-justicia",
-      "firstSeenAt": "2026-12-31T05:43:29.636Z",
-      "lastSeenAt": "2026-12-31T05:43:29.636Z",
+      "firstSeenAt": "2026-12-31T14:08:10.627Z",
+      "lastSeenAt": "2026-12-31T14:08:10.627Z",
       "seenCount": 1
     },
     {
@@ -630,8 +601,8 @@
       "publishedAt": "Wed, 30 Dec 2026 13:21:11 +0100",
       "politicalScore": 5,
       "eventKey": "espana-gobernabilidad-espana-gobernabilidad-sanchez-viaja",
-      "firstSeenAt": "2026-12-31T05:43:29.636Z",
-      "lastSeenAt": "2026-12-31T05:43:29.636Z",
+      "firstSeenAt": "2026-12-31T14:08:10.627Z",
+      "lastSeenAt": "2026-12-31T14:08:10.627Z",
       "seenCount": 1
     },
     {
@@ -647,8 +618,8 @@
       "publishedAt": "Wed, 30 Dec 2026 09:29:41 +0000",
       "politicalScore": 5,
       "eventKey": "cuba-economia-politica-cuba-economia-politica-ernesto",
-      "firstSeenAt": "2026-12-31T05:43:29.636Z",
-      "lastSeenAt": "2026-12-31T05:43:29.636Z",
+      "firstSeenAt": "2026-12-31T14:08:10.627Z",
+      "lastSeenAt": "2026-12-31T14:08:10.627Z",
       "seenCount": 1
     },
     {
@@ -664,8 +635,8 @@
       "publishedAt": "Wed, 30 Dec 2026 06:30:00 +0000",
       "politicalScore": 5,
       "eventKey": "nicaragua-seguridad-nicaragua-seguridad-plan-habana",
-      "firstSeenAt": "2026-12-31T05:43:29.636Z",
-      "lastSeenAt": "2026-12-31T05:43:29.636Z",
+      "firstSeenAt": "2026-12-31T14:08:10.627Z",
+      "lastSeenAt": "2026-12-31T14:08:10.627Z",
       "seenCount": 1
     },
     {
@@ -681,8 +652,8 @@
       "publishedAt": "Wed, 30 Dec 2026 06:15:00 +0000",
       "politicalScore": 5,
       "eventKey": "nicaragua-instituciones-nicaragua-instituciones-cuba-trump",
-      "firstSeenAt": "2026-12-31T05:43:29.636Z",
-      "lastSeenAt": "2026-12-31T05:43:29.636Z",
+      "firstSeenAt": "2026-12-31T14:08:10.627Z",
+      "lastSeenAt": "2026-12-31T14:08:10.627Z",
       "seenCount": 1
     },
     {
@@ -698,8 +669,8 @@
       "publishedAt": "Wed, 30 Dec 2026 06:04:00 +0000",
       "politicalScore": 5,
       "eventKey": "colombia-gobernabilidad-colombia-gobernabilidad-mejor-periodismo",
-      "firstSeenAt": "2026-12-31T05:43:29.636Z",
-      "lastSeenAt": "2026-12-31T05:43:29.636Z",
+      "firstSeenAt": "2026-12-31T14:08:10.627Z",
+      "lastSeenAt": "2026-12-31T14:08:10.627Z",
       "seenCount": 1
     },
     {
@@ -715,25 +686,8 @@
       "publishedAt": "Tue, 29 Dec 2026 22:56:26 +0000",
       "politicalScore": 5,
       "eventKey": "chile-probidad-chile-probidad-horas-capital",
-      "firstSeenAt": "2026-12-31T05:43:29.636Z",
-      "lastSeenAt": "2026-12-31T05:43:29.636Z",
-      "seenCount": 1
-    },
-    {
-      "id": "9a0c2f7cc72b4a12",
-      "country": "Venezuela",
-      "source": "Efecto Cocuyo",
-      "sourceType": "Digital",
-      "topic": "Diplomacia",
-      "priority": "Media",
-      "title": "Nuevo TSJ: Poder Ciudadano tiene 10 días para depurar lista de 680 aspirantes",
-      "summary": "Comité de Postulaciones Judiciales entregó los expedientes al Poder Ciudadano el lunes 28 de diciembre",
-      "url": "https://efectococuyo.com/politica/nuevo-tsj-poder-ciudadano-tiene-10-dias-para-depurar-lista-de-680-aspirantes/",
-      "publishedAt": "Tue, 29 Dec 2026 18:48:45 +0000",
-      "politicalScore": 5,
-      "eventKey": "venezuela-diplomacia-venezuela-diplomacia-nuevo-poder",
-      "firstSeenAt": "2026-12-31T05:43:29.636Z",
-      "lastSeenAt": "2026-12-31T05:43:29.636Z",
+      "firstSeenAt": "2026-12-31T14:08:10.627Z",
+      "lastSeenAt": "2026-12-31T14:08:10.627Z",
       "seenCount": 1
     },
     {
@@ -749,8 +703,8 @@
       "publishedAt": "Tue, 29 Dec 2026 13:44:01 GMT",
       "politicalScore": 5,
       "eventKey": "espana-elecciones-espana-elecciones-designa-feijoo",
-      "firstSeenAt": "2026-12-31T05:43:29.636Z",
-      "lastSeenAt": "2026-12-31T05:43:29.636Z",
+      "firstSeenAt": "2026-12-31T14:08:10.627Z",
+      "lastSeenAt": "2026-12-31T14:08:10.627Z",
       "seenCount": 1
     },
     {
@@ -766,25 +720,25 @@
       "publishedAt": "Tue, 29 Dec 2026 13:00:44 +0000",
       "politicalScore": 5,
       "eventKey": "colombia-seguridad-colombia-seguridad-estados-unidos",
-      "firstSeenAt": "2026-12-31T05:43:29.636Z",
-      "lastSeenAt": "2026-12-31T05:43:29.636Z",
+      "firstSeenAt": "2026-12-31T14:08:10.627Z",
+      "lastSeenAt": "2026-12-31T14:08:10.627Z",
       "seenCount": 1
     },
     {
-      "id": "77dfe1592e7cc390",
-      "country": "Colombia",
-      "source": "La Silla Vacia",
-      "sourceType": "Analisis",
-      "topic": "Elecciones",
+      "id": "737f17a7adcc5717",
+      "country": "Argentina",
+      "source": "La Nacion",
+      "sourceType": "Generalista",
+      "topic": "Economia politica",
       "priority": "Media",
-      "title": "Las cifras extremas que marcaron el 2026",
-      "summary": "La elección presidencial más reñida, el terremoto más fuerte del siglo y el año con más ataques de drones. Datos que cambiaron a Colombia. The post Las cifras extremas que marcaron el 2026 appeared first on La Silla Vacía .",
-      "url": "https://www.lasillavacia.com/silla-nacional/las-cifras-extremas-que-marcaron-el-2026/",
-      "publishedAt": "Tue, 29 Dec 2026 06:00:00 +0000",
-      "politicalScore": 5,
-      "eventKey": "colombia-elecciones-colombia-elecciones-cifras-extremas",
-      "firstSeenAt": "2026-12-31T05:43:29.636Z",
-      "lastSeenAt": "2026-12-31T05:43:29.636Z",
+      "title": "El intendente de Posadas desafía al gobernador Passalacqua: “Misiones necesita cambiar su rumbo”",
+      "summary": "Leonardo Stelatto encamina su candidatura para disputar el máximo sillón provincial; habla de un “gran acuerdo” para enfrentar los “problemas que esperan soluciones”",
+      "url": "https://www.lanacion.com.ar/politica/el-intendente-de-posadas-desafia-al-gobernador-passalacqua-misiones-necesita-cambiar-su-rumbo-nid31122026/",
+      "publishedAt": "Thu, 31 Dec 2026 13:39:06 +0000",
+      "politicalScore": 4,
+      "eventKey": "argentina-economia-politica-argentina-economia-politica-intendente",
+      "firstSeenAt": "2026-12-31T14:08:10.627Z",
+      "lastSeenAt": "2026-12-31T14:08:10.627Z",
       "seenCount": 1
     },
     {
@@ -800,8 +754,8 @@
       "publishedAt": "Wed, 30 Dec 2026 23:45:30 +0000",
       "politicalScore": 4,
       "eventKey": "argentina-economia-politica-argentina-economia-politica-fondos",
-      "firstSeenAt": "2026-12-31T05:43:29.636Z",
-      "lastSeenAt": "2026-12-31T05:43:29.636Z",
+      "firstSeenAt": "2026-12-31T14:08:10.627Z",
+      "lastSeenAt": "2026-12-31T14:08:10.627Z",
       "seenCount": 1
     },
     {
@@ -817,8 +771,8 @@
       "publishedAt": "Wed, 30 Dec 2026 22:45:00 +0000",
       "politicalScore": 4,
       "eventKey": "peru-gobernabilidad-peru-gobernabilidad-asociacion-bodegueros",
-      "firstSeenAt": "2026-12-31T05:43:29.636Z",
-      "lastSeenAt": "2026-12-31T05:43:29.636Z",
+      "firstSeenAt": "2026-12-31T14:08:10.627Z",
+      "lastSeenAt": "2026-12-31T14:08:10.627Z",
       "seenCount": 1
     },
     {
@@ -834,8 +788,8 @@
       "publishedAt": "Wed, 30 Dec 2026 22:07:34 +0000",
       "politicalScore": 4,
       "eventKey": "argentina-economia-politica-argentina-economia-politica-polemica",
-      "firstSeenAt": "2026-12-31T05:43:29.636Z",
-      "lastSeenAt": "2026-12-31T05:43:29.636Z",
+      "firstSeenAt": "2026-12-31T14:08:10.627Z",
+      "lastSeenAt": "2026-12-31T14:08:10.627Z",
       "seenCount": 1
     },
     {
@@ -851,8 +805,8 @@
       "publishedAt": "Wed, 30 Dec 2026 20:56:15 +0000",
       "politicalScore": 4,
       "eventKey": "argentina-economia-politica-argentina-economia-politica-concejal",
-      "firstSeenAt": "2026-12-31T05:43:29.636Z",
-      "lastSeenAt": "2026-12-31T05:43:29.636Z",
+      "firstSeenAt": "2026-12-31T14:08:10.627Z",
+      "lastSeenAt": "2026-12-31T14:08:10.627Z",
       "seenCount": 1
     },
     {
@@ -868,25 +822,8 @@
       "publishedAt": "Wed, 30 Dec 2026 20:46:10 +0000",
       "politicalScore": 4,
       "eventKey": "chile-economia-politica-chile-economia-politica-academico",
-      "firstSeenAt": "2026-12-31T05:43:29.636Z",
-      "lastSeenAt": "2026-12-31T05:43:29.636Z",
-      "seenCount": 1
-    },
-    {
-      "id": "dd0874a8d8b4245a",
-      "country": "Argentina",
-      "source": "La Nacion",
-      "sourceType": "Generalista",
-      "topic": "Seguridad",
-      "priority": "Media",
-      "title": "Apartaron al empresario Tofoni como querellante en la causa por fraude contra la AFA",
-      "summary": "Lo decidió la Cámara del Crimen; no es víctima por el desvío de fondos que denunció",
-      "url": "https://www.lanacion.com.ar/politica/apartaron-al-empresario-tofoni-como-querellante-en-la-causa-por-fraude-contra-la-afa-nid30122026/",
-      "publishedAt": "Wed, 30 Dec 2026 19:54:07 +0000",
-      "politicalScore": 4,
-      "eventKey": "argentina-seguridad-argentina-seguridad-apartaron-empresario",
-      "firstSeenAt": "2026-12-31T05:43:29.636Z",
-      "lastSeenAt": "2026-12-31T05:43:29.636Z",
+      "firstSeenAt": "2026-12-31T14:08:10.627Z",
+      "lastSeenAt": "2026-12-31T14:08:10.627Z",
       "seenCount": 1
     },
     {
@@ -902,25 +839,8 @@
       "publishedAt": "Wed, 30 Dec 2026 16:36:22 +0000",
       "politicalScore": 4,
       "eventKey": "cuba-seguridad-cuba-seguridad-otra-sombra",
-      "firstSeenAt": "2026-12-31T05:43:29.636Z",
-      "lastSeenAt": "2026-12-31T05:43:29.636Z",
-      "seenCount": 1
-    },
-    {
-      "id": "08e3d0d6f3bcef63",
-      "country": "Venezuela",
-      "source": "Efecto Cocuyo",
-      "sourceType": "Digital",
-      "topic": "Diplomacia",
-      "priority": "Media",
-      "title": "Trump advierte a Cuba que se reserva todas las opciones con respaldo de aliados regionales",
-      "summary": "El presidente de EEUU reivindica la doctrina Monroe y advierte a Cuba que su paciencia \"no es ilimitada\"",
-      "url": "https://efectococuyo.com/internacionales/trump-advierte-a-cuba-que-se-reserva-todas-las-opciones-con-respaldo-de-aliados-regionales/",
-      "publishedAt": "Wed, 30 Dec 2026 16:16:16 +0000",
-      "politicalScore": 4,
-      "eventKey": "venezuela-diplomacia-venezuela-diplomacia-trump-advierte",
-      "firstSeenAt": "2026-12-31T05:43:29.636Z",
-      "lastSeenAt": "2026-12-31T05:43:29.636Z",
+      "firstSeenAt": "2026-12-31T14:08:10.627Z",
+      "lastSeenAt": "2026-12-31T14:08:10.627Z",
       "seenCount": 1
     },
     {
@@ -936,8 +856,8 @@
       "publishedAt": "Mon, 28 Dec 2026 20:56:55 +0000",
       "politicalScore": 4,
       "eventKey": "nicaragua-diplomacia-nicaragua-diplomacia-lideres-america",
-      "firstSeenAt": "2026-12-31T05:43:29.636Z",
-      "lastSeenAt": "2026-12-31T05:43:29.636Z",
+      "firstSeenAt": "2026-12-31T14:08:10.627Z",
+      "lastSeenAt": "2026-12-31T14:08:10.627Z",
       "seenCount": 1
     },
     {
@@ -953,25 +873,8 @@
       "publishedAt": "Mon, 28 Dec 2026 15:57:19 +0000",
       "politicalScore": 4,
       "eventKey": "chile-economia-politica-chile-economia-politica-banco",
-      "firstSeenAt": "2026-12-31T05:43:29.636Z",
-      "lastSeenAt": "2026-12-31T05:43:29.636Z",
-      "seenCount": 1
-    },
-    {
-      "id": "2f7ef762d3056073",
-      "country": "Nicaragua",
-      "source": "Confidencial",
-      "sourceType": "Investigacion",
-      "topic": "Seguridad",
-      "priority": "Media",
-      "title": "Estados Unidos reposiciona aviones militares en Florida, cerca de Cuba",
-      "summary": "El Ejército de Estados Unidos trasladó en las últimas 24 horas al menos 22 aviones cisterna procedentes de todo el país hacia bases situadas en Florida, cerca de Cuba, según un análisis de los datos de vuelo realizado por la AFP el sábado 26 de diciembre de 20",
-      "url": "https://confidencial.digital/mundo/estados-unidos-reposiciona-aviones-militares-en-florida-cerca-de-cuba/",
-      "publishedAt": "Sun, 27 Dec 2026 17:14:55 +0000",
-      "politicalScore": 4,
-      "eventKey": "nicaragua-seguridad-nicaragua-seguridad-estados-unidos",
-      "firstSeenAt": "2026-12-31T05:43:29.636Z",
-      "lastSeenAt": "2026-12-31T05:43:29.636Z",
+      "firstSeenAt": "2026-12-31T14:08:10.627Z",
+      "lastSeenAt": "2026-12-31T14:08:10.627Z",
       "seenCount": 1
     },
     {
@@ -987,8 +890,8 @@
       "publishedAt": "Sat, 26 Dec 2026 12:29:54 +0000",
       "politicalScore": 4,
       "eventKey": "cuba-sociedad-cuba-sociedad-pedro-garces",
-      "firstSeenAt": "2026-12-31T05:43:29.636Z",
-      "lastSeenAt": "2026-12-31T05:43:29.636Z",
+      "firstSeenAt": "2026-12-31T14:08:10.627Z",
+      "lastSeenAt": "2026-12-31T14:08:10.627Z",
       "seenCount": 1
     },
     {
@@ -1004,8 +907,25 @@
       "publishedAt": "Thu, 26 Nov 2026 23:22:30 GMT",
       "politicalScore": 4,
       "eventKey": "espana-gobernabilidad-espana-gobernabilidad-debate-vicepresidentes",
-      "firstSeenAt": "2026-12-31T05:43:29.636Z",
-      "lastSeenAt": "2026-12-31T05:43:29.636Z",
+      "firstSeenAt": "2026-12-31T14:08:10.627Z",
+      "lastSeenAt": "2026-12-31T14:08:10.627Z",
+      "seenCount": 1
+    },
+    {
+      "id": "c7185d612ce575fb",
+      "country": "Colombia",
+      "source": "La Silla Vacia",
+      "sourceType": "Analisis",
+      "topic": "Gobernabilidad",
+      "priority": "Media",
+      "title": "Intervencionismo y violación de la soberanía en Cuba",
+      "summary": "El ataque de los Estados Unidos a Cuba es una clara violación del derecho internacioanl The post Intervencionismo y violación de la soberanía en Cuba appeared first on La Silla Vacía .",
+      "url": "https://www.lasillavacia.com/red-de-expertos/intervencionismo-y-violacion-de-la-soberania-en-cuba/",
+      "publishedAt": "Thu, 31 Dec 2026 09:47:06 +0000",
+      "politicalScore": 3,
+      "eventKey": "colombia-gobernabilidad-colombia-gobernabilidad-intervencionismo-violacion",
+      "firstSeenAt": "2026-12-31T14:08:10.627Z",
+      "lastSeenAt": "2026-12-31T14:08:10.627Z",
       "seenCount": 1
     },
     {
@@ -1021,8 +941,8 @@
       "publishedAt": "Thu, 31 Dec 2026 01:05:34 -0300",
       "politicalScore": 3,
       "eventKey": "uruguay-elecciones-uruguay-elecciones-lacalle-amenaza",
-      "firstSeenAt": "2026-12-31T05:43:29.636Z",
-      "lastSeenAt": "2026-12-31T05:43:29.636Z",
+      "firstSeenAt": "2026-12-31T14:08:10.627Z",
+      "lastSeenAt": "2026-12-31T14:08:10.627Z",
       "seenCount": 1
     },
     {
@@ -1038,8 +958,8 @@
       "publishedAt": "Wed, 30 Dec 2026 23:09:19 +0000",
       "politicalScore": 3,
       "eventKey": "chile-probidad-chile-probidad-anglo-american",
-      "firstSeenAt": "2026-12-31T05:43:29.636Z",
-      "lastSeenAt": "2026-12-31T05:43:29.636Z",
+      "firstSeenAt": "2026-12-31T14:08:10.627Z",
+      "lastSeenAt": "2026-12-31T14:08:10.627Z",
       "seenCount": 1
     },
     {
@@ -1055,8 +975,8 @@
       "publishedAt": "Wed, 30 Dec 2026 16:33:05 +0000",
       "politicalScore": 3,
       "eventKey": "chile-probidad-chile-probidad-gastan-municipalidades",
-      "firstSeenAt": "2026-12-31T05:43:29.636Z",
-      "lastSeenAt": "2026-12-31T05:43:29.636Z",
+      "firstSeenAt": "2026-12-31T14:08:10.627Z",
+      "lastSeenAt": "2026-12-31T14:08:10.627Z",
       "seenCount": 1
     },
     {
@@ -1072,8 +992,8 @@
       "publishedAt": "Wed, 30 Dec 2026 15:28:17 +0000",
       "politicalScore": 3,
       "eventKey": "chile-probidad-chile-probidad-descuento-espera",
-      "firstSeenAt": "2026-12-31T05:43:29.636Z",
-      "lastSeenAt": "2026-12-31T05:43:29.636Z",
+      "firstSeenAt": "2026-12-31T14:08:10.627Z",
+      "lastSeenAt": "2026-12-31T14:08:10.627Z",
       "seenCount": 1
     },
     {
@@ -1089,8 +1009,8 @@
       "publishedAt": "Wed, 30 Dec 2026 12:38:40 +0000",
       "politicalScore": 3,
       "eventKey": "chile-probidad-chile-probidad-bombardeo-cuba",
-      "firstSeenAt": "2026-12-31T05:43:29.636Z",
-      "lastSeenAt": "2026-12-31T05:43:29.636Z",
+      "firstSeenAt": "2026-12-31T14:08:10.627Z",
+      "lastSeenAt": "2026-12-31T14:08:10.627Z",
       "seenCount": 1
     },
     {
@@ -1106,8 +1026,8 @@
       "publishedAt": "Wed, 30 Dec 2026 11:53:40 +0000",
       "politicalScore": 3,
       "eventKey": "colombia-seguridad-colombia-seguridad-primero-venezuela",
-      "firstSeenAt": "2026-12-31T05:43:29.636Z",
-      "lastSeenAt": "2026-12-31T05:43:29.636Z",
+      "firstSeenAt": "2026-12-31T14:08:10.627Z",
+      "lastSeenAt": "2026-12-31T14:08:10.627Z",
       "seenCount": 1
     },
     {
@@ -1123,8 +1043,8 @@
       "publishedAt": "Wed, 30 Dec 2026 01:09:02 +0000",
       "politicalScore": 3,
       "eventKey": "nicaragua-seguridad-nicaragua-seguridad-regimen-condena",
-      "firstSeenAt": "2026-12-31T05:43:29.636Z",
-      "lastSeenAt": "2026-12-31T05:43:29.636Z",
+      "firstSeenAt": "2026-12-31T14:08:10.627Z",
+      "lastSeenAt": "2026-12-31T14:08:10.627Z",
       "seenCount": 1
     },
     {
@@ -1140,8 +1060,8 @@
       "publishedAt": "Tue, 29 Dec 2026 22:48:32 +0000",
       "politicalScore": 3,
       "eventKey": "chile-probidad-chile-probidad-periodistas-ciper",
-      "firstSeenAt": "2026-12-31T05:43:29.636Z",
-      "lastSeenAt": "2026-12-31T05:43:29.636Z",
+      "firstSeenAt": "2026-12-31T14:08:10.627Z",
+      "lastSeenAt": "2026-12-31T14:08:10.627Z",
       "seenCount": 1
     },
     {
@@ -1157,25 +1077,8 @@
       "publishedAt": "Tue, 29 Dec 2026 21:39:41 +0000",
       "politicalScore": 3,
       "eventKey": "chile-probidad-chile-probidad-superintendencia-establece",
-      "firstSeenAt": "2026-12-31T05:43:29.636Z",
-      "lastSeenAt": "2026-12-31T05:43:29.636Z",
-      "seenCount": 1
-    },
-    {
-      "id": "6ec84a1728b3ddbc",
-      "country": "Venezuela",
-      "source": "Efecto Cocuyo",
-      "sourceType": "Digital",
-      "topic": "Seguridad",
-      "priority": "Media",
-      "title": "Consejo de Seguridad ONU debate de emergencia el ataque de EEUU a Cuba sin llegar a consenso",
-      "summary": "EE. UU. defendió su acción y varios países lo condenaron",
-      "url": "https://efectococuyo.com/internacionales/consejo-de-seguridad-onu-debate-de-emergencia-el-ataque-de-eeuu-a-cuba-sin-llegar-a-consenso/",
-      "publishedAt": "Tue, 29 Dec 2026 20:14:56 +0000",
-      "politicalScore": 3,
-      "eventKey": "venezuela-seguridad-venezuela-seguridad-consejo-debate",
-      "firstSeenAt": "2026-12-31T05:43:29.636Z",
-      "lastSeenAt": "2026-12-31T05:43:29.636Z",
+      "firstSeenAt": "2026-12-31T14:08:10.627Z",
+      "lastSeenAt": "2026-12-31T14:08:10.627Z",
       "seenCount": 1
     },
     {
@@ -1191,8 +1094,8 @@
       "publishedAt": "Tue, 29 Dec 2026 17:47:15 +0000",
       "politicalScore": 3,
       "eventKey": "chile-probidad-chile-probidad-informe-descarto",
-      "firstSeenAt": "2026-12-31T05:43:29.636Z",
-      "lastSeenAt": "2026-12-31T05:43:29.636Z",
+      "firstSeenAt": "2026-12-31T14:08:10.627Z",
+      "lastSeenAt": "2026-12-31T14:08:10.627Z",
       "seenCount": 1
     },
     {
@@ -1208,8 +1111,8 @@
       "publishedAt": "Mon, 28 Dec 2026 23:01:30 +0000",
       "politicalScore": 3,
       "eventKey": "chile-probidad-chile-probidad-anglo-american",
-      "firstSeenAt": "2026-12-31T05:43:29.636Z",
-      "lastSeenAt": "2026-12-31T05:43:29.636Z",
+      "firstSeenAt": "2026-12-31T14:08:10.627Z",
+      "lastSeenAt": "2026-12-31T14:08:10.627Z",
       "seenCount": 1
     },
     {
@@ -1225,8 +1128,8 @@
       "publishedAt": "Mon, 28 Dec 2026 14:36:34 +0000",
       "politicalScore": 3,
       "eventKey": "cuba-diplomacia-cuba-diplomacia-richard-concepcion",
-      "firstSeenAt": "2026-12-31T05:43:29.636Z",
-      "lastSeenAt": "2026-12-31T05:43:29.636Z",
+      "firstSeenAt": "2026-12-31T14:08:10.627Z",
+      "lastSeenAt": "2026-12-31T14:08:10.627Z",
       "seenCount": 1
     },
     {
@@ -1242,8 +1145,8 @@
       "publishedAt": "Mon, 28 Dec 2026 07:30:00 +0000",
       "politicalScore": 3,
       "eventKey": "nicaragua-instituciones-nicaragua-instituciones-noticias-2026",
-      "firstSeenAt": "2026-12-31T05:43:29.636Z",
-      "lastSeenAt": "2026-12-31T05:43:29.636Z",
+      "firstSeenAt": "2026-12-31T14:08:10.627Z",
+      "lastSeenAt": "2026-12-31T14:08:10.627Z",
       "seenCount": 1
     },
     {
@@ -1259,25 +1162,8 @@
       "publishedAt": "Sun, 27 Dec 2026 11:26:22 +0000",
       "politicalScore": 3,
       "eventKey": "cuba-diplomacia-cuba-diplomacia-cubanos-cayeron",
-      "firstSeenAt": "2026-12-31T05:43:29.636Z",
-      "lastSeenAt": "2026-12-31T05:43:29.636Z",
-      "seenCount": 1
-    },
-    {
-      "id": "e0ff0cb608381650",
-      "country": "Nicaragua",
-      "source": "Confidencial",
-      "sourceType": "Investigacion",
-      "topic": "Instituciones",
-      "priority": "Media",
-      "title": "Régimen en Nicaragua “perdona” a casi 12,000 reos comunes en 2026",
-      "summary": "Por mucho 2026 cerrará como el año con más liberaciones de presos comunes en Nicaragua. Daniel Ortega y Rosario Murillo ordenaron la excarcelación de unos 11,930 presos en todo el año, que es la mayor cifra de “liberaciones” en un año, de acuerdo a un conteo d",
-      "url": "https://confidencial.digital/noticias/regimen-en-nicaragua-excarcela-a-casi-12000-reos-comunes-en-2026/",
-      "publishedAt": "Sun, 27 Dec 2026 07:20:00 +0000",
-      "politicalScore": 3,
-      "eventKey": "nicaragua-instituciones-nicaragua-instituciones-regimen-perdona",
-      "firstSeenAt": "2026-12-31T05:43:29.636Z",
-      "lastSeenAt": "2026-12-31T05:43:29.636Z",
+      "firstSeenAt": "2026-12-31T14:08:10.627Z",
+      "lastSeenAt": "2026-12-31T14:08:10.627Z",
       "seenCount": 1
     }
   ]
