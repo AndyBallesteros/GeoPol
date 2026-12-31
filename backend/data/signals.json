@@ -1,23 +1,19 @@
 {
-  "generatedAt": "2026-12-31T14:08:10.627Z",
-  "count": 60,
+  "generatedAt": "2026-12-31T23:18:13.762Z",
+  "count": 62,
   "failures": [
-    {
-      "source": "efecto-cocuyo-venezuela",
-      "error": "403 Forbidden"
-    },
     {
       "source": "primicias-ecuador",
       "error": "Maximum nested tags exceeded"
     }
   ],
   "stats": {
-    "generatedAt": "2026-12-31T14:08:10.627Z",
-    "activeSignals": 60,
-    "archiveSignals": 118,
-    "countriesCovered": 8,
-    "highPrioritySignals": 17,
-    "averagePoliticalScore": 5.55
+    "generatedAt": "2026-12-31T23:18:13.762Z",
+    "activeSignals": 62,
+    "archiveSignals": 120,
+    "countriesCovered": 9,
+    "highPrioritySignals": 18,
+    "averagePoliticalScore": 5.74
   },
   "briefings": [
     {
@@ -27,28 +23,14 @@
       "leadUrl": "https://www.ciperchile.cl/2026/12/29/radar-29-12-26/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=radar-29-12-26",
       "focusTopics": [
         "Economia politica",
-        "Instituciones"
+        "Probidad",
+        "Seguridad"
       ],
       "topSources": [
         "CIPER"
       ],
       "signalCount": 14,
-      "summary": "Foco en Economia politica, Instituciones. Vigilar CIPER y CIPER."
-    },
-    {
-      "country": "Nicaragua",
-      "priority": "Alta",
-      "leadTitle": "México, entre Cuba y Estados Unidos",
-      "leadUrl": "https://confidencial.digital/opinion/mexico-entre-cuba-y-estados-unidos/",
-      "focusTopics": [
-        "Instituciones",
-        "Seguridad"
-      ],
-      "topSources": [
-        "Confidencial"
-      ],
-      "signalCount": 13,
-      "summary": "Foco en Instituciones, Seguridad. Vigilar Confidencial y Confidencial."
+      "summary": "Foco en Economia politica, Probidad, Seguridad. Vigilar CIPER y CIPER."
     },
     {
       "country": "Argentina",
@@ -63,8 +45,38 @@
       "topSources": [
         "La Nacion"
       ],
-      "signalCount": 12,
+      "signalCount": 13,
       "summary": "Foco en Economia politica, Seguridad, Diplomacia. Vigilar La Nacion y La Nacion."
+    },
+    {
+      "country": "Nicaragua",
+      "priority": "Alta",
+      "leadTitle": "El expresidente Martinelli es declarado culpable por el caso Odebrecht en Panamá",
+      "leadUrl": "https://confidencial.digital/mundo/el-expresidente-martinelli-es-declarado-culpable-por-el-caso-odebrecht-en-panama/",
+      "focusTopics": [
+        "Instituciones"
+      ],
+      "topSources": [
+        "Confidencial"
+      ],
+      "signalCount": 13,
+      "summary": "Foco en Instituciones. Vigilar Confidencial y Confidencial."
+    },
+    {
+      "country": "Peru",
+      "priority": "Alta",
+      "leadTitle": "Nuevo jefe de ONPE busca implementar el “preconteo”: ¿Es viable esta propuesta que permitiría tener resultados el mismo día de las elecciones?",
+      "leadUrl": "https://elcomercio.pe/politica/nuevo-jefe-de-onpe-busca-implementar-el-preconteo-es-viable-esta-propuesta-que-permitiria-tener-resultados-el-mismo-dia-de-las-elecciones-noticia/",
+      "focusTopics": [
+        "Elecciones",
+        "Economia politica",
+        "Gobernabilidad"
+      ],
+      "topSources": [
+        "El Comercio"
+      ],
+      "signalCount": 5,
+      "summary": "Foco en Elecciones, Economia politica, Gobernabilidad. Vigilar El Comercio y El Comercio."
     },
     {
       "country": "Espana",
@@ -74,44 +86,30 @@
       "focusTopics": [
         "Seguridad",
         "Diplomacia",
-        "Gobernabilidad"
+        "Elecciones"
       ],
       "topSources": [
         "El Mundo",
         "El Pais"
       ],
-      "signalCount": 5,
-      "summary": "Foco en Seguridad, Diplomacia, Gobernabilidad. Vigilar El Mundo y El Pais."
-    },
-    {
-      "country": "Uruguay",
-      "priority": "Alta",
-      "leadTitle": "La aprobación del gobierno de Orsi: razones de la caída y posterior (leve) recuperación, y perspectivas para 2027",
-      "leadUrl": "https://ladiaria.com.uy/politica/articulo/2026/12/la-aprobacion-del-gobierno-de-orsi-razones-de-la-caida-y-posterior-leve-recuperacion-y-perspectivas-para-2027/",
-      "focusTopics": [
-        "Seguridad",
-        "Elecciones"
-      ],
-      "topSources": [
-        "La Diaria"
-      ],
       "signalCount": 4,
-      "summary": "Foco en Seguridad, Elecciones. Vigilar La Diaria y La Diaria."
+      "summary": "Foco en Seguridad, Diplomacia, Elecciones. Vigilar El Mundo y El Pais."
     },
     {
-      "country": "Peru",
+      "country": "Venezuela",
       "priority": "Alta",
-      "leadTitle": "Ministerio de Educación le retira las palmas magisteriales a condenado expresidente Martín Vizcarra",
-      "leadUrl": "https://elcomercio.pe/politica/martin-vizcarra-1-ministerio-de-educacion-le-retira-las-palmas-magisteriales-a-condenado-expresidente-las-razones-y-detalles-noticia/",
+      "leadTitle": "Un año de tutela de Trump en Venezuela: control del petróleo, pero sin fecha de elecciones",
+      "leadUrl": "https://efectococuyo.com/politica/un-ano-de-tutela-de-trump-en-venezuela-control-del-petroleo-pero-sin-fecha-de-elecciones/",
       "focusTopics": [
-        "Gobernabilidad",
-        "Economia politica"
+        "Elecciones",
+        "Instituciones",
+        "Diplomacia"
       ],
       "topSources": [
-        "El Comercio"
+        "Efecto Cocuyo"
       ],
       "signalCount": 3,
-      "summary": "Foco en Gobernabilidad, Economia politica. Vigilar El Comercio y El Comercio."
+      "summary": "Foco en Elecciones, Instituciones, Diplomacia. Vigilar Efecto Cocuyo y Efecto Cocuyo."
     },
     {
       "country": "Cuba",
@@ -120,14 +118,14 @@
       "leadUrl": "https://www.14ymedio.com/cuba/ernesto-medina-kamil-zayas-el4tico_1_1134858.html",
       "focusTopics": [
         "Economia politica",
-        "Seguridad",
-        "Sociedad"
+        "Sociedad",
+        "Diplomacia"
       ],
       "topSources": [
         "14ymedio"
       ],
-      "signalCount": 5,
-      "summary": "Foco en Economia politica, Seguridad, Sociedad. Vigilar 14ymedio y 14ymedio."
+      "signalCount": 4,
+      "summary": "Foco en Economia politica, Sociedad, Diplomacia. Vigilar 14ymedio y 14ymedio."
     },
     {
       "country": "Colombia",
@@ -143,9 +141,57 @@
       ],
       "signalCount": 4,
       "summary": "Foco en Gobernabilidad, Seguridad. Vigilar La Silla Vacia y La Silla Vacia."
+    },
+    {
+      "country": "Uruguay",
+      "priority": "Media",
+      "leadTitle": "2.879 personas permanecen desplazadas de sus hogares por las inundaciones, según datos del Sinae",
+      "leadUrl": "https://ladiaria.com.uy/politica/articulo/2026/12/2879-personas-permanecen-desplazadas-de-sus-hogares-por-las-inundaciones-segun-datos-del-sinae/",
+      "focusTopics": [
+        "Elecciones"
+      ],
+      "topSources": [
+        "La Diaria"
+      ],
+      "signalCount": 2,
+      "summary": "Foco en Elecciones. Vigilar La Diaria y La Diaria."
     }
   ],
   "signals": [
+    {
+      "id": "5e4b08fb10eb44c4",
+      "country": "Venezuela",
+      "source": "Efecto Cocuyo",
+      "sourceType": "Digital",
+      "topic": "Elecciones",
+      "priority": "Alta",
+      "title": "Un año de tutela de Trump en Venezuela: control del petróleo, pero sin fecha de elecciones",
+      "summary": "&#8220;Dirigiremos el país hasta que podamos hacer una transición segura, adecuada y sensata&#8221;, declaró el presidente estadounidense, Donald Trump, el 3 de enero de 2026, pocas horas después del sorprendente ataque contra Venezuela que culminó con la capt",
+      "url": "https://efectococuyo.com/politica/un-ano-de-tutela-de-trump-en-venezuela-control-del-petroleo-pero-sin-fecha-de-elecciones/",
+      "publishedAt": "Thu, 31 Dec 2026 18:58:28 +0000",
+      "politicalScore": 15,
+      "eventKey": "venezuela-elecciones-venezuela-elecciones-tutela-trump",
+      "firstSeenAt": "2026-12-31T23:18:13.762Z",
+      "lastSeenAt": "2026-12-31T23:18:13.762Z",
+      "seenCount": 1
+    },
+    {
+      "id": "a5d521dc0abddde1",
+      "country": "Peru",
+      "source": "El Comercio",
+      "sourceType": "Generalista",
+      "topic": "Elecciones",
+      "priority": "Alta",
+      "title": "Nuevo jefe de ONPE busca implementar el “preconteo”: ¿Es viable esta propuesta que permitiría tener resultados el mismo día de las elecciones?",
+      "summary": "Un día después de jurar como nuevo jefe de la Oficina Nacional de Procesos Electorales (ONPE), Carlos Loyola Escadillo, marcó distancia de la administración de Piero Corvetto al referir que no se repetirá un 12 de abril bajo su tutela de la referida institució",
+      "url": "https://elcomercio.pe/politica/nuevo-jefe-de-onpe-busca-implementar-el-preconteo-es-viable-esta-propuesta-que-permitiria-tener-resultados-el-mismo-dia-de-las-elecciones-noticia/",
+      "publishedAt": "Thu, 31 Dec 2026 20:43:44 +0000",
+      "politicalScore": 13,
+      "eventKey": "peru-elecciones-peru-elecciones-nuevo-jefe",
+      "firstSeenAt": "2026-12-31T23:18:13.762Z",
+      "lastSeenAt": "2026-12-31T23:18:13.762Z",
+      "seenCount": 1
+    },
     {
       "id": "48566802a97fdf4d",
       "country": "Argentina",
@@ -159,8 +205,8 @@
       "publishedAt": "Wed, 30 Dec 2026 22:30:49 +0000",
       "politicalScore": 13,
       "eventKey": "argentina-economia-politica-argentina-economia-politica-fuerte",
-      "firstSeenAt": "2026-12-31T14:08:10.627Z",
-      "lastSeenAt": "2026-12-31T14:08:10.627Z",
+      "firstSeenAt": "2026-12-31T23:18:13.762Z",
+      "lastSeenAt": "2026-12-31T23:18:13.762Z",
       "seenCount": 1
     },
     {
@@ -176,8 +222,8 @@
       "publishedAt": "Thu, 31 Dec 2026 03:09:02 +0000",
       "politicalScore": 12,
       "eventKey": "argentina-seguridad-argentina-seguridad-senador-formoseno",
-      "firstSeenAt": "2026-12-31T14:08:10.627Z",
-      "lastSeenAt": "2026-12-31T14:08:10.627Z",
+      "firstSeenAt": "2026-12-31T23:18:13.762Z",
+      "lastSeenAt": "2026-12-31T23:18:13.762Z",
       "seenCount": 1
     },
     {
@@ -193,8 +239,8 @@
       "publishedAt": "Wed, 30 Dec 2026 22:17:45 +0000",
       "politicalScore": 12,
       "eventKey": "argentina-diplomacia-argentina-diplomacia-gobierno-cerro",
-      "firstSeenAt": "2026-12-31T14:08:10.627Z",
-      "lastSeenAt": "2026-12-31T14:08:10.627Z",
+      "firstSeenAt": "2026-12-31T23:18:13.762Z",
+      "lastSeenAt": "2026-12-31T23:18:13.762Z",
       "seenCount": 1
     },
     {
@@ -210,59 +256,93 @@
       "publishedAt": "Tue, 29 Dec 2026 23:00:36 +0000",
       "politicalScore": 12,
       "eventKey": "chile-economia-politica-chile-economia-politica-tribunal",
-      "firstSeenAt": "2026-12-31T14:08:10.627Z",
-      "lastSeenAt": "2026-12-31T14:08:10.627Z",
+      "firstSeenAt": "2026-12-31T23:18:13.762Z",
+      "lastSeenAt": "2026-12-31T23:18:13.762Z",
       "seenCount": 1
     },
     {
-      "id": "cd3d0af948899e1b",
-      "country": "Uruguay",
-      "source": "La Diaria",
-      "sourceType": "Analisis",
-      "topic": "Seguridad",
+      "id": "965e4807d7661601",
+      "country": "Peru",
+      "source": "El Comercio",
+      "sourceType": "Generalista",
+      "topic": "Economia politica",
       "priority": "Alta",
-      "title": "La aprobación del gobierno de Orsi: razones de la caída y posterior (leve) recuperación, y perspectivas para 2027",
-      "summary": "Analistas hicieron foco en los problemas de gestión política, en el acierto de algunas políticas públicas, en los dilemas de la seguridad y en las urgencias de un gobierno que en su segundo año cayó más de lo esperable. El año 2026 fue, entre tantas otras cosa",
-      "url": "https://ladiaria.com.uy/politica/articulo/2026/12/la-aprobacion-del-gobierno-de-orsi-razones-de-la-caida-y-posterior-leve-recuperacion-y-perspectivas-para-2027/",
-      "publishedAt": "Thu, 31 Dec 2026 00:50:58 -0300",
-      "politicalScore": 11,
-      "eventKey": "uruguay-seguridad-uruguay-seguridad-aprobacion-gobierno",
-      "firstSeenAt": "2026-12-31T14:08:10.627Z",
-      "lastSeenAt": "2026-12-31T14:08:10.627Z",
+      "title": "Revés fiscal para suspendido diputado Julián Pérez Mallqui: ¿Qué nuevas diligencias deberán realizarse tras anularse archivo de su caso?",
+      "summary": "De acuerdo a la Primera Fiscalía Suprema en lo Penal el archivo del caso contra Julián Pérez Mallqui, por agredir a su empareja, se realizó sin el fundamento adecuado, analizando de manera fragmentada los elementos de prueba y se omitieron diversas diligencias",
+      "url": "https://elcomercio.pe/politica/reves-fiscal-para-suspendido-diputado-julian-perez-mallqui-que-nuevas-diligencias-deberan-realizarse-tras-anularse-archivo-de-su-caso-noticia/",
+      "publishedAt": "Thu, 31 Dec 2026 20:44:03 +0000",
+      "politicalScore": 10,
+      "eventKey": "peru-economia-politica-peru-economia-politica-reves",
+      "firstSeenAt": "2026-12-31T23:18:13.762Z",
+      "lastSeenAt": "2026-12-31T23:18:13.762Z",
       "seenCount": 1
     },
     {
-      "id": "c8936c5f835980f4",
+      "id": "54cf13e91b62c5a9",
+      "country": "Peru",
+      "source": "El Comercio",
+      "sourceType": "Generalista",
+      "topic": "Gobernabilidad",
+      "priority": "Alta",
+      "title": "Congreso establece nuevo horario laboral de 7 a.m. a 3 p.m. desde el 1 de enero tras norma del Gobierno",
+      "summary": "El Congreso de la República estableció un nuevo horario laboral para los trabajadores del Servicio y de la Organización Parlamentaria, que entrará en vigencia desde el jueves 1 de enero de 2027. A partir de esa fecha, la jornada de trabajo será de 7:00 a.m. a ",
+      "url": "https://elcomercio.pe/politica/congreso/congreso-establece-nuevo-horario-laboral-de-7-am-a-3-pm-desde-el-01-de-enero-de-2027-ultimas-noticia/",
+      "publishedAt": "Thu, 31 Dec 2026 20:30:00 +0000",
+      "politicalScore": 10,
+      "eventKey": "peru-gobernabilidad-peru-gobernabilidad-congreso-establece",
+      "firstSeenAt": "2026-12-31T23:18:13.762Z",
+      "lastSeenAt": "2026-12-31T23:18:13.762Z",
+      "seenCount": 1
+    },
+    {
+      "id": "e6d3fe58c20ced34",
       "country": "Argentina",
       "source": "La Nacion",
       "sourceType": "Generalista",
       "topic": "Economia politica",
       "priority": "Alta",
-      "title": "Pese a que se probaron los seguimientos, el caso del espionaje ilegal a políticos y periodistas está a punto de extinguirse",
-      "summary": "La Cámara Federal anuló el origen del expediente; los hechos ocurrieron durante el gobierno de Mauricio Macri; espiaron al periodista de LA NACION Hugo Alconada Mon y a Diego Santilli, actual jefe de Gabinete; también a diputados de Pro y a Cristina Kirchner",
-      "url": "https://www.lanacion.com.ar/politica/pese-a-que-se-probaron-los-seguimientos-el-caso-del-espionaje-ilegal-a-politicos-y-periodistas-esta-nid30122026/",
-      "publishedAt": "Wed, 30 Dec 2026 20:39:14 +0000",
-      "politicalScore": 11,
-      "eventKey": "argentina-economia-politica-argentina-economia-politica-pese",
-      "firstSeenAt": "2026-12-31T14:08:10.627Z",
-      "lastSeenAt": "2026-12-31T14:08:10.627Z",
+      "title": "Javier Milei pasa el fin de año en la quinta de Olivos y pone en pausa la agenda oficial hasta el lunes",
+      "summary": "Sin invitados a la cena, el Presidente permanecerá en la residencia durante los próximos días; regresó anoche de Estados Unidos y esta mañana habló con el nuevo primer ministro de Israel",
+      "url": "https://www.lanacion.com.ar/politica/milei-pasa-el-fin-de-ano-en-la-quinta-de-olivos-y-pone-en-pausa-la-agenda-oficial-hasta-el-lunes-nid31122026/",
+      "publishedAt": "Thu, 31 Dec 2026 14:07:31 +0000",
+      "politicalScore": 10,
+      "eventKey": "argentina-economia-politica-argentina-economia-politica-javier",
+      "firstSeenAt": "2026-12-31T23:18:13.762Z",
+      "lastSeenAt": "2026-12-31T23:18:13.762Z",
       "seenCount": 1
     },
     {
-      "id": "8002ea8154ebb3f6",
-      "country": "Uruguay",
-      "source": "La Diaria",
-      "sourceType": "Analisis",
-      "topic": "Elecciones",
+      "id": "da3c0ca171871be3",
+      "country": "Argentina",
+      "source": "La Nacion",
+      "sourceType": "Generalista",
+      "topic": "Economia politica",
       "priority": "Alta",
-      "title": "El terreno ganado en 2026 por Cabildo Abierto en un Parlamento de “acuerdos puntuales” y oposición fragmentada",
-      "summary": "Los cabildantes manifiestan “preocupación” por los compromisos pendientes, mientras blancos y colorados piensan que el FA “se bloqueó” en las negociaciones con el resto de la oposición. En diciembre de 2025, tras el último Consejo de Ministros del año, el pres",
-      "url": "https://ladiaria.com.uy/politica/articulo/2026/12/el-terreno-ganado-en-2026-por-cabildo-abierto-en-un-parlamento-de-acuerdos-puntuales-y-oposicion-fragmentada/",
-      "publishedAt": "Thu, 31 Dec 2026 00:54:48 -0300",
-      "politicalScore": 10,
-      "eventKey": "uruguay-elecciones-uruguay-elecciones-terreno-ganado",
-      "firstSeenAt": "2026-12-31T14:08:10.627Z",
-      "lastSeenAt": "2026-12-31T14:08:10.627Z",
+      "title": "Federico Pinedo renunció como sherpa en el G-20",
+      "summary": "El canciller Quirno le agradeció su tarea y su “valiosa experiencia”; había sido senador de Pro",
+      "url": "https://www.lanacion.com.ar/politica/federico-pinedo-renuncio-como-sherpa-en-el-g-20-nid31122026/",
+      "publishedAt": "Thu, 31 Dec 2026 19:11:53 +0000",
+      "politicalScore": 9,
+      "eventKey": "argentina-economia-politica-argentina-economia-politica-federico",
+      "firstSeenAt": "2026-12-31T23:18:13.762Z",
+      "lastSeenAt": "2026-12-31T23:18:13.762Z",
+      "seenCount": 1
+    },
+    {
+      "id": "8d87bfe69c80e97f",
+      "country": "Nicaragua",
+      "source": "Confidencial",
+      "sourceType": "Investigacion",
+      "topic": "Instituciones",
+      "priority": "Alta",
+      "title": "El expresidente Martinelli es declarado culpable por el caso Odebrecht en Panamá",
+      "summary": "El expresidente de Panamá Ricardo Martinelli fue declarado culpable por el caso de los sobornos de la empresa brasileña Odebrecht, el mayor escándalo de corrupción en el país centroamericano, con una pena de diez años de prisión, según informó el miércoles 30 ",
+      "url": "https://confidencial.digital/mundo/el-expresidente-martinelli-es-declarado-culpable-por-el-caso-odebrecht-en-panama/",
+      "publishedAt": "Thu, 31 Dec 2026 14:30:00 +0000",
+      "politicalScore": 9,
+      "eventKey": "nicaragua-instituciones-nicaragua-instituciones-expresidente-martinelli",
+      "firstSeenAt": "2026-12-31T23:18:13.762Z",
+      "lastSeenAt": "2026-12-31T23:18:13.762Z",
       "seenCount": 1
     },
     {
@@ -278,25 +358,8 @@
       "publishedAt": "Thu, 31 Dec 2026 12:10:58 +0000",
       "politicalScore": 9,
       "eventKey": "argentina-economia-politica-argentina-economia-politica-javier",
-      "firstSeenAt": "2026-12-31T14:08:10.627Z",
-      "lastSeenAt": "2026-12-31T14:08:10.627Z",
-      "seenCount": 1
-    },
-    {
-      "id": "51ee297cacc1610d",
-      "country": "Peru",
-      "source": "El Comercio",
-      "sourceType": "Generalista",
-      "topic": "Gobernabilidad",
-      "priority": "Alta",
-      "title": "Ministerio de Educación le retira las palmas magisteriales a condenado expresidente Martín Vizcarra",
-      "summary": "El Ministerio de Educación (Minedu), a cargo de José Antonio Chang, decidió retirarle las palmas magisteriales al expresidente Martín Vizcarra, reconocimiento que le fue otorgado en calidad de amauta en el 2014 por los resultados que tuvo su administración en ",
-      "url": "https://elcomercio.pe/politica/martin-vizcarra-1-ministerio-de-educacion-le-retira-las-palmas-magisteriales-a-condenado-expresidente-las-razones-y-detalles-noticia/",
-      "publishedAt": "Wed, 30 Dec 2026 22:55:23 +0000",
-      "politicalScore": 9,
-      "eventKey": "peru-gobernabilidad-peru-gobernabilidad-ministerio-educacion",
-      "firstSeenAt": "2026-12-31T14:08:10.627Z",
-      "lastSeenAt": "2026-12-31T14:08:10.627Z",
+      "firstSeenAt": "2026-12-31T23:18:13.762Z",
+      "lastSeenAt": "2026-12-31T23:18:13.762Z",
       "seenCount": 1
     },
     {
@@ -312,42 +375,8 @@
       "publishedAt": "Thu, 31 Dec 2026 06:05:00 +0000",
       "politicalScore": 8,
       "eventKey": "nicaragua-instituciones-nicaragua-instituciones-mexico-cuba",
-      "firstSeenAt": "2026-12-31T14:08:10.627Z",
-      "lastSeenAt": "2026-12-31T14:08:10.627Z",
-      "seenCount": 1
-    },
-    {
-      "id": "6639bf5a09892ba7",
-      "country": "Peru",
-      "source": "El Comercio",
-      "sourceType": "Generalista",
-      "topic": "Economia politica",
-      "priority": "Alta",
-      "title": "Oficializan cambio de reglas fiscales peruanas: El límite del déficit fiscal para el 2027 pasa a 2,4% del PBI en medio de El Niño",
-      "summary": "El Gobierno publicó este miércoles la Ley 32760, que flexibiliza las reglas fiscales del Perú para los próximos años. La modificación llega ante las necesidades económicas y de infraestructura relacionadas con el fenómeno de El Niño.",
-      "url": "https://elcomercio.pe/economia/peru/oficializan-cambio-de-reglas-fiscales-peruanas-el-limite-del-deficit-fiscal-para-el-2027-pasa-a-24-del-pbi-en-medio-de-el-nino-noticia/",
-      "publishedAt": "Wed, 30 Dec 2026 12:50:13 +0000",
-      "politicalScore": 8,
-      "eventKey": "peru-economia-politica-peru-economia-politica-oficializan",
-      "firstSeenAt": "2026-12-31T14:08:10.627Z",
-      "lastSeenAt": "2026-12-31T14:08:10.627Z",
-      "seenCount": 1
-    },
-    {
-      "id": "10261faf127eda61",
-      "country": "Chile",
-      "source": "CIPER",
-      "sourceType": "Investigacion",
-      "topic": "Instituciones",
-      "priority": "Alta",
-      "title": "En medio de recortes presupuestarios: gobierno eleva en 15% el gasto en la Oficina Nacional de Asuntos Religiosos para 2027",
-      "summary": "La entrada En medio de recortes presupuestarios: gobierno eleva en 15% el gasto en la Oficina Nacional de Asuntos Religiosos para 2027 se publicó primero en CIPER Chile .",
-      "url": "https://www.ciperchile.cl/2026/12/29/en-medio-de-recortes-presupuestarios-gobierno-eleva-en-15-el-gasto-en-la-oficina-nacional-de-asuntos-religiosos-para-2027/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=en-medio-de-recortes-presupuestarios-gobierno-eleva-en-15-el-gasto-en-la-oficina-nacional-de-asuntos-religiosos-para-2027",
-      "publishedAt": "Tue, 29 Dec 2026 17:30:28 +0000",
-      "politicalScore": 8,
-      "eventKey": "chile-instituciones-chile-instituciones-medio-recortes",
-      "firstSeenAt": "2026-12-31T14:08:10.627Z",
-      "lastSeenAt": "2026-12-31T14:08:10.627Z",
+      "firstSeenAt": "2026-12-31T23:18:13.762Z",
+      "lastSeenAt": "2026-12-31T23:18:13.762Z",
       "seenCount": 1
     },
     {
@@ -363,8 +392,8 @@
       "publishedAt": "Thu, 31 Dec 2026 00:26:27 +0000",
       "politicalScore": 7,
       "eventKey": "argentina-economia-politica-argentina-economia-politica-gobernador",
-      "firstSeenAt": "2026-12-31T14:08:10.627Z",
-      "lastSeenAt": "2026-12-31T14:08:10.627Z",
+      "firstSeenAt": "2026-12-31T23:18:13.762Z",
+      "lastSeenAt": "2026-12-31T23:18:13.762Z",
       "seenCount": 1
     },
     {
@@ -380,8 +409,8 @@
       "publishedAt": "Tue, 29 Dec 2026 20:08:26 +0000",
       "politicalScore": 7,
       "eventKey": "nicaragua-instituciones-nicaragua-instituciones-asamblea-aprueba",
-      "firstSeenAt": "2026-12-31T14:08:10.627Z",
-      "lastSeenAt": "2026-12-31T14:08:10.627Z",
+      "firstSeenAt": "2026-12-31T23:18:13.762Z",
+      "lastSeenAt": "2026-12-31T23:18:13.762Z",
       "seenCount": 1
     },
     {
@@ -397,8 +426,8 @@
       "publishedAt": "Tue, 29 Dec 2026 17:14:47 +0000",
       "politicalScore": 7,
       "eventKey": "nicaragua-seguridad-nicaragua-seguridad-espriella-denuncia",
-      "firstSeenAt": "2026-12-31T14:08:10.627Z",
-      "lastSeenAt": "2026-12-31T14:08:10.627Z",
+      "firstSeenAt": "2026-12-31T23:18:13.762Z",
+      "lastSeenAt": "2026-12-31T23:18:13.762Z",
       "seenCount": 1
     },
     {
@@ -414,25 +443,76 @@
       "publishedAt": "Wed, 30 Dec 2026 13:43:25 +0100",
       "politicalScore": 5,
       "eventKey": "espana-seguridad-espana-seguridad-covite-advierte",
-      "firstSeenAt": "2026-12-31T14:08:10.627Z",
-      "lastSeenAt": "2026-12-31T14:08:10.627Z",
+      "firstSeenAt": "2026-12-31T23:18:13.762Z",
+      "lastSeenAt": "2026-12-31T23:18:13.762Z",
       "seenCount": 1
     },
     {
-      "id": "29b031451edf54f5",
-      "country": "Nicaragua",
-      "source": "Confidencial",
-      "sourceType": "Investigacion",
+      "id": "282f8f002bf43dfa",
+      "country": "Peru",
+      "source": "El Comercio",
+      "sourceType": "Generalista",
       "topic": "Seguridad",
       "priority": "Alta",
-      "title": "La cuenta regresiva de la crisis del murillismo en 2027",
-      "summary": "En 2026 la política intervencionista de Estados Unidos hizo temblar a las dictaduras de Venezuela y Cuba a través de operativos militares y económicos de gran envergadura, pero el supuesto efecto dominó no tuvo mayor impacto en la dictadura dinástica de Nicara",
-      "url": "https://confidencial.digital/opinion/la-cuenta-regresiva-de-la-crisis-del-murillismo-en-2027/",
-      "publishedAt": "Tue, 29 Dec 2026 06:15:00 +0000",
-      "politicalScore": 5,
-      "eventKey": "nicaragua-seguridad-nicaragua-seguridad-cuenta-regresiva",
-      "firstSeenAt": "2026-12-31T14:08:10.627Z",
-      "lastSeenAt": "2026-12-31T14:08:10.627Z",
+      "title": "Colombia cierra año con una ola de violencia que deja cinco militares muertos en dos días",
+      "summary": "Colombia cerró el año con una ola de ataques atribuidos al ELN y disidencias de las FARC. Revisa el balance de víctimas, las zonas afectadas y el último informe de seguridad.",
+      "url": "https://elcomercio.pe/mundo/latinoamerica/colombia-cierra-ano-con-una-ola-de-violencia-que-deja-cinco-militares-muertos-en-dos-dias-ultimas-noticia/",
+      "publishedAt": "Thu, 31 Dec 2026 20:27:17 +0000",
+      "politicalScore": 4,
+      "eventKey": "peru-seguridad-peru-seguridad-colombia-cierra",
+      "firstSeenAt": "2026-12-31T23:18:13.762Z",
+      "lastSeenAt": "2026-12-31T23:18:13.762Z",
+      "seenCount": 1
+    },
+    {
+      "id": "3539129247a4f5aa",
+      "country": "Uruguay",
+      "source": "La Diaria",
+      "sourceType": "Analisis",
+      "topic": "Elecciones",
+      "priority": "Media",
+      "title": "2.879 personas permanecen desplazadas de sus hogares por las inundaciones, según datos del Sinae",
+      "summary": "Artigas continúa siendo el departamento con mayor número de personas afectadas, con 2.046, aunque también se registraron incrementos en Paysandú y Salto. Unas 2.879 personas se encuentran desplazadas de sus hogares hasta este jueves, producto de las inundacion",
+      "url": "https://ladiaria.com.uy/politica/articulo/2026/12/2879-personas-permanecen-desplazadas-de-sus-hogares-por-las-inundaciones-segun-datos-del-sinae/",
+      "publishedAt": "Thu, 31 Dec 2026 16:36:48 -0300",
+      "politicalScore": 6,
+      "eventKey": "uruguay-elecciones-uruguay-elecciones-personas-permanecen",
+      "firstSeenAt": "2026-12-31T23:18:13.762Z",
+      "lastSeenAt": "2026-12-31T23:18:13.762Z",
+      "seenCount": 1
+    },
+    {
+      "id": "63a676d46bbb2b4f",
+      "country": "Argentina",
+      "source": "La Nacion",
+      "sourceType": "Generalista",
+      "topic": "Economia politica",
+      "priority": "Media",
+      "title": "La fiscal del caso Adorni quiere que lo indaguen por presunta evasión",
+      "summary": "Sostuvo que con su mujer, Bettina Angeletti, omitieron parte de sus bienes; el exjefe de Gabinete solicitó permiso para vender un departamento",
+      "url": "https://www.lanacion.com.ar/politica/la-fiscal-del-caso-adorni-quiere-que-lo-indaguen-por-presunta-evasion-nid31122026/",
+      "publishedAt": "Thu, 31 Dec 2026 18:24:34 +0000",
+      "politicalScore": 6,
+      "eventKey": "argentina-economia-politica-argentina-economia-politica-fiscal",
+      "firstSeenAt": "2026-12-31T23:18:13.762Z",
+      "lastSeenAt": "2026-12-31T23:18:13.762Z",
+      "seenCount": 1
+    },
+    {
+      "id": "a43ffa1e9617a095",
+      "country": "Chile",
+      "source": "CIPER",
+      "sourceType": "Investigacion",
+      "topic": "Probidad",
+      "priority": "Media",
+      "title": "Derrame de Los Bronces: el Presidente pasmado",
+      "summary": "La entrada Derrame de Los Bronces: el Presidente pasmado se publicó primero en CIPER Chile .",
+      "url": "https://www.ciperchile.cl/2026/12/31/derrame-de-los-bronces-el-presidente-pasmado/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=derrame-de-los-bronces-el-presidente-pasmado",
+      "publishedAt": "Thu, 31 Dec 2026 15:09:22 +0000",
+      "politicalScore": 6,
+      "eventKey": "chile-probidad-chile-probidad-derrame-bronces",
+      "firstSeenAt": "2026-12-31T23:18:13.762Z",
+      "lastSeenAt": "2026-12-31T23:18:13.762Z",
       "seenCount": 1
     },
     {
@@ -445,45 +525,11 @@
       "title": "Milei habló con el nuevo primer ministro de Israel tras la salida de Netanyahu",
       "summary": "Ambos mantuvieron una conversación y tocaron temas como la lucha contra el terrorismo, antisemitismo y la soberanía de las Islas Malvinas",
       "url": "https://www.lanacion.com.ar/politica/milei-hablo-con-el-nuevo-primer-ministro-de-israel-tras-la-salida-de-netanyahu-nid31122026/",
-      "publishedAt": "Thu, 31 Dec 2026 13:55:32 +0000",
+      "publishedAt": "Thu, 31 Dec 2026 14:04:07 +0000",
       "politicalScore": 6,
       "eventKey": "argentina-economia-politica-argentina-economia-politica-milei",
-      "firstSeenAt": "2026-12-31T14:08:10.627Z",
-      "lastSeenAt": "2026-12-31T14:08:10.627Z",
-      "seenCount": 1
-    },
-    {
-      "id": "4e85a3855056a0a4",
-      "country": "Uruguay",
-      "source": "La Diaria",
-      "sourceType": "Analisis",
-      "topic": "Elecciones",
-      "priority": "Media",
-      "title": "En el FA siguen con cautela la negociación del Transpacífico y adelantan la necesidad de discutir y escuchar al “campo popular”",
-      "summary": "Entre los sindicatos, el acuerdo genera rechazo, mientras que en el FA hay quienes llaman a “conversar mucho más” y a contar con “el detalle de la mesa de negociaciones”, en la que cancillería ha avanzado con reserva. En materia de inserción internacional, el ",
-      "url": "https://ladiaria.com.uy/politica/articulo/2026/12/en-el-fa-siguen-con-cautela-la-negociacion-del-transpacifico-y-adelantan-la-necesidad-de-discutir-y-escuchar-al-campo-popular/",
-      "publishedAt": "Thu, 31 Dec 2026 00:53:30 -0300",
-      "politicalScore": 6,
-      "eventKey": "uruguay-elecciones-uruguay-elecciones-siguen-cautela",
-      "firstSeenAt": "2026-12-31T14:08:10.627Z",
-      "lastSeenAt": "2026-12-31T14:08:10.627Z",
-      "seenCount": 1
-    },
-    {
-      "id": "2640609c4f59b2c3",
-      "country": "Argentina",
-      "source": "La Nacion",
-      "sourceType": "Generalista",
-      "topic": "Economia politica",
-      "priority": "Media",
-      "title": "Ordenan la intervención judicial de 56 inmuebles de Lázaro Báez para que no desvíe el dinero de los alquileres",
-      "summary": "La decisión la tomó el juez subrogante de Río Gallegos después de que se determinó que el empresario seguía manejando negocios desde su celda en la cárcel de Ezeiza",
-      "url": "https://www.lanacion.com.ar/politica/ordenan-la-intervencion-judicial-de-56-inmuebles-de-lazaro-baez-para-garantizar-que-no-desvie-el-nid30122026/",
-      "publishedAt": "Wed, 30 Dec 2026 21:22:01 +0000",
-      "politicalScore": 6,
-      "eventKey": "argentina-economia-politica-argentina-economia-politica-ordenan",
-      "firstSeenAt": "2026-12-31T14:08:10.627Z",
-      "lastSeenAt": "2026-12-31T14:08:10.627Z",
+      "firstSeenAt": "2026-12-31T23:18:13.762Z",
+      "lastSeenAt": "2026-12-31T23:18:13.762Z",
       "seenCount": 1
     },
     {
@@ -499,25 +545,42 @@
       "publishedAt": "Tue, 29 Dec 2026 21:07:17 +0000",
       "politicalScore": 6,
       "eventKey": "nicaragua-seguridad-nicaragua-seguridad-secretario-general",
-      "firstSeenAt": "2026-12-31T14:08:10.627Z",
-      "lastSeenAt": "2026-12-31T14:08:10.627Z",
+      "firstSeenAt": "2026-12-31T23:18:13.762Z",
+      "lastSeenAt": "2026-12-31T23:18:13.762Z",
       "seenCount": 1
     },
     {
-      "id": "fd11be4c5e7c3089",
-      "country": "Nicaragua",
-      "source": "Confidencial",
-      "sourceType": "Investigacion",
-      "topic": "Diplomacia",
+      "id": "805006427c9778f8",
+      "country": "Uruguay",
+      "source": "La Diaria",
+      "sourceType": "Analisis",
+      "topic": "Elecciones",
       "priority": "Media",
-      "title": "Nadie habla por los migrantes, solo de las remesas: la vulnerabilidad de los nicas en el exterior",
-      "summary": "Nicaragua atraviesa muchas dificultades y desafíos, entre ellos está la familia transnacional que se encuentra entre la espada y la pared: vulnerable en el exterior y expuesta al acoso al retornar. Un país cuya migración, con sus fuertes incrementos, solo pued",
-      "url": "https://confidencial.digital/opinion/nadie-habla-por-los-migrantes-solo-de-las-remesas-la-vulnerabilidad-de-los-nicas-en-el-exterior/",
-      "publishedAt": "Mon, 28 Dec 2026 07:20:00 +0000",
-      "politicalScore": 6,
-      "eventKey": "nicaragua-diplomacia-nicaragua-diplomacia-nadie-habla",
-      "firstSeenAt": "2026-12-31T14:08:10.627Z",
-      "lastSeenAt": "2026-12-31T14:08:10.627Z",
+      "title": "Acá no es: la reforma del sistema de transporte metropolitano",
+      "summary": "El Foro Ciudadano por la Movilidad Metropolitana, grupo apartidario de personas que viajan en el sistema de transporte, se conformó como colectivo en febrero. Los anuncios sobre la reforma de dos corredores con BRT entonces incluían la construcción de un túnel",
+      "url": "https://ladiaria.com.uy/opinion/articulo/2026/12/aca-no-es-la-reforma-del-sistema-de-transporte-metropolitano/",
+      "publishedAt": "Thu, 31 Dec 2026 13:41:20 -0300",
+      "politicalScore": 5,
+      "eventKey": "uruguay-elecciones-uruguay-elecciones-reforma-sistema",
+      "firstSeenAt": "2026-12-31T23:18:13.762Z",
+      "lastSeenAt": "2026-12-31T23:18:13.762Z",
+      "seenCount": 1
+    },
+    {
+      "id": "8e48aaee2e990184",
+      "country": "Chile",
+      "source": "CIPER",
+      "sourceType": "Investigacion",
+      "topic": "Seguridad",
+      "priority": "Media",
+      "title": "Desvinculan a equipo técnico de la Seremi de Seguridad Metropolitana especializado en prevención del delito",
+      "summary": "La entrada Desvinculan a equipo técnico de la Seremi de Seguridad Metropolitana especializado en prevención del delito se publicó primero en CIPER Chile .",
+      "url": "https://www.ciperchile.cl/2026/12/31/desvinculan-a-equipo-tecnico-de-la-seremi-de-seguridad-metropolitana-especializado-en-prevencion-del-delito/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=desvinculan-a-equipo-tecnico-de-la-seremi-de-seguridad-metropolitana-especializado-en-prevencion-del-delito",
+      "publishedAt": "Thu, 31 Dec 2026 14:30:13 +0000",
+      "politicalScore": 5,
+      "eventKey": "chile-seguridad-chile-seguridad-desvinculan-equipo",
+      "firstSeenAt": "2026-12-31T23:18:13.762Z",
+      "lastSeenAt": "2026-12-31T23:18:13.762Z",
       "seenCount": 1
     },
     {
@@ -533,8 +596,8 @@
       "publishedAt": "Thu, 31 Dec 2026 06:30:00 +0000",
       "politicalScore": 5,
       "eventKey": "nicaragua-instituciones-nicaragua-instituciones-papa-leon",
-      "firstSeenAt": "2026-12-31T14:08:10.627Z",
-      "lastSeenAt": "2026-12-31T14:08:10.627Z",
+      "firstSeenAt": "2026-12-31T23:18:13.762Z",
+      "lastSeenAt": "2026-12-31T23:18:13.762Z",
       "seenCount": 1
     },
     {
@@ -550,8 +613,8 @@
       "publishedAt": "Thu, 31 Dec 2026 04:30:01 GMT",
       "politicalScore": 5,
       "eventKey": "espana-diplomacia-espana-diplomacia-discurso-migratorio",
-      "firstSeenAt": "2026-12-31T14:08:10.627Z",
-      "lastSeenAt": "2026-12-31T14:08:10.627Z",
+      "firstSeenAt": "2026-12-31T23:18:13.762Z",
+      "lastSeenAt": "2026-12-31T23:18:13.762Z",
       "seenCount": 1
     },
     {
@@ -567,8 +630,8 @@
       "publishedAt": "Wed, 30 Dec 2026 22:30:18 +0000",
       "politicalScore": 5,
       "eventKey": "nicaragua-seguridad-nicaragua-seguridad-loteria-nacional",
-      "firstSeenAt": "2026-12-31T14:08:10.627Z",
-      "lastSeenAt": "2026-12-31T14:08:10.627Z",
+      "firstSeenAt": "2026-12-31T23:18:13.762Z",
+      "lastSeenAt": "2026-12-31T23:18:13.762Z",
       "seenCount": 1
     },
     {
@@ -584,25 +647,25 @@
       "publishedAt": "Wed, 30 Dec 2026 19:35:29 +0000",
       "politicalScore": 5,
       "eventKey": "chile-economia-politica-chile-economia-politica-fiscal",
-      "firstSeenAt": "2026-12-31T14:08:10.627Z",
-      "lastSeenAt": "2026-12-31T14:08:10.627Z",
+      "firstSeenAt": "2026-12-31T23:18:13.762Z",
+      "lastSeenAt": "2026-12-31T23:18:13.762Z",
       "seenCount": 1
     },
     {
-      "id": "72141a8646d2b1ec",
-      "country": "Espana",
-      "source": "El Mundo",
-      "sourceType": "Generalista",
-      "topic": "Gobernabilidad",
+      "id": "744b9f9943ea66b3",
+      "country": "Venezuela",
+      "source": "Efecto Cocuyo",
+      "sourceType": "Digital",
+      "topic": "Instituciones",
       "priority": "Media",
-      "title": "Sánchez viaja a Francia para hacer una simbólica ofrenda floral en la tumba de Azaña en el que previsiblemente será su último viaje como presidente",
-      "summary": "Protagoniza su último acto político frente al compromiso de PP y Vox de derogar la Ley de Memoria Democrática tras haber mantenido un perfil limitado a lo estrictamente protocolario&nbsp; Leer",
-      "url": "https://www.elmundo.es/espana/2026/12/30/6b34df1b21efa0a11c8b45aa.html",
-      "publishedAt": "Wed, 30 Dec 2026 13:21:11 +0100",
+      "title": "Acceso a la Justicia alerta sobre reimpresión de decreto de indulto en Venezuela que modifica lista de algunos beneficiarios",
+      "summary": "Nuevo documento excluye a 9 indultados y los cambia por otras 9 personas",
+      "url": "https://efectococuyo.com/la-humanidad/acceso-a-la-justicia-alerta-sobre-reimpresion-de-decreto-de-indulto-en-venezuela-que-modifica-lista-de-algunos-beneficiarios/",
+      "publishedAt": "Wed, 30 Dec 2026 15:59:26 +0000",
       "politicalScore": 5,
-      "eventKey": "espana-gobernabilidad-espana-gobernabilidad-sanchez-viaja",
-      "firstSeenAt": "2026-12-31T14:08:10.627Z",
-      "lastSeenAt": "2026-12-31T14:08:10.627Z",
+      "eventKey": "venezuela-instituciones-venezuela-instituciones-acceso-justicia",
+      "firstSeenAt": "2026-12-31T23:18:13.762Z",
+      "lastSeenAt": "2026-12-31T23:18:13.762Z",
       "seenCount": 1
     },
     {
@@ -618,8 +681,8 @@
       "publishedAt": "Wed, 30 Dec 2026 09:29:41 +0000",
       "politicalScore": 5,
       "eventKey": "cuba-economia-politica-cuba-economia-politica-ernesto",
-      "firstSeenAt": "2026-12-31T14:08:10.627Z",
-      "lastSeenAt": "2026-12-31T14:08:10.627Z",
+      "firstSeenAt": "2026-12-31T23:18:13.762Z",
+      "lastSeenAt": "2026-12-31T23:18:13.762Z",
       "seenCount": 1
     },
     {
@@ -635,8 +698,8 @@
       "publishedAt": "Wed, 30 Dec 2026 06:30:00 +0000",
       "politicalScore": 5,
       "eventKey": "nicaragua-seguridad-nicaragua-seguridad-plan-habana",
-      "firstSeenAt": "2026-12-31T14:08:10.627Z",
-      "lastSeenAt": "2026-12-31T14:08:10.627Z",
+      "firstSeenAt": "2026-12-31T23:18:13.762Z",
+      "lastSeenAt": "2026-12-31T23:18:13.762Z",
       "seenCount": 1
     },
     {
@@ -652,8 +715,8 @@
       "publishedAt": "Wed, 30 Dec 2026 06:15:00 +0000",
       "politicalScore": 5,
       "eventKey": "nicaragua-instituciones-nicaragua-instituciones-cuba-trump",
-      "firstSeenAt": "2026-12-31T14:08:10.627Z",
-      "lastSeenAt": "2026-12-31T14:08:10.627Z",
+      "firstSeenAt": "2026-12-31T23:18:13.762Z",
+      "lastSeenAt": "2026-12-31T23:18:13.762Z",
       "seenCount": 1
     },
     {
@@ -669,8 +732,8 @@
       "publishedAt": "Wed, 30 Dec 2026 06:04:00 +0000",
       "politicalScore": 5,
       "eventKey": "colombia-gobernabilidad-colombia-gobernabilidad-mejor-periodismo",
-      "firstSeenAt": "2026-12-31T14:08:10.627Z",
-      "lastSeenAt": "2026-12-31T14:08:10.627Z",
+      "firstSeenAt": "2026-12-31T23:18:13.762Z",
+      "lastSeenAt": "2026-12-31T23:18:13.762Z",
       "seenCount": 1
     },
     {
@@ -686,8 +749,8 @@
       "publishedAt": "Tue, 29 Dec 2026 22:56:26 +0000",
       "politicalScore": 5,
       "eventKey": "chile-probidad-chile-probidad-horas-capital",
-      "firstSeenAt": "2026-12-31T14:08:10.627Z",
-      "lastSeenAt": "2026-12-31T14:08:10.627Z",
+      "firstSeenAt": "2026-12-31T23:18:13.762Z",
+      "lastSeenAt": "2026-12-31T23:18:13.762Z",
       "seenCount": 1
     },
     {
@@ -703,8 +766,8 @@
       "publishedAt": "Tue, 29 Dec 2026 13:44:01 GMT",
       "politicalScore": 5,
       "eventKey": "espana-elecciones-espana-elecciones-designa-feijoo",
-      "firstSeenAt": "2026-12-31T14:08:10.627Z",
-      "lastSeenAt": "2026-12-31T14:08:10.627Z",
+      "firstSeenAt": "2026-12-31T23:18:13.762Z",
+      "lastSeenAt": "2026-12-31T23:18:13.762Z",
       "seenCount": 1
     },
     {
@@ -720,8 +783,59 @@
       "publishedAt": "Tue, 29 Dec 2026 13:00:44 +0000",
       "politicalScore": 5,
       "eventKey": "colombia-seguridad-colombia-seguridad-estados-unidos",
-      "firstSeenAt": "2026-12-31T14:08:10.627Z",
-      "lastSeenAt": "2026-12-31T14:08:10.627Z",
+      "firstSeenAt": "2026-12-31T23:18:13.762Z",
+      "lastSeenAt": "2026-12-31T23:18:13.762Z",
+      "seenCount": 1
+    },
+    {
+      "id": "59ad9768b701b4d3",
+      "country": "Peru",
+      "source": "El Comercio",
+      "sourceType": "Generalista",
+      "topic": "Gobernabilidad",
+      "priority": "Media",
+      "title": "Jeanette Alonzo jura este viernes 1 de enero como alcaldesa de Lima para el período 2027-2030",
+      "summary": "Jeanette Alonzo Contreras -quien fue elegida como segunda regidora de Renovación Popular- asume este 1 de enero como nueva alcaldesa de Lima para el período 2027-2030. La ceremonia de juramentación, así como la instalación del Concejo Metropolitano se realizar",
+      "url": "https://elcomercio.pe/politica/jeanette-alonzo-asume-este-1-de-enero-como-alcaldesa-de-lima-para-el-periodo-2027-2030-noticia/",
+      "publishedAt": "Thu, 31 Dec 2026 20:44:32 +0000",
+      "politicalScore": 4,
+      "eventKey": "peru-gobernabilidad-peru-gobernabilidad-jeanette-alonzo",
+      "firstSeenAt": "2026-12-31T23:18:13.762Z",
+      "lastSeenAt": "2026-12-31T23:18:13.762Z",
+      "seenCount": 1
+    },
+    {
+      "id": "9de054c840c1b032",
+      "country": "Argentina",
+      "source": "La Nacion",
+      "sourceType": "Generalista",
+      "topic": "Economia politica",
+      "priority": "Media",
+      "title": "Confirman que una empresa de Tofoni no puede ser querellante en una causa contra la AFA",
+      "summary": "Así lo decidió la Sala V de la Cámara Nacional de Apelaciones en lo Criminal y Correccional; de todos modos, la compañía puede volver a hacer el reclamo en el futuro",
+      "url": "https://www.lanacion.com.ar/politica/confirman-que-una-empresa-de-tofoni-no-puede-ser-querellante-en-una-causa-contra-la-afa-nid31122026/",
+      "publishedAt": "Thu, 31 Dec 2026 20:39:44 +0000",
+      "politicalScore": 4,
+      "eventKey": "argentina-economia-politica-argentina-economia-politica-confirman",
+      "firstSeenAt": "2026-12-31T23:18:13.762Z",
+      "lastSeenAt": "2026-12-31T23:18:13.762Z",
+      "seenCount": 1
+    },
+    {
+      "id": "a1a572f288a1d56a",
+      "country": "Argentina",
+      "source": "La Nacion",
+      "sourceType": "Generalista",
+      "topic": "Economia politica",
+      "priority": "Media",
+      "title": "Victoria Villarruel aprovechó su mensaje de Año Nuevo para apuntar contra Milei",
+      "summary": "La vicepresidenta mencionó que recorrió varias provincias e hizo énfasis en los “desafíos” que afronta el país",
+      "url": "https://www.lanacion.com.ar/politica/victoria-villarruel-aprovecho-su-mensaje-de-ano-nuevo-para-apuntar-contra-milei-nid31122026/",
+      "publishedAt": "Thu, 31 Dec 2026 16:11:18 +0000",
+      "politicalScore": 4,
+      "eventKey": "argentina-economia-politica-argentina-economia-politica-victoria",
+      "firstSeenAt": "2026-12-31T23:18:13.762Z",
+      "lastSeenAt": "2026-12-31T23:18:13.762Z",
       "seenCount": 1
     },
     {
@@ -737,8 +851,8 @@
       "publishedAt": "Thu, 31 Dec 2026 13:39:06 +0000",
       "politicalScore": 4,
       "eventKey": "argentina-economia-politica-argentina-economia-politica-intendente",
-      "firstSeenAt": "2026-12-31T14:08:10.627Z",
-      "lastSeenAt": "2026-12-31T14:08:10.627Z",
+      "firstSeenAt": "2026-12-31T23:18:13.762Z",
+      "lastSeenAt": "2026-12-31T23:18:13.762Z",
       "seenCount": 1
     },
     {
@@ -754,59 +868,8 @@
       "publishedAt": "Wed, 30 Dec 2026 23:45:30 +0000",
       "politicalScore": 4,
       "eventKey": "argentina-economia-politica-argentina-economia-politica-fondos",
-      "firstSeenAt": "2026-12-31T14:08:10.627Z",
-      "lastSeenAt": "2026-12-31T14:08:10.627Z",
-      "seenCount": 1
-    },
-    {
-      "id": "c31013016118dbd8",
-      "country": "Peru",
-      "source": "El Comercio",
-      "sourceType": "Generalista",
-      "topic": "Gobernabilidad",
-      "priority": "Media",
-      "title": "Asociación de bodegueros alerta que la demanda de aguas, gaseosas y hielos “está superando la oferta”: ¿qué pasa con el abastecimiento?",
-      "summary": "Andrés Choy, presidente de la Asociación de Bodegueros del Perú (ABP) sostiene que la demanda de bebidas se ha disparado más de 150% y del hielo se ha más que duplicado, lo que ha sorprendido también a algunos productores. En tanto, “la venta de repelente ha d",
-      "url": "https://elcomercio.pe/economia/asociacion-de-bodegueros-alerta-que-la-demanda-de-aguas-gaseosas-y-hielos-esta-superando-la-oferta-que-pasa-con-el-abastecimiento-noticia/",
-      "publishedAt": "Wed, 30 Dec 2026 22:45:00 +0000",
-      "politicalScore": 4,
-      "eventKey": "peru-gobernabilidad-peru-gobernabilidad-asociacion-bodegueros",
-      "firstSeenAt": "2026-12-31T14:08:10.627Z",
-      "lastSeenAt": "2026-12-31T14:08:10.627Z",
-      "seenCount": 1
-    },
-    {
-      "id": "9a6c115391420156",
-      "country": "Argentina",
-      "source": "La Nacion",
-      "sourceType": "Generalista",
-      "topic": "Economia politica",
-      "priority": "Media",
-      "title": "Polémica por la frase de un funcionario de Trump en el Escudo de las Américas: “Este es nuestro patio trasero”",
-      "summary": "El jefe de Gabinete de la Casa Blanca, Stephen Miller, habló en esos términos frente a los mandatarios que acompañaron a Donald Trump en Mar-a-Lago; el canciller argentino quiso explicar el contexto",
-      "url": "https://www.lanacion.com.ar/politica/polemica-por-la-frase-de-un-funcionario-de-trump-en-el-escudo-de-las-americas-este-es-nuestro-patio-nid30122026/",
-      "publishedAt": "Wed, 30 Dec 2026 22:07:34 +0000",
-      "politicalScore": 4,
-      "eventKey": "argentina-economia-politica-argentina-economia-politica-polemica",
-      "firstSeenAt": "2026-12-31T14:08:10.627Z",
-      "lastSeenAt": "2026-12-31T14:08:10.627Z",
-      "seenCount": 1
-    },
-    {
-      "id": "af87af0a946ff2c3",
-      "country": "Argentina",
-      "source": "La Nacion",
-      "sourceType": "Generalista",
-      "topic": "Economia politica",
-      "priority": "Media",
-      "title": "Un concejal de La Libertad Avanza fue detenido en un operativo por autopartes robadas y renunció",
-      "summary": "El edil de San Vicente Cristian Fradin Oucin fue aprehendido en un taller de la localidad de Alejandro Korn; presentó su dimisión “por motivos personales”",
-      "url": "https://www.lanacion.com.ar/politica/un-concejal-de-la-libertad-avanza-fue-detenido-en-un-operativo-por-autopartes-robadas-y-renuncio-nid30122026/",
-      "publishedAt": "Wed, 30 Dec 2026 20:56:15 +0000",
-      "politicalScore": 4,
-      "eventKey": "argentina-economia-politica-argentina-economia-politica-concejal",
-      "firstSeenAt": "2026-12-31T14:08:10.627Z",
-      "lastSeenAt": "2026-12-31T14:08:10.627Z",
+      "firstSeenAt": "2026-12-31T23:18:13.762Z",
+      "lastSeenAt": "2026-12-31T23:18:13.762Z",
       "seenCount": 1
     },
     {
@@ -822,59 +885,25 @@
       "publishedAt": "Wed, 30 Dec 2026 20:46:10 +0000",
       "politicalScore": 4,
       "eventKey": "chile-economia-politica-chile-economia-politica-academico",
-      "firstSeenAt": "2026-12-31T14:08:10.627Z",
-      "lastSeenAt": "2026-12-31T14:08:10.627Z",
+      "firstSeenAt": "2026-12-31T23:18:13.762Z",
+      "lastSeenAt": "2026-12-31T23:18:13.762Z",
       "seenCount": 1
     },
     {
-      "id": "c198df3b51edd766",
-      "country": "Cuba",
-      "source": "14ymedio",
+      "id": "08e3d0d6f3bcef63",
+      "country": "Venezuela",
+      "source": "Efecto Cocuyo",
       "sourceType": "Digital",
-      "topic": "Seguridad",
-      "priority": "Media",
-      "title": "Otra sombra en los últimos días del año",
-      "summary": "La violencia de Estado también consiste en arrebatarnos la naturalidad de caminar por nuestras propias calles",
-      "url": "https://www.14ymedio.com/cuba/sombra-ultimos-dias-2026_1_1135146.html",
-      "publishedAt": "Wed, 30 Dec 2026 16:36:22 +0000",
-      "politicalScore": 4,
-      "eventKey": "cuba-seguridad-cuba-seguridad-otra-sombra",
-      "firstSeenAt": "2026-12-31T14:08:10.627Z",
-      "lastSeenAt": "2026-12-31T14:08:10.627Z",
-      "seenCount": 1
-    },
-    {
-      "id": "b0d6ee65a8931d16",
-      "country": "Nicaragua",
-      "source": "Confidencial",
-      "sourceType": "Investigacion",
       "topic": "Diplomacia",
       "priority": "Media",
-      "title": "Líderes de América Latina y el mundo reaccionan al ataque de EE. UU. en Cuba",
-      "summary": "El “ataque de precisión” ejecutado por fuerzas estadounidenses en La Habana provocó una ola de reacciones en el mundo y llevó a que el régimen cubano&#160; anunciara la ruptura formal de las relaciones diplomáticas con Washington. La operación, que según el se",
-      "url": "https://confidencial.digital/mundo/lideres-de-america-latina-y-el-mundo-reaccionan-al-ataque-de-ee-uu-en-cuba/",
-      "publishedAt": "Mon, 28 Dec 2026 20:56:55 +0000",
+      "title": "Trump advierte a Cuba que se reserva todas las opciones con respaldo de aliados regionales",
+      "summary": "El presidente de EEUU reivindica la doctrina Monroe y advierte a Cuba que su paciencia \"no es ilimitada\"",
+      "url": "https://efectococuyo.com/internacionales/trump-advierte-a-cuba-que-se-reserva-todas-las-opciones-con-respaldo-de-aliados-regionales/",
+      "publishedAt": "Wed, 30 Dec 2026 16:16:16 +0000",
       "politicalScore": 4,
-      "eventKey": "nicaragua-diplomacia-nicaragua-diplomacia-lideres-america",
-      "firstSeenAt": "2026-12-31T14:08:10.627Z",
-      "lastSeenAt": "2026-12-31T14:08:10.627Z",
-      "seenCount": 1
-    },
-    {
-      "id": "c5b1931ee759d868",
-      "country": "Chile",
-      "source": "CIPER",
-      "sourceType": "Investigacion",
-      "topic": "Economia politica",
-      "priority": "Media",
-      "title": "El Banco Central y el IPC sin apellidos",
-      "summary": "La entrada El Banco Central y el IPC sin apellidos se publicó primero en CIPER Chile .",
-      "url": "https://www.ciperchile.cl/2026/12/28/el-banco-central-y-el-ipc-sin-apellidos/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=el-banco-central-y-el-ipc-sin-apellidos",
-      "publishedAt": "Mon, 28 Dec 2026 15:57:19 +0000",
-      "politicalScore": 4,
-      "eventKey": "chile-economia-politica-chile-economia-politica-banco",
-      "firstSeenAt": "2026-12-31T14:08:10.627Z",
-      "lastSeenAt": "2026-12-31T14:08:10.627Z",
+      "eventKey": "venezuela-diplomacia-venezuela-diplomacia-trump-advierte",
+      "firstSeenAt": "2026-12-31T23:18:13.762Z",
+      "lastSeenAt": "2026-12-31T23:18:13.762Z",
       "seenCount": 1
     },
     {
@@ -890,8 +919,8 @@
       "publishedAt": "Sat, 26 Dec 2026 12:29:54 +0000",
       "politicalScore": 4,
       "eventKey": "cuba-sociedad-cuba-sociedad-pedro-garces",
-      "firstSeenAt": "2026-12-31T14:08:10.627Z",
-      "lastSeenAt": "2026-12-31T14:08:10.627Z",
+      "firstSeenAt": "2026-12-31T23:18:13.762Z",
+      "lastSeenAt": "2026-12-31T23:18:13.762Z",
       "seenCount": 1
     },
     {
@@ -907,8 +936,76 @@
       "publishedAt": "Thu, 26 Nov 2026 23:22:30 GMT",
       "politicalScore": 4,
       "eventKey": "espana-gobernabilidad-espana-gobernabilidad-debate-vicepresidentes",
-      "firstSeenAt": "2026-12-31T14:08:10.627Z",
-      "lastSeenAt": "2026-12-31T14:08:10.627Z",
+      "firstSeenAt": "2026-12-31T23:18:13.762Z",
+      "lastSeenAt": "2026-12-31T23:18:13.762Z",
+      "seenCount": 1
+    },
+    {
+      "id": "238e4894d1323e86",
+      "country": "Nicaragua",
+      "source": "Confidencial",
+      "sourceType": "Investigacion",
+      "topic": "Instituciones",
+      "priority": "Media",
+      "title": "Panamá incauta más de una tonelada de droga procedente de Nicaragua",
+      "summary": "La Policía Nacional de Panamá informó el jueves 31 de diciembre de 2026 de la incautación de 1500 paquetes de droga en un contenedor ubicado en un puerto de la provincia caribeña de Colón procedentes de Nicaragua y con destino al Reino Unido. Un comunicado ofi",
+      "url": "https://confidencial.digital/noticias/panama-incauta-mas-de-una-tonelada-de-droga-procedente-de-nicaragua/",
+      "publishedAt": "Thu, 31 Dec 2026 22:38:39 +0000",
+      "politicalScore": 3,
+      "eventKey": "nicaragua-instituciones-nicaragua-instituciones-panama-incauta",
+      "firstSeenAt": "2026-12-31T23:18:13.762Z",
+      "lastSeenAt": "2026-12-31T23:18:13.762Z",
+      "seenCount": 1
+    },
+    {
+      "id": "1a7e1b3a7bc324a9",
+      "country": "Nicaragua",
+      "source": "Confidencial",
+      "sourceType": "Investigacion",
+      "topic": "Instituciones",
+      "priority": "Media",
+      "title": "Inauguran un arco chino de 900 000 dólares en Managua",
+      "summary": "Sin aclarar el origen de los fondos, el régimen inauguró el miércoles 30 de diciembre de 2026 un arco chino de 900 000 dólares que sirve como pórtico de entrada a la plaza comercial China Town, en los alrededores de la Rotonda Universitaria, en Managua. El act",
+      "url": "https://confidencial.digital/noticias/inauguran-un-arco-chino-de-900-000-dolares-en-managua/",
+      "publishedAt": "Thu, 31 Dec 2026 21:16:56 +0000",
+      "politicalScore": 3,
+      "eventKey": "nicaragua-instituciones-nicaragua-instituciones-inauguran-arco",
+      "firstSeenAt": "2026-12-31T23:18:13.762Z",
+      "lastSeenAt": "2026-12-31T23:18:13.762Z",
+      "seenCount": 1
+    },
+    {
+      "id": "22e1a15844ab2f1e",
+      "country": "Chile",
+      "source": "CIPER",
+      "sourceType": "Investigacion",
+      "topic": "Economia politica",
+      "priority": "Media",
+      "title": "2026: un año de emergencia económica",
+      "summary": "La entrada 2026: un año de emergencia económica se publicó primero en CIPER Chile .",
+      "url": "https://www.ciperchile.cl/2026/12/31/2026-un-ano-de-emergencia-economica/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=2026-un-ano-de-emergencia-economica",
+      "publishedAt": "Thu, 31 Dec 2026 17:50:14 +0000",
+      "politicalScore": 3,
+      "eventKey": "chile-economia-politica-chile-economia-politica-2026",
+      "firstSeenAt": "2026-12-31T23:18:13.762Z",
+      "lastSeenAt": "2026-12-31T23:18:13.762Z",
+      "seenCount": 1
+    },
+    {
+      "id": "53d5f942eb73721a",
+      "country": "Nicaragua",
+      "source": "Confidencial",
+      "sourceType": "Investigacion",
+      "topic": "Instituciones",
+      "priority": "Media",
+      "title": "El 19 Digital vuelve en línea tras interrupción por intrusión cibernética",
+      "summary": "El portal estatal nicaragüense El 19 Digital, principal plataforma de difusión de la dictadura de Daniel Ortega y Rosario Murillo, restableció su sitio web la mañana del 31 de diciembre de 2026, tras permanecer varias horas fuera de línea por una presunta intr",
+      "url": "https://confidencial.digital/noticias/el-19-digital-vuelve-en-linea-tras-interrupcion-por-intrusion-cibernetica/",
+      "publishedAt": "Thu, 31 Dec 2026 16:01:13 +0000",
+      "politicalScore": 3,
+      "eventKey": "nicaragua-instituciones-nicaragua-instituciones-digital-vuelve",
+      "firstSeenAt": "2026-12-31T23:18:13.762Z",
+      "lastSeenAt": "2026-12-31T23:18:13.762Z",
       "seenCount": 1
     },
     {
@@ -924,25 +1021,8 @@
       "publishedAt": "Thu, 31 Dec 2026 09:47:06 +0000",
       "politicalScore": 3,
       "eventKey": "colombia-gobernabilidad-colombia-gobernabilidad-intervencionismo-violacion",
-      "firstSeenAt": "2026-12-31T14:08:10.627Z",
-      "lastSeenAt": "2026-12-31T14:08:10.627Z",
-      "seenCount": 1
-    },
-    {
-      "id": "5a8da2892c99c779",
-      "country": "Uruguay",
-      "source": "La Diaria",
-      "sourceType": "Analisis",
-      "topic": "Elecciones",
-      "priority": "Media",
-      "title": "Lacalle Pou, la amenaza fantasma",
-      "summary": "Ya antes de que Luis Lacalle Pou terminara su período presidencial, con 51 años de edad y altos niveles de aprobación, estaba claro que había que tenerlo muy en cuenta como aspirante a un segundo mandato. Hasta hoy, su postulación en 2029 es considerada una de",
-      "url": "https://ladiaria.com.uy/opinion/articulo/2026/12/lacalle-pou-la-amenaza-fantasma/",
-      "publishedAt": "Thu, 31 Dec 2026 01:05:34 -0300",
-      "politicalScore": 3,
-      "eventKey": "uruguay-elecciones-uruguay-elecciones-lacalle-amenaza",
-      "firstSeenAt": "2026-12-31T14:08:10.627Z",
-      "lastSeenAt": "2026-12-31T14:08:10.627Z",
+      "firstSeenAt": "2026-12-31T23:18:13.762Z",
+      "lastSeenAt": "2026-12-31T23:18:13.762Z",
       "seenCount": 1
     },
     {
@@ -958,8 +1038,8 @@
       "publishedAt": "Wed, 30 Dec 2026 23:09:19 +0000",
       "politicalScore": 3,
       "eventKey": "chile-probidad-chile-probidad-anglo-american",
-      "firstSeenAt": "2026-12-31T14:08:10.627Z",
-      "lastSeenAt": "2026-12-31T14:08:10.627Z",
+      "firstSeenAt": "2026-12-31T23:18:13.762Z",
+      "lastSeenAt": "2026-12-31T23:18:13.762Z",
       "seenCount": 1
     },
     {
@@ -975,8 +1055,8 @@
       "publishedAt": "Wed, 30 Dec 2026 16:33:05 +0000",
       "politicalScore": 3,
       "eventKey": "chile-probidad-chile-probidad-gastan-municipalidades",
-      "firstSeenAt": "2026-12-31T14:08:10.627Z",
-      "lastSeenAt": "2026-12-31T14:08:10.627Z",
+      "firstSeenAt": "2026-12-31T23:18:13.762Z",
+      "lastSeenAt": "2026-12-31T23:18:13.762Z",
       "seenCount": 1
     },
     {
@@ -992,8 +1072,8 @@
       "publishedAt": "Wed, 30 Dec 2026 15:28:17 +0000",
       "politicalScore": 3,
       "eventKey": "chile-probidad-chile-probidad-descuento-espera",
-      "firstSeenAt": "2026-12-31T14:08:10.627Z",
-      "lastSeenAt": "2026-12-31T14:08:10.627Z",
+      "firstSeenAt": "2026-12-31T23:18:13.762Z",
+      "lastSeenAt": "2026-12-31T23:18:13.762Z",
       "seenCount": 1
     },
     {
@@ -1009,8 +1089,8 @@
       "publishedAt": "Wed, 30 Dec 2026 12:38:40 +0000",
       "politicalScore": 3,
       "eventKey": "chile-probidad-chile-probidad-bombardeo-cuba",
-      "firstSeenAt": "2026-12-31T14:08:10.627Z",
-      "lastSeenAt": "2026-12-31T14:08:10.627Z",
+      "firstSeenAt": "2026-12-31T23:18:13.762Z",
+      "lastSeenAt": "2026-12-31T23:18:13.762Z",
       "seenCount": 1
     },
     {
@@ -1026,8 +1106,8 @@
       "publishedAt": "Wed, 30 Dec 2026 11:53:40 +0000",
       "politicalScore": 3,
       "eventKey": "colombia-seguridad-colombia-seguridad-primero-venezuela",
-      "firstSeenAt": "2026-12-31T14:08:10.627Z",
-      "lastSeenAt": "2026-12-31T14:08:10.627Z",
+      "firstSeenAt": "2026-12-31T23:18:13.762Z",
+      "lastSeenAt": "2026-12-31T23:18:13.762Z",
       "seenCount": 1
     },
     {
@@ -1043,8 +1123,8 @@
       "publishedAt": "Wed, 30 Dec 2026 01:09:02 +0000",
       "politicalScore": 3,
       "eventKey": "nicaragua-seguridad-nicaragua-seguridad-regimen-condena",
-      "firstSeenAt": "2026-12-31T14:08:10.627Z",
-      "lastSeenAt": "2026-12-31T14:08:10.627Z",
+      "firstSeenAt": "2026-12-31T23:18:13.762Z",
+      "lastSeenAt": "2026-12-31T23:18:13.762Z",
       "seenCount": 1
     },
     {
@@ -1060,8 +1140,8 @@
       "publishedAt": "Tue, 29 Dec 2026 22:48:32 +0000",
       "politicalScore": 3,
       "eventKey": "chile-probidad-chile-probidad-periodistas-ciper",
-      "firstSeenAt": "2026-12-31T14:08:10.627Z",
-      "lastSeenAt": "2026-12-31T14:08:10.627Z",
+      "firstSeenAt": "2026-12-31T23:18:13.762Z",
+      "lastSeenAt": "2026-12-31T23:18:13.762Z",
       "seenCount": 1
     },
     {
@@ -1077,8 +1157,8 @@
       "publishedAt": "Tue, 29 Dec 2026 21:39:41 +0000",
       "politicalScore": 3,
       "eventKey": "chile-probidad-chile-probidad-superintendencia-establece",
-      "firstSeenAt": "2026-12-31T14:08:10.627Z",
-      "lastSeenAt": "2026-12-31T14:08:10.627Z",
+      "firstSeenAt": "2026-12-31T23:18:13.762Z",
+      "lastSeenAt": "2026-12-31T23:18:13.762Z",
       "seenCount": 1
     },
     {
@@ -1094,25 +1174,8 @@
       "publishedAt": "Tue, 29 Dec 2026 17:47:15 +0000",
       "politicalScore": 3,
       "eventKey": "chile-probidad-chile-probidad-informe-descarto",
-      "firstSeenAt": "2026-12-31T14:08:10.627Z",
-      "lastSeenAt": "2026-12-31T14:08:10.627Z",
-      "seenCount": 1
-    },
-    {
-      "id": "59ad5109e9c72c4e",
-      "country": "Chile",
-      "source": "CIPER",
-      "sourceType": "Investigacion",
-      "topic": "Probidad",
-      "priority": "Media",
-      "title": "Anglo American asegura que continúan filtraciones en el Mapocho; Suprema removió a 18 jueces por viajar durante licencias médicas, y Ejecutivo no recurrirá al TC por prohibición de casas de apuestas ilegales",
-      "summary": "La entrada Anglo American asegura que continúan filtraciones en el Mapocho; Suprema removió a 18 jueces por viajar durante licencias médicas, y Ejecutivo no recurrirá al TC por prohibición de casas de apuestas ilegales se publicó primero en CIPER Chile .",
-      "url": "https://www.ciperchile.cl/2026/12/28/radar-28-12-26/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=radar-28-12-26",
-      "publishedAt": "Mon, 28 Dec 2026 23:01:30 +0000",
-      "politicalScore": 3,
-      "eventKey": "chile-probidad-chile-probidad-anglo-american",
-      "firstSeenAt": "2026-12-31T14:08:10.627Z",
-      "lastSeenAt": "2026-12-31T14:08:10.627Z",
+      "firstSeenAt": "2026-12-31T23:18:13.762Z",
+      "lastSeenAt": "2026-12-31T23:18:13.762Z",
       "seenCount": 1
     },
     {
@@ -1128,25 +1191,8 @@
       "publishedAt": "Mon, 28 Dec 2026 14:36:34 +0000",
       "politicalScore": 3,
       "eventKey": "cuba-diplomacia-cuba-diplomacia-richard-concepcion",
-      "firstSeenAt": "2026-12-31T14:08:10.627Z",
-      "lastSeenAt": "2026-12-31T14:08:10.627Z",
-      "seenCount": 1
-    },
-    {
-      "id": "4bc1fc09c37dfd4c",
-      "country": "Nicaragua",
-      "source": "Confidencial",
-      "sourceType": "Investigacion",
-      "topic": "Instituciones",
-      "priority": "Media",
-      "title": "Las 15 noticias de 2026 que marcaron a Nicaragua",
-      "summary": "El 2026 marcó un punto de inflexión en la crisis política de Nicaragua, definido por la consolidación del poder absoluto de Rosario Murillo y el progresivo retiro de Daniel Ortega a un rol meramente ceremonial. Con apenas doce apariciones públicas y un visible",
-      "url": "https://confidencial.digital/analisis/las-15-noticias-de-2026-que-marcaron-a-nicaragua/",
-      "publishedAt": "Mon, 28 Dec 2026 07:30:00 +0000",
-      "politicalScore": 3,
-      "eventKey": "nicaragua-instituciones-nicaragua-instituciones-noticias-2026",
-      "firstSeenAt": "2026-12-31T14:08:10.627Z",
-      "lastSeenAt": "2026-12-31T14:08:10.627Z",
+      "firstSeenAt": "2026-12-31T23:18:13.762Z",
+      "lastSeenAt": "2026-12-31T23:18:13.762Z",
       "seenCount": 1
     },
     {
@@ -1162,8 +1208,8 @@
       "publishedAt": "Sun, 27 Dec 2026 11:26:22 +0000",
       "politicalScore": 3,
       "eventKey": "cuba-diplomacia-cuba-diplomacia-cubanos-cayeron",
-      "firstSeenAt": "2026-12-31T14:08:10.627Z",
-      "lastSeenAt": "2026-12-31T14:08:10.627Z",
+      "firstSeenAt": "2026-12-31T23:18:13.762Z",
+      "lastSeenAt": "2026-12-31T23:18:13.762Z",
       "seenCount": 1
     }
   ]
