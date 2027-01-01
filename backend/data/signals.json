@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T23:18:13.762Z",
-  "count": 62,
+  "generatedAt": "2027-01-01T06:02:34.845Z",
+  "count": 57,
   "failures": [
     {
       "source": "primicias-ecuador",
@@ -8,12 +8,12 @@
     }
   ],
   "stats": {
-    "generatedAt": "2026-12-31T23:18:13.762Z",
-    "activeSignals": 62,
-    "archiveSignals": 120,
+    "generatedAt": "2027-01-01T06:02:34.845Z",
+    "activeSignals": 57,
+    "archiveSignals": 115,
     "countriesCovered": 9,
-    "highPrioritySignals": 18,
-    "averagePoliticalScore": 5.74
+    "highPrioritySignals": 14,
+    "averagePoliticalScore": 5.4
   },
   "briefings": [
     {
@@ -35,18 +35,17 @@
     {
       "country": "Argentina",
       "priority": "Alta",
-      "leadTitle": "Fuerte cruce entre Javier Milei y Gerardo Zamora por un video viejo que publicó el senador del Presidente en Estados Unidos",
-      "leadUrl": "https://www.lanacion.com.ar/politica/fuerte-cruce-entre-javier-milei-y-gerardo-zamora-por-un-viejo-video-del-presidente-bailando-en-nid30122026/",
+      "leadTitle": "El senador formoseño Francisco Paoltroni denunció a Gildo Insfrán por “crímenes de lesa humanidad”",
+      "leadUrl": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-apoyo-fervientemente-las-decisiones-de-trump-respecto-a-cuba-dijo-nid30122026/",
       "focusTopics": [
-        "Economia politica",
         "Seguridad",
-        "Diplomacia"
+        "Economia politica"
       ],
       "topSources": [
         "La Nacion"
       ],
       "signalCount": 13,
-      "summary": "Foco en Economia politica, Seguridad, Diplomacia. Vigilar La Nacion y La Nacion."
+      "summary": "Foco en Seguridad, Economia politica. Vigilar La Nacion y La Nacion."
     },
     {
       "country": "Nicaragua",
@@ -61,22 +60,6 @@
       ],
       "signalCount": 13,
       "summary": "Foco en Instituciones. Vigilar Confidencial y Confidencial."
-    },
-    {
-      "country": "Peru",
-      "priority": "Alta",
-      "leadTitle": "Nuevo jefe de ONPE busca implementar el “preconteo”: ¿Es viable esta propuesta que permitiría tener resultados el mismo día de las elecciones?",
-      "leadUrl": "https://elcomercio.pe/politica/nuevo-jefe-de-onpe-busca-implementar-el-preconteo-es-viable-esta-propuesta-que-permitiria-tener-resultados-el-mismo-dia-de-las-elecciones-noticia/",
-      "focusTopics": [
-        "Elecciones",
-        "Economia politica",
-        "Gobernabilidad"
-      ],
-      "topSources": [
-        "El Comercio"
-      ],
-      "signalCount": 5,
-      "summary": "Foco en Elecciones, Economia politica, Gobernabilidad. Vigilar El Comercio y El Comercio."
     },
     {
       "country": "Espana",
@@ -102,14 +85,13 @@
       "leadUrl": "https://efectococuyo.com/politica/un-ano-de-tutela-de-trump-en-venezuela-control-del-petroleo-pero-sin-fecha-de-elecciones/",
       "focusTopics": [
         "Elecciones",
-        "Instituciones",
         "Diplomacia"
       ],
       "topSources": [
         "Efecto Cocuyo"
       ],
-      "signalCount": 3,
-      "summary": "Foco en Elecciones, Instituciones, Diplomacia. Vigilar Efecto Cocuyo y Efecto Cocuyo."
+      "signalCount": 2,
+      "summary": "Foco en Elecciones, Diplomacia. Vigilar Efecto Cocuyo y Efecto Cocuyo."
     },
     {
       "country": "Cuba",
@@ -155,6 +137,20 @@
       ],
       "signalCount": 2,
       "summary": "Foco en Elecciones. Vigilar La Diaria y La Diaria."
+    },
+    {
+      "country": "Peru",
+      "priority": "Media",
+      "leadTitle": "Ministro Shinno descartó que cortes de luz en Lima se deban al uso excesivo de aire acondicionado",
+      "leadUrl": "https://elcomercio.pe/economia/ministro-shinno-descarto-que-cortes-de-luz-en-lima-se-deban-al-uso-excesivo-de-aire-acondicionado-noticia/",
+      "focusTopics": [
+        "Instituciones"
+      ],
+      "topSources": [
+        "El Comercio"
+      ],
+      "signalCount": 1,
+      "summary": "Foco en Instituciones. Vigilar El Comercio."
     }
   ],
   "signals": [
@@ -171,42 +167,8 @@
       "publishedAt": "Thu, 31 Dec 2026 18:58:28 +0000",
       "politicalScore": 15,
       "eventKey": "venezuela-elecciones-venezuela-elecciones-tutela-trump",
-      "firstSeenAt": "2026-12-31T23:18:13.762Z",
-      "lastSeenAt": "2026-12-31T23:18:13.762Z",
-      "seenCount": 1
-    },
-    {
-      "id": "a5d521dc0abddde1",
-      "country": "Peru",
-      "source": "El Comercio",
-      "sourceType": "Generalista",
-      "topic": "Elecciones",
-      "priority": "Alta",
-      "title": "Nuevo jefe de ONPE busca implementar el “preconteo”: ¿Es viable esta propuesta que permitiría tener resultados el mismo día de las elecciones?",
-      "summary": "Un día después de jurar como nuevo jefe de la Oficina Nacional de Procesos Electorales (ONPE), Carlos Loyola Escadillo, marcó distancia de la administración de Piero Corvetto al referir que no se repetirá un 12 de abril bajo su tutela de la referida institució",
-      "url": "https://elcomercio.pe/politica/nuevo-jefe-de-onpe-busca-implementar-el-preconteo-es-viable-esta-propuesta-que-permitiria-tener-resultados-el-mismo-dia-de-las-elecciones-noticia/",
-      "publishedAt": "Thu, 31 Dec 2026 20:43:44 +0000",
-      "politicalScore": 13,
-      "eventKey": "peru-elecciones-peru-elecciones-nuevo-jefe",
-      "firstSeenAt": "2026-12-31T23:18:13.762Z",
-      "lastSeenAt": "2026-12-31T23:18:13.762Z",
-      "seenCount": 1
-    },
-    {
-      "id": "48566802a97fdf4d",
-      "country": "Argentina",
-      "source": "La Nacion",
-      "sourceType": "Generalista",
-      "topic": "Economia politica",
-      "priority": "Alta",
-      "title": "Fuerte cruce entre Javier Milei y Gerardo Zamora por un video viejo que publicó el senador del Presidente en Estados Unidos",
-      "summary": "El exgobernador acusó falsamente al primer mandatario de estar esta semana bailando mientras las inundaciones azotan al Litoral argentino; las imágenes eran de marzo pasado",
-      "url": "https://www.lanacion.com.ar/politica/fuerte-cruce-entre-javier-milei-y-gerardo-zamora-por-un-viejo-video-del-presidente-bailando-en-nid30122026/",
-      "publishedAt": "Wed, 30 Dec 2026 22:30:49 +0000",
-      "politicalScore": 13,
-      "eventKey": "argentina-economia-politica-argentina-economia-politica-fuerte",
-      "firstSeenAt": "2026-12-31T23:18:13.762Z",
-      "lastSeenAt": "2026-12-31T23:18:13.762Z",
+      "firstSeenAt": "2027-01-01T06:02:34.845Z",
+      "lastSeenAt": "2027-01-01T06:02:34.845Z",
       "seenCount": 1
     },
     {
@@ -222,25 +184,8 @@
       "publishedAt": "Thu, 31 Dec 2026 03:09:02 +0000",
       "politicalScore": 12,
       "eventKey": "argentina-seguridad-argentina-seguridad-senador-formoseno",
-      "firstSeenAt": "2026-12-31T23:18:13.762Z",
-      "lastSeenAt": "2026-12-31T23:18:13.762Z",
-      "seenCount": 1
-    },
-    {
-      "id": "62d934bfdd78f2f4",
-      "country": "Argentina",
-      "source": "La Nacion",
-      "sourceType": "Generalista",
-      "topic": "Diplomacia",
-      "priority": "Alta",
-      "title": "El Gobierno cerró su mejor año en el Congreso, con un 70% de leyes propias y un récord en comparación con gestiones anteriores",
-      "summary": "De las 55 sancionadas en 2026, 39 fueron proyectos del Poder Ejecutivo; fue una cifra superior a la que logró en 2024 y 2025",
-      "url": "https://www.lanacion.com.ar/politica/el-gobierno-cerro-su-mejor-ano-en-el-congreso-con-un-70-de-leyes-propias-y-un-record-en-comparacion-nid30122026/",
-      "publishedAt": "Wed, 30 Dec 2026 22:17:45 +0000",
-      "politicalScore": 12,
-      "eventKey": "argentina-diplomacia-argentina-diplomacia-gobierno-cerro",
-      "firstSeenAt": "2026-12-31T23:18:13.762Z",
-      "lastSeenAt": "2026-12-31T23:18:13.762Z",
+      "firstSeenAt": "2027-01-01T06:02:34.845Z",
+      "lastSeenAt": "2027-01-01T06:02:34.845Z",
       "seenCount": 1
     },
     {
@@ -256,42 +201,8 @@
       "publishedAt": "Tue, 29 Dec 2026 23:00:36 +0000",
       "politicalScore": 12,
       "eventKey": "chile-economia-politica-chile-economia-politica-tribunal",
-      "firstSeenAt": "2026-12-31T23:18:13.762Z",
-      "lastSeenAt": "2026-12-31T23:18:13.762Z",
-      "seenCount": 1
-    },
-    {
-      "id": "965e4807d7661601",
-      "country": "Peru",
-      "source": "El Comercio",
-      "sourceType": "Generalista",
-      "topic": "Economia politica",
-      "priority": "Alta",
-      "title": "Revés fiscal para suspendido diputado Julián Pérez Mallqui: ¿Qué nuevas diligencias deberán realizarse tras anularse archivo de su caso?",
-      "summary": "De acuerdo a la Primera Fiscalía Suprema en lo Penal el archivo del caso contra Julián Pérez Mallqui, por agredir a su empareja, se realizó sin el fundamento adecuado, analizando de manera fragmentada los elementos de prueba y se omitieron diversas diligencias",
-      "url": "https://elcomercio.pe/politica/reves-fiscal-para-suspendido-diputado-julian-perez-mallqui-que-nuevas-diligencias-deberan-realizarse-tras-anularse-archivo-de-su-caso-noticia/",
-      "publishedAt": "Thu, 31 Dec 2026 20:44:03 +0000",
-      "politicalScore": 10,
-      "eventKey": "peru-economia-politica-peru-economia-politica-reves",
-      "firstSeenAt": "2026-12-31T23:18:13.762Z",
-      "lastSeenAt": "2026-12-31T23:18:13.762Z",
-      "seenCount": 1
-    },
-    {
-      "id": "54cf13e91b62c5a9",
-      "country": "Peru",
-      "source": "El Comercio",
-      "sourceType": "Generalista",
-      "topic": "Gobernabilidad",
-      "priority": "Alta",
-      "title": "Congreso establece nuevo horario laboral de 7 a.m. a 3 p.m. desde el 1 de enero tras norma del Gobierno",
-      "summary": "El Congreso de la República estableció un nuevo horario laboral para los trabajadores del Servicio y de la Organización Parlamentaria, que entrará en vigencia desde el jueves 1 de enero de 2027. A partir de esa fecha, la jornada de trabajo será de 7:00 a.m. a ",
-      "url": "https://elcomercio.pe/politica/congreso/congreso-establece-nuevo-horario-laboral-de-7-am-a-3-pm-desde-el-01-de-enero-de-2027-ultimas-noticia/",
-      "publishedAt": "Thu, 31 Dec 2026 20:30:00 +0000",
-      "politicalScore": 10,
-      "eventKey": "peru-gobernabilidad-peru-gobernabilidad-congreso-establece",
-      "firstSeenAt": "2026-12-31T23:18:13.762Z",
-      "lastSeenAt": "2026-12-31T23:18:13.762Z",
+      "firstSeenAt": "2027-01-01T06:02:34.845Z",
+      "lastSeenAt": "2027-01-01T06:02:34.845Z",
       "seenCount": 1
     },
     {
@@ -302,13 +213,30 @@
       "topic": "Economia politica",
       "priority": "Alta",
       "title": "Javier Milei pasa el fin de año en la quinta de Olivos y pone en pausa la agenda oficial hasta el lunes",
-      "summary": "Sin invitados a la cena, el Presidente permanecerá en la residencia durante los próximos días; regresó anoche de Estados Unidos y esta mañana habló con el nuevo primer ministro de Israel",
+      "summary": "Sin invitados a la cena, el Presidente permanecerá en la residencia durante los próximos días; regresó el miércoles a la noche de Estados Unidos y este jueves a la mañana habló con el nuevo primer ministro de Israel",
       "url": "https://www.lanacion.com.ar/politica/milei-pasa-el-fin-de-ano-en-la-quinta-de-olivos-y-pone-en-pausa-la-agenda-oficial-hasta-el-lunes-nid31122026/",
-      "publishedAt": "Thu, 31 Dec 2026 14:07:31 +0000",
+      "publishedAt": "Fri, 01 Jan 2027 00:31:35 +0000",
       "politicalScore": 10,
       "eventKey": "argentina-economia-politica-argentina-economia-politica-javier",
-      "firstSeenAt": "2026-12-31T23:18:13.762Z",
-      "lastSeenAt": "2026-12-31T23:18:13.762Z",
+      "firstSeenAt": "2027-01-01T06:02:34.845Z",
+      "lastSeenAt": "2027-01-01T06:02:34.845Z",
+      "seenCount": 1
+    },
+    {
+      "id": "d26c4d4382ac023a",
+      "country": "Argentina",
+      "source": "La Nacion",
+      "sourceType": "Generalista",
+      "topic": "Economia politica",
+      "priority": "Alta",
+      "title": "El presidente Javier Milei permanecerá en funciones todo el verano y no se tomará vacaciones",
+      "summary": "El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios",
+      "url": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-apoyo-fervientemente-las-decisiones-de-trump-respecto-a-cuba-dijo-nid31122026/",
+      "publishedAt": "Fri, 01 Jan 2027 00:00:00 +0000",
+      "politicalScore": 10,
+      "eventKey": "argentina-economia-politica-argentina-economia-politica-presidente",
+      "firstSeenAt": "2027-01-01T06:02:34.845Z",
+      "lastSeenAt": "2027-01-01T06:02:34.845Z",
       "seenCount": 1
     },
     {
@@ -324,8 +252,8 @@
       "publishedAt": "Thu, 31 Dec 2026 19:11:53 +0000",
       "politicalScore": 9,
       "eventKey": "argentina-economia-politica-argentina-economia-politica-federico",
-      "firstSeenAt": "2026-12-31T23:18:13.762Z",
-      "lastSeenAt": "2026-12-31T23:18:13.762Z",
+      "firstSeenAt": "2027-01-01T06:02:34.845Z",
+      "lastSeenAt": "2027-01-01T06:02:34.845Z",
       "seenCount": 1
     },
     {
@@ -341,8 +269,8 @@
       "publishedAt": "Thu, 31 Dec 2026 14:30:00 +0000",
       "politicalScore": 9,
       "eventKey": "nicaragua-instituciones-nicaragua-instituciones-expresidente-martinelli",
-      "firstSeenAt": "2026-12-31T23:18:13.762Z",
-      "lastSeenAt": "2026-12-31T23:18:13.762Z",
+      "firstSeenAt": "2027-01-01T06:02:34.845Z",
+      "lastSeenAt": "2027-01-01T06:02:34.845Z",
       "seenCount": 1
     },
     {
@@ -358,8 +286,25 @@
       "publishedAt": "Thu, 31 Dec 2026 12:10:58 +0000",
       "politicalScore": 9,
       "eventKey": "argentina-economia-politica-argentina-economia-politica-javier",
-      "firstSeenAt": "2026-12-31T23:18:13.762Z",
-      "lastSeenAt": "2026-12-31T23:18:13.762Z",
+      "firstSeenAt": "2027-01-01T06:02:34.845Z",
+      "lastSeenAt": "2027-01-01T06:02:34.845Z",
+      "seenCount": 1
+    },
+    {
+      "id": "d0e3770694fed347",
+      "country": "Argentina",
+      "source": "La Nacion",
+      "sourceType": "Generalista",
+      "topic": "Economia politica",
+      "priority": "Alta",
+      "title": "Milei publicó un mensaje de fin de año: “Sé que todavía hay millones que esperan que la recuperación llegue de lleno a su casa”",
+      "summary": "El Presidente compartió una publicación en X, donde agradeció el esfuerzo de las familias argentinas y auguró un 2027 con menos inflación y recuperación del poder adquisitivo",
+      "url": "https://www.lanacion.com.ar/politica/milei-publico-un-mensaje-de-fin-de-ano-se-que-todavia-hay-millones-que-esperan-que-la-recuperacion-nid31122026/",
+      "publishedAt": "Fri, 01 Jan 2027 00:24:22 +0000",
+      "politicalScore": 8,
+      "eventKey": "argentina-economia-politica-argentina-economia-politica-milei",
+      "firstSeenAt": "2027-01-01T06:02:34.845Z",
+      "lastSeenAt": "2027-01-01T06:02:34.845Z",
       "seenCount": 1
     },
     {
@@ -375,8 +320,8 @@
       "publishedAt": "Thu, 31 Dec 2026 06:05:00 +0000",
       "politicalScore": 8,
       "eventKey": "nicaragua-instituciones-nicaragua-instituciones-mexico-cuba",
-      "firstSeenAt": "2026-12-31T23:18:13.762Z",
-      "lastSeenAt": "2026-12-31T23:18:13.762Z",
+      "firstSeenAt": "2027-01-01T06:02:34.845Z",
+      "lastSeenAt": "2027-01-01T06:02:34.845Z",
       "seenCount": 1
     },
     {
@@ -392,8 +337,8 @@
       "publishedAt": "Thu, 31 Dec 2026 00:26:27 +0000",
       "politicalScore": 7,
       "eventKey": "argentina-economia-politica-argentina-economia-politica-gobernador",
-      "firstSeenAt": "2026-12-31T23:18:13.762Z",
-      "lastSeenAt": "2026-12-31T23:18:13.762Z",
+      "firstSeenAt": "2027-01-01T06:02:34.845Z",
+      "lastSeenAt": "2027-01-01T06:02:34.845Z",
       "seenCount": 1
     },
     {
@@ -409,8 +354,8 @@
       "publishedAt": "Tue, 29 Dec 2026 20:08:26 +0000",
       "politicalScore": 7,
       "eventKey": "nicaragua-instituciones-nicaragua-instituciones-asamblea-aprueba",
-      "firstSeenAt": "2026-12-31T23:18:13.762Z",
-      "lastSeenAt": "2026-12-31T23:18:13.762Z",
+      "firstSeenAt": "2027-01-01T06:02:34.845Z",
+      "lastSeenAt": "2027-01-01T06:02:34.845Z",
       "seenCount": 1
     },
     {
@@ -426,8 +371,8 @@
       "publishedAt": "Tue, 29 Dec 2026 17:14:47 +0000",
       "politicalScore": 7,
       "eventKey": "nicaragua-seguridad-nicaragua-seguridad-espriella-denuncia",
-      "firstSeenAt": "2026-12-31T23:18:13.762Z",
-      "lastSeenAt": "2026-12-31T23:18:13.762Z",
+      "firstSeenAt": "2027-01-01T06:02:34.845Z",
+      "lastSeenAt": "2027-01-01T06:02:34.845Z",
       "seenCount": 1
     },
     {
@@ -443,25 +388,8 @@
       "publishedAt": "Wed, 30 Dec 2026 13:43:25 +0100",
       "politicalScore": 5,
       "eventKey": "espana-seguridad-espana-seguridad-covite-advierte",
-      "firstSeenAt": "2026-12-31T23:18:13.762Z",
-      "lastSeenAt": "2026-12-31T23:18:13.762Z",
-      "seenCount": 1
-    },
-    {
-      "id": "282f8f002bf43dfa",
-      "country": "Peru",
-      "source": "El Comercio",
-      "sourceType": "Generalista",
-      "topic": "Seguridad",
-      "priority": "Alta",
-      "title": "Colombia cierra año con una ola de violencia que deja cinco militares muertos en dos días",
-      "summary": "Colombia cerró el año con una ola de ataques atribuidos al ELN y disidencias de las FARC. Revisa el balance de víctimas, las zonas afectadas y el último informe de seguridad.",
-      "url": "https://elcomercio.pe/mundo/latinoamerica/colombia-cierra-ano-con-una-ola-de-violencia-que-deja-cinco-militares-muertos-en-dos-dias-ultimas-noticia/",
-      "publishedAt": "Thu, 31 Dec 2026 20:27:17 +0000",
-      "politicalScore": 4,
-      "eventKey": "peru-seguridad-peru-seguridad-colombia-cierra",
-      "firstSeenAt": "2026-12-31T23:18:13.762Z",
-      "lastSeenAt": "2026-12-31T23:18:13.762Z",
+      "firstSeenAt": "2027-01-01T06:02:34.845Z",
+      "lastSeenAt": "2027-01-01T06:02:34.845Z",
       "seenCount": 1
     },
     {
@@ -477,8 +405,8 @@
       "publishedAt": "Thu, 31 Dec 2026 16:36:48 -0300",
       "politicalScore": 6,
       "eventKey": "uruguay-elecciones-uruguay-elecciones-personas-permanecen",
-      "firstSeenAt": "2026-12-31T23:18:13.762Z",
-      "lastSeenAt": "2026-12-31T23:18:13.762Z",
+      "firstSeenAt": "2027-01-01T06:02:34.845Z",
+      "lastSeenAt": "2027-01-01T06:02:34.845Z",
       "seenCount": 1
     },
     {
@@ -494,8 +422,8 @@
       "publishedAt": "Thu, 31 Dec 2026 18:24:34 +0000",
       "politicalScore": 6,
       "eventKey": "argentina-economia-politica-argentina-economia-politica-fiscal",
-      "firstSeenAt": "2026-12-31T23:18:13.762Z",
-      "lastSeenAt": "2026-12-31T23:18:13.762Z",
+      "firstSeenAt": "2027-01-01T06:02:34.845Z",
+      "lastSeenAt": "2027-01-01T06:02:34.845Z",
       "seenCount": 1
     },
     {
@@ -511,8 +439,8 @@
       "publishedAt": "Thu, 31 Dec 2026 15:09:22 +0000",
       "politicalScore": 6,
       "eventKey": "chile-probidad-chile-probidad-derrame-bronces",
-      "firstSeenAt": "2026-12-31T23:18:13.762Z",
-      "lastSeenAt": "2026-12-31T23:18:13.762Z",
+      "firstSeenAt": "2027-01-01T06:02:34.845Z",
+      "lastSeenAt": "2027-01-01T06:02:34.845Z",
       "seenCount": 1
     },
     {
@@ -528,8 +456,8 @@
       "publishedAt": "Thu, 31 Dec 2026 14:04:07 +0000",
       "politicalScore": 6,
       "eventKey": "argentina-economia-politica-argentina-economia-politica-milei",
-      "firstSeenAt": "2026-12-31T23:18:13.762Z",
-      "lastSeenAt": "2026-12-31T23:18:13.762Z",
+      "firstSeenAt": "2027-01-01T06:02:34.845Z",
+      "lastSeenAt": "2027-01-01T06:02:34.845Z",
       "seenCount": 1
     },
     {
@@ -545,8 +473,25 @@
       "publishedAt": "Tue, 29 Dec 2026 21:07:17 +0000",
       "politicalScore": 6,
       "eventKey": "nicaragua-seguridad-nicaragua-seguridad-secretario-general",
-      "firstSeenAt": "2026-12-31T23:18:13.762Z",
-      "lastSeenAt": "2026-12-31T23:18:13.762Z",
+      "firstSeenAt": "2027-01-01T06:02:34.845Z",
+      "lastSeenAt": "2027-01-01T06:02:34.845Z",
+      "seenCount": 1
+    },
+    {
+      "id": "a7b869778d87c63f",
+      "country": "Peru",
+      "source": "El Comercio",
+      "sourceType": "Generalista",
+      "topic": "Instituciones",
+      "priority": "Media",
+      "title": "Ministro Shinno descartó que cortes de luz en Lima se deban al uso excesivo de aire acondicionado",
+      "summary": "Guillermo Shinno descartó que los cortes de luz en Lima se deban al uso excesivo de aire acondicionado y afirmó que no falta generación eléctrica.",
+      "url": "https://elcomercio.pe/economia/ministro-shinno-descarto-que-cortes-de-luz-en-lima-se-deban-al-uso-excesivo-de-aire-acondicionado-noticia/",
+      "publishedAt": "Thu, 31 Dec 2026 19:47:05 +0000",
+      "politicalScore": 5,
+      "eventKey": "peru-instituciones-peru-instituciones-ministro-shinno",
+      "firstSeenAt": "2027-01-01T06:02:34.845Z",
+      "lastSeenAt": "2027-01-01T06:02:34.845Z",
       "seenCount": 1
     },
     {
@@ -562,8 +507,8 @@
       "publishedAt": "Thu, 31 Dec 2026 13:41:20 -0300",
       "politicalScore": 5,
       "eventKey": "uruguay-elecciones-uruguay-elecciones-reforma-sistema",
-      "firstSeenAt": "2026-12-31T23:18:13.762Z",
-      "lastSeenAt": "2026-12-31T23:18:13.762Z",
+      "firstSeenAt": "2027-01-01T06:02:34.845Z",
+      "lastSeenAt": "2027-01-01T06:02:34.845Z",
       "seenCount": 1
     },
     {
@@ -579,8 +524,8 @@
       "publishedAt": "Thu, 31 Dec 2026 14:30:13 +0000",
       "politicalScore": 5,
       "eventKey": "chile-seguridad-chile-seguridad-desvinculan-equipo",
-      "firstSeenAt": "2026-12-31T23:18:13.762Z",
-      "lastSeenAt": "2026-12-31T23:18:13.762Z",
+      "firstSeenAt": "2027-01-01T06:02:34.845Z",
+      "lastSeenAt": "2027-01-01T06:02:34.845Z",
       "seenCount": 1
     },
     {
@@ -596,8 +541,8 @@
       "publishedAt": "Thu, 31 Dec 2026 06:30:00 +0000",
       "politicalScore": 5,
       "eventKey": "nicaragua-instituciones-nicaragua-instituciones-papa-leon",
-      "firstSeenAt": "2026-12-31T23:18:13.762Z",
-      "lastSeenAt": "2026-12-31T23:18:13.762Z",
+      "firstSeenAt": "2027-01-01T06:02:34.845Z",
+      "lastSeenAt": "2027-01-01T06:02:34.845Z",
       "seenCount": 1
     },
     {
@@ -613,8 +558,8 @@
       "publishedAt": "Thu, 31 Dec 2026 04:30:01 GMT",
       "politicalScore": 5,
       "eventKey": "espana-diplomacia-espana-diplomacia-discurso-migratorio",
-      "firstSeenAt": "2026-12-31T23:18:13.762Z",
-      "lastSeenAt": "2026-12-31T23:18:13.762Z",
+      "firstSeenAt": "2027-01-01T06:02:34.845Z",
+      "lastSeenAt": "2027-01-01T06:02:34.845Z",
       "seenCount": 1
     },
     {
@@ -630,8 +575,8 @@
       "publishedAt": "Wed, 30 Dec 2026 22:30:18 +0000",
       "politicalScore": 5,
       "eventKey": "nicaragua-seguridad-nicaragua-seguridad-loteria-nacional",
-      "firstSeenAt": "2026-12-31T23:18:13.762Z",
-      "lastSeenAt": "2026-12-31T23:18:13.762Z",
+      "firstSeenAt": "2027-01-01T06:02:34.845Z",
+      "lastSeenAt": "2027-01-01T06:02:34.845Z",
       "seenCount": 1
     },
     {
@@ -647,25 +592,8 @@
       "publishedAt": "Wed, 30 Dec 2026 19:35:29 +0000",
       "politicalScore": 5,
       "eventKey": "chile-economia-politica-chile-economia-politica-fiscal",
-      "firstSeenAt": "2026-12-31T23:18:13.762Z",
-      "lastSeenAt": "2026-12-31T23:18:13.762Z",
-      "seenCount": 1
-    },
-    {
-      "id": "744b9f9943ea66b3",
-      "country": "Venezuela",
-      "source": "Efecto Cocuyo",
-      "sourceType": "Digital",
-      "topic": "Instituciones",
-      "priority": "Media",
-      "title": "Acceso a la Justicia alerta sobre reimpresión de decreto de indulto en Venezuela que modifica lista de algunos beneficiarios",
-      "summary": "Nuevo documento excluye a 9 indultados y los cambia por otras 9 personas",
-      "url": "https://efectococuyo.com/la-humanidad/acceso-a-la-justicia-alerta-sobre-reimpresion-de-decreto-de-indulto-en-venezuela-que-modifica-lista-de-algunos-beneficiarios/",
-      "publishedAt": "Wed, 30 Dec 2026 15:59:26 +0000",
-      "politicalScore": 5,
-      "eventKey": "venezuela-instituciones-venezuela-instituciones-acceso-justicia",
-      "firstSeenAt": "2026-12-31T23:18:13.762Z",
-      "lastSeenAt": "2026-12-31T23:18:13.762Z",
+      "firstSeenAt": "2027-01-01T06:02:34.845Z",
+      "lastSeenAt": "2027-01-01T06:02:34.845Z",
       "seenCount": 1
     },
     {
@@ -681,8 +609,8 @@
       "publishedAt": "Wed, 30 Dec 2026 09:29:41 +0000",
       "politicalScore": 5,
       "eventKey": "cuba-economia-politica-cuba-economia-politica-ernesto",
-      "firstSeenAt": "2026-12-31T23:18:13.762Z",
-      "lastSeenAt": "2026-12-31T23:18:13.762Z",
+      "firstSeenAt": "2027-01-01T06:02:34.845Z",
+      "lastSeenAt": "2027-01-01T06:02:34.845Z",
       "seenCount": 1
     },
     {
@@ -698,8 +626,8 @@
       "publishedAt": "Wed, 30 Dec 2026 06:30:00 +0000",
       "politicalScore": 5,
       "eventKey": "nicaragua-seguridad-nicaragua-seguridad-plan-habana",
-      "firstSeenAt": "2026-12-31T23:18:13.762Z",
-      "lastSeenAt": "2026-12-31T23:18:13.762Z",
+      "firstSeenAt": "2027-01-01T06:02:34.845Z",
+      "lastSeenAt": "2027-01-01T06:02:34.845Z",
       "seenCount": 1
     },
     {
@@ -715,8 +643,8 @@
       "publishedAt": "Wed, 30 Dec 2026 06:15:00 +0000",
       "politicalScore": 5,
       "eventKey": "nicaragua-instituciones-nicaragua-instituciones-cuba-trump",
-      "firstSeenAt": "2026-12-31T23:18:13.762Z",
-      "lastSeenAt": "2026-12-31T23:18:13.762Z",
+      "firstSeenAt": "2027-01-01T06:02:34.845Z",
+      "lastSeenAt": "2027-01-01T06:02:34.845Z",
       "seenCount": 1
     },
     {
@@ -732,8 +660,8 @@
       "publishedAt": "Wed, 30 Dec 2026 06:04:00 +0000",
       "politicalScore": 5,
       "eventKey": "colombia-gobernabilidad-colombia-gobernabilidad-mejor-periodismo",
-      "firstSeenAt": "2026-12-31T23:18:13.762Z",
-      "lastSeenAt": "2026-12-31T23:18:13.762Z",
+      "firstSeenAt": "2027-01-01T06:02:34.845Z",
+      "lastSeenAt": "2027-01-01T06:02:34.845Z",
       "seenCount": 1
     },
     {
@@ -749,8 +677,8 @@
       "publishedAt": "Tue, 29 Dec 2026 22:56:26 +0000",
       "politicalScore": 5,
       "eventKey": "chile-probidad-chile-probidad-horas-capital",
-      "firstSeenAt": "2026-12-31T23:18:13.762Z",
-      "lastSeenAt": "2026-12-31T23:18:13.762Z",
+      "firstSeenAt": "2027-01-01T06:02:34.845Z",
+      "lastSeenAt": "2027-01-01T06:02:34.845Z",
       "seenCount": 1
     },
     {
@@ -766,8 +694,8 @@
       "publishedAt": "Tue, 29 Dec 2026 13:44:01 GMT",
       "politicalScore": 5,
       "eventKey": "espana-elecciones-espana-elecciones-designa-feijoo",
-      "firstSeenAt": "2026-12-31T23:18:13.762Z",
-      "lastSeenAt": "2026-12-31T23:18:13.762Z",
+      "firstSeenAt": "2027-01-01T06:02:34.845Z",
+      "lastSeenAt": "2027-01-01T06:02:34.845Z",
       "seenCount": 1
     },
     {
@@ -783,25 +711,8 @@
       "publishedAt": "Tue, 29 Dec 2026 13:00:44 +0000",
       "politicalScore": 5,
       "eventKey": "colombia-seguridad-colombia-seguridad-estados-unidos",
-      "firstSeenAt": "2026-12-31T23:18:13.762Z",
-      "lastSeenAt": "2026-12-31T23:18:13.762Z",
-      "seenCount": 1
-    },
-    {
-      "id": "59ad9768b701b4d3",
-      "country": "Peru",
-      "source": "El Comercio",
-      "sourceType": "Generalista",
-      "topic": "Gobernabilidad",
-      "priority": "Media",
-      "title": "Jeanette Alonzo jura este viernes 1 de enero como alcaldesa de Lima para el período 2027-2030",
-      "summary": "Jeanette Alonzo Contreras -quien fue elegida como segunda regidora de Renovación Popular- asume este 1 de enero como nueva alcaldesa de Lima para el período 2027-2030. La ceremonia de juramentación, así como la instalación del Concejo Metropolitano se realizar",
-      "url": "https://elcomercio.pe/politica/jeanette-alonzo-asume-este-1-de-enero-como-alcaldesa-de-lima-para-el-periodo-2027-2030-noticia/",
-      "publishedAt": "Thu, 31 Dec 2026 20:44:32 +0000",
-      "politicalScore": 4,
-      "eventKey": "peru-gobernabilidad-peru-gobernabilidad-jeanette-alonzo",
-      "firstSeenAt": "2026-12-31T23:18:13.762Z",
-      "lastSeenAt": "2026-12-31T23:18:13.762Z",
+      "firstSeenAt": "2027-01-01T06:02:34.845Z",
+      "lastSeenAt": "2027-01-01T06:02:34.845Z",
       "seenCount": 1
     },
     {
@@ -817,8 +728,8 @@
       "publishedAt": "Thu, 31 Dec 2026 20:39:44 +0000",
       "politicalScore": 4,
       "eventKey": "argentina-economia-politica-argentina-economia-politica-confirman",
-      "firstSeenAt": "2026-12-31T23:18:13.762Z",
-      "lastSeenAt": "2026-12-31T23:18:13.762Z",
+      "firstSeenAt": "2027-01-01T06:02:34.845Z",
+      "lastSeenAt": "2027-01-01T06:02:34.845Z",
       "seenCount": 1
     },
     {
@@ -834,8 +745,8 @@
       "publishedAt": "Thu, 31 Dec 2026 16:11:18 +0000",
       "politicalScore": 4,
       "eventKey": "argentina-economia-politica-argentina-economia-politica-victoria",
-      "firstSeenAt": "2026-12-31T23:18:13.762Z",
-      "lastSeenAt": "2026-12-31T23:18:13.762Z",
+      "firstSeenAt": "2027-01-01T06:02:34.845Z",
+      "lastSeenAt": "2027-01-01T06:02:34.845Z",
       "seenCount": 1
     },
     {
@@ -851,8 +762,8 @@
       "publishedAt": "Thu, 31 Dec 2026 13:39:06 +0000",
       "politicalScore": 4,
       "eventKey": "argentina-economia-politica-argentina-economia-politica-intendente",
-      "firstSeenAt": "2026-12-31T23:18:13.762Z",
-      "lastSeenAt": "2026-12-31T23:18:13.762Z",
+      "firstSeenAt": "2027-01-01T06:02:34.845Z",
+      "lastSeenAt": "2027-01-01T06:02:34.845Z",
       "seenCount": 1
     },
     {
@@ -868,8 +779,8 @@
       "publishedAt": "Wed, 30 Dec 2026 23:45:30 +0000",
       "politicalScore": 4,
       "eventKey": "argentina-economia-politica-argentina-economia-politica-fondos",
-      "firstSeenAt": "2026-12-31T23:18:13.762Z",
-      "lastSeenAt": "2026-12-31T23:18:13.762Z",
+      "firstSeenAt": "2027-01-01T06:02:34.845Z",
+      "lastSeenAt": "2027-01-01T06:02:34.845Z",
       "seenCount": 1
     },
     {
@@ -885,8 +796,8 @@
       "publishedAt": "Wed, 30 Dec 2026 20:46:10 +0000",
       "politicalScore": 4,
       "eventKey": "chile-economia-politica-chile-economia-politica-academico",
-      "firstSeenAt": "2026-12-31T23:18:13.762Z",
-      "lastSeenAt": "2026-12-31T23:18:13.762Z",
+      "firstSeenAt": "2027-01-01T06:02:34.845Z",
+      "lastSeenAt": "2027-01-01T06:02:34.845Z",
       "seenCount": 1
     },
     {
@@ -902,8 +813,8 @@
       "publishedAt": "Wed, 30 Dec 2026 16:16:16 +0000",
       "politicalScore": 4,
       "eventKey": "venezuela-diplomacia-venezuela-diplomacia-trump-advierte",
-      "firstSeenAt": "2026-12-31T23:18:13.762Z",
-      "lastSeenAt": "2026-12-31T23:18:13.762Z",
+      "firstSeenAt": "2027-01-01T06:02:34.845Z",
+      "lastSeenAt": "2027-01-01T06:02:34.845Z",
       "seenCount": 1
     },
     {
@@ -919,8 +830,8 @@
       "publishedAt": "Sat, 26 Dec 2026 12:29:54 +0000",
       "politicalScore": 4,
       "eventKey": "cuba-sociedad-cuba-sociedad-pedro-garces",
-      "firstSeenAt": "2026-12-31T23:18:13.762Z",
-      "lastSeenAt": "2026-12-31T23:18:13.762Z",
+      "firstSeenAt": "2027-01-01T06:02:34.845Z",
+      "lastSeenAt": "2027-01-01T06:02:34.845Z",
       "seenCount": 1
     },
     {
@@ -936,8 +847,8 @@
       "publishedAt": "Thu, 26 Nov 2026 23:22:30 GMT",
       "politicalScore": 4,
       "eventKey": "espana-gobernabilidad-espana-gobernabilidad-debate-vicepresidentes",
-      "firstSeenAt": "2026-12-31T23:18:13.762Z",
-      "lastSeenAt": "2026-12-31T23:18:13.762Z",
+      "firstSeenAt": "2027-01-01T06:02:34.845Z",
+      "lastSeenAt": "2027-01-01T06:02:34.845Z",
       "seenCount": 1
     },
     {
@@ -953,8 +864,8 @@
       "publishedAt": "Thu, 31 Dec 2026 22:38:39 +0000",
       "politicalScore": 3,
       "eventKey": "nicaragua-instituciones-nicaragua-instituciones-panama-incauta",
-      "firstSeenAt": "2026-12-31T23:18:13.762Z",
-      "lastSeenAt": "2026-12-31T23:18:13.762Z",
+      "firstSeenAt": "2027-01-01T06:02:34.845Z",
+      "lastSeenAt": "2027-01-01T06:02:34.845Z",
       "seenCount": 1
     },
     {
@@ -970,8 +881,8 @@
       "publishedAt": "Thu, 31 Dec 2026 21:16:56 +0000",
       "politicalScore": 3,
       "eventKey": "nicaragua-instituciones-nicaragua-instituciones-inauguran-arco",
-      "firstSeenAt": "2026-12-31T23:18:13.762Z",
-      "lastSeenAt": "2026-12-31T23:18:13.762Z",
+      "firstSeenAt": "2027-01-01T06:02:34.845Z",
+      "lastSeenAt": "2027-01-01T06:02:34.845Z",
       "seenCount": 1
     },
     {
@@ -987,8 +898,8 @@
       "publishedAt": "Thu, 31 Dec 2026 17:50:14 +0000",
       "politicalScore": 3,
       "eventKey": "chile-economia-politica-chile-economia-politica-2026",
-      "firstSeenAt": "2026-12-31T23:18:13.762Z",
-      "lastSeenAt": "2026-12-31T23:18:13.762Z",
+      "firstSeenAt": "2027-01-01T06:02:34.845Z",
+      "lastSeenAt": "2027-01-01T06:02:34.845Z",
       "seenCount": 1
     },
     {
@@ -1004,8 +915,8 @@
       "publishedAt": "Thu, 31 Dec 2026 16:01:13 +0000",
       "politicalScore": 3,
       "eventKey": "nicaragua-instituciones-nicaragua-instituciones-digital-vuelve",
-      "firstSeenAt": "2026-12-31T23:18:13.762Z",
-      "lastSeenAt": "2026-12-31T23:18:13.762Z",
+      "firstSeenAt": "2027-01-01T06:02:34.845Z",
+      "lastSeenAt": "2027-01-01T06:02:34.845Z",
       "seenCount": 1
     },
     {
@@ -1021,8 +932,8 @@
       "publishedAt": "Thu, 31 Dec 2026 09:47:06 +0000",
       "politicalScore": 3,
       "eventKey": "colombia-gobernabilidad-colombia-gobernabilidad-intervencionismo-violacion",
-      "firstSeenAt": "2026-12-31T23:18:13.762Z",
-      "lastSeenAt": "2026-12-31T23:18:13.762Z",
+      "firstSeenAt": "2027-01-01T06:02:34.845Z",
+      "lastSeenAt": "2027-01-01T06:02:34.845Z",
       "seenCount": 1
     },
     {
@@ -1038,8 +949,8 @@
       "publishedAt": "Wed, 30 Dec 2026 23:09:19 +0000",
       "politicalScore": 3,
       "eventKey": "chile-probidad-chile-probidad-anglo-american",
-      "firstSeenAt": "2026-12-31T23:18:13.762Z",
-      "lastSeenAt": "2026-12-31T23:18:13.762Z",
+      "firstSeenAt": "2027-01-01T06:02:34.845Z",
+      "lastSeenAt": "2027-01-01T06:02:34.845Z",
       "seenCount": 1
     },
     {
@@ -1055,8 +966,8 @@
       "publishedAt": "Wed, 30 Dec 2026 16:33:05 +0000",
       "politicalScore": 3,
       "eventKey": "chile-probidad-chile-probidad-gastan-municipalidades",
-      "firstSeenAt": "2026-12-31T23:18:13.762Z",
-      "lastSeenAt": "2026-12-31T23:18:13.762Z",
+      "firstSeenAt": "2027-01-01T06:02:34.845Z",
+      "lastSeenAt": "2027-01-01T06:02:34.845Z",
       "seenCount": 1
     },
     {
@@ -1072,8 +983,8 @@
       "publishedAt": "Wed, 30 Dec 2026 15:28:17 +0000",
       "politicalScore": 3,
       "eventKey": "chile-probidad-chile-probidad-descuento-espera",
-      "firstSeenAt": "2026-12-31T23:18:13.762Z",
-      "lastSeenAt": "2026-12-31T23:18:13.762Z",
+      "firstSeenAt": "2027-01-01T06:02:34.845Z",
+      "lastSeenAt": "2027-01-01T06:02:34.845Z",
       "seenCount": 1
     },
     {
@@ -1089,8 +1000,8 @@
       "publishedAt": "Wed, 30 Dec 2026 12:38:40 +0000",
       "politicalScore": 3,
       "eventKey": "chile-probidad-chile-probidad-bombardeo-cuba",
-      "firstSeenAt": "2026-12-31T23:18:13.762Z",
-      "lastSeenAt": "2026-12-31T23:18:13.762Z",
+      "firstSeenAt": "2027-01-01T06:02:34.845Z",
+      "lastSeenAt": "2027-01-01T06:02:34.845Z",
       "seenCount": 1
     },
     {
@@ -1106,8 +1017,8 @@
       "publishedAt": "Wed, 30 Dec 2026 11:53:40 +0000",
       "politicalScore": 3,
       "eventKey": "colombia-seguridad-colombia-seguridad-primero-venezuela",
-      "firstSeenAt": "2026-12-31T23:18:13.762Z",
-      "lastSeenAt": "2026-12-31T23:18:13.762Z",
+      "firstSeenAt": "2027-01-01T06:02:34.845Z",
+      "lastSeenAt": "2027-01-01T06:02:34.845Z",
       "seenCount": 1
     },
     {
@@ -1123,8 +1034,8 @@
       "publishedAt": "Wed, 30 Dec 2026 01:09:02 +0000",
       "politicalScore": 3,
       "eventKey": "nicaragua-seguridad-nicaragua-seguridad-regimen-condena",
-      "firstSeenAt": "2026-12-31T23:18:13.762Z",
-      "lastSeenAt": "2026-12-31T23:18:13.762Z",
+      "firstSeenAt": "2027-01-01T06:02:34.845Z",
+      "lastSeenAt": "2027-01-01T06:02:34.845Z",
       "seenCount": 1
     },
     {
@@ -1140,8 +1051,8 @@
       "publishedAt": "Tue, 29 Dec 2026 22:48:32 +0000",
       "politicalScore": 3,
       "eventKey": "chile-probidad-chile-probidad-periodistas-ciper",
-      "firstSeenAt": "2026-12-31T23:18:13.762Z",
-      "lastSeenAt": "2026-12-31T23:18:13.762Z",
+      "firstSeenAt": "2027-01-01T06:02:34.845Z",
+      "lastSeenAt": "2027-01-01T06:02:34.845Z",
       "seenCount": 1
     },
     {
@@ -1157,8 +1068,8 @@
       "publishedAt": "Tue, 29 Dec 2026 21:39:41 +0000",
       "politicalScore": 3,
       "eventKey": "chile-probidad-chile-probidad-superintendencia-establece",
-      "firstSeenAt": "2026-12-31T23:18:13.762Z",
-      "lastSeenAt": "2026-12-31T23:18:13.762Z",
+      "firstSeenAt": "2027-01-01T06:02:34.845Z",
+      "lastSeenAt": "2027-01-01T06:02:34.845Z",
       "seenCount": 1
     },
     {
@@ -1174,8 +1085,8 @@
       "publishedAt": "Tue, 29 Dec 2026 17:47:15 +0000",
       "politicalScore": 3,
       "eventKey": "chile-probidad-chile-probidad-informe-descarto",
-      "firstSeenAt": "2026-12-31T23:18:13.762Z",
-      "lastSeenAt": "2026-12-31T23:18:13.762Z",
+      "firstSeenAt": "2027-01-01T06:02:34.845Z",
+      "lastSeenAt": "2027-01-01T06:02:34.845Z",
       "seenCount": 1
     },
     {
@@ -1191,8 +1102,8 @@
       "publishedAt": "Mon, 28 Dec 2026 14:36:34 +0000",
       "politicalScore": 3,
       "eventKey": "cuba-diplomacia-cuba-diplomacia-richard-concepcion",
-      "firstSeenAt": "2026-12-31T23:18:13.762Z",
-      "lastSeenAt": "2026-12-31T23:18:13.762Z",
+      "firstSeenAt": "2027-01-01T06:02:34.845Z",
+      "lastSeenAt": "2027-01-01T06:02:34.845Z",
       "seenCount": 1
     },
     {
@@ -1208,8 +1119,8 @@
       "publishedAt": "Sun, 27 Dec 2026 11:26:22 +0000",
       "politicalScore": 3,
       "eventKey": "cuba-diplomacia-cuba-diplomacia-cubanos-cayeron",
-      "firstSeenAt": "2026-12-31T23:18:13.762Z",
-      "lastSeenAt": "2026-12-31T23:18:13.762Z",
+      "firstSeenAt": "2027-01-01T06:02:34.845Z",
+      "lastSeenAt": "2027-01-01T06:02:34.845Z",
       "seenCount": 1
     }
   ]
