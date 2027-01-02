@@ -1,19 +1,23 @@
 {
-  "generatedAt": "2027-01-01T19:37:51.861Z",
-  "count": 60,
+  "generatedAt": "2027-01-02T05:32:32.532Z",
+  "count": 54,
   "failures": [
+    {
+      "source": "efecto-cocuyo-venezuela",
+      "error": "403 Forbidden"
+    },
     {
       "source": "primicias-ecuador",
       "error": "Maximum nested tags exceeded"
     }
   ],
   "stats": {
-    "generatedAt": "2027-01-01T19:37:51.861Z",
-    "activeSignals": 60,
-    "archiveSignals": 118,
-    "countriesCovered": 9,
-    "highPrioritySignals": 10,
-    "averagePoliticalScore": 5.12
+    "generatedAt": "2027-01-02T05:32:32.532Z",
+    "activeSignals": 54,
+    "archiveSignals": 112,
+    "countriesCovered": 8,
+    "highPrioritySignals": 13,
+    "averagePoliticalScore": 5.11
   },
   "briefings": [
     {
@@ -50,49 +54,46 @@
     {
       "country": "Argentina",
       "priority": "Alta",
-      "leadTitle": "Javier Milei pasa el fin de año en la quinta de Olivos y pone en pausa la agenda oficial hasta el lunes",
-      "leadUrl": "https://www.lanacion.com.ar/politica/milei-pasa-el-fin-de-ano-en-la-quinta-de-olivos-y-pone-en-pausa-la-agenda-oficial-hasta-el-lunes-nid31122026/",
+      "leadTitle": "Aumentos en las dietas: los senadores nacionales cobrarán este mes más de $13 millones en bruto",
+      "leadUrl": "https://www.lanacion.com.ar/politica/aumentos-en-las-dietas-los-senadores-nacionales-cobraran-este-mes-mas-de-13-millones-en-bruto-nid01012027/",
       "focusTopics": [
-        "Economia politica"
+        "Economia politica",
+        "Elecciones"
       ],
       "topSources": [
         "La Nacion"
       ],
       "signalCount": 11,
-      "summary": "Foco en Economia politica. Vigilar La Nacion y La Nacion."
+      "summary": "Foco en Economia politica, Elecciones. Vigilar La Nacion y La Nacion."
     },
     {
-      "country": "Venezuela",
+      "country": "Uruguay",
       "priority": "Alta",
-      "leadTitle": "Un año de tutela de Trump en Venezuela: control del petróleo, pero sin fecha de elecciones",
-      "leadUrl": "https://efectococuyo.com/politica/un-ano-de-tutela-de-trump-en-venezuela-control-del-petroleo-pero-sin-fecha-de-elecciones/",
+      "leadTitle": "Integración: déficit del Sistema Nacional Integrado de Salud",
+      "leadUrl": "https://ladiaria.com.uy/opinion/articulo/2027/1/integracion-deficit-del-sistema-nacional-integrado-de-salud/",
       "focusTopics": [
-        "Elecciones",
-        "Economia politica",
-        "Diplomacia"
+        "Elecciones"
       ],
       "topSources": [
-        "Efecto Cocuyo"
+        "La Diaria"
       ],
-      "signalCount": 5,
-      "summary": "Foco en Elecciones, Economia politica, Diplomacia. Vigilar Efecto Cocuyo y Efecto Cocuyo."
+      "signalCount": 3,
+      "summary": "Foco en Elecciones. Vigilar La Diaria y La Diaria."
     },
     {
       "country": "Espana",
       "priority": "Alta",
-      "leadTitle": "Covite advierte que los 258 actos de apoyo a ETA en 2026 son el \"caldo de cultivo\" de los nuevos actos de violencia en Euskadi",
-      "leadUrl": "https://www.elmundo.es/pais-vasco/2026/12/30/6b34f654fdddffce758b45a1.html",
+      "leadTitle": "Cómo han ido cambiando las reglas de juego del Congreso",
+      "leadUrl": "https://elpais.com/espana/2027-01-02/como-han-ido-cambiando-las-reglas-del-poder-en-el-congreso.html",
       "focusTopics": [
-        "Seguridad",
-        "Diplomacia",
-        "Elecciones"
+        "Gobernabilidad",
+        "Diplomacia"
       ],
       "topSources": [
-        "El Mundo",
         "El Pais"
       ],
-      "signalCount": 4,
-      "summary": "Foco en Seguridad, Diplomacia, Elecciones. Vigilar El Mundo y El Pais."
+      "signalCount": 3,
+      "summary": "Foco en Gobernabilidad, Diplomacia. Vigilar El Pais y El Pais."
     },
     {
       "country": "Cuba",
@@ -128,50 +129,19 @@
     {
       "country": "Peru",
       "priority": "Media",
-      "leadTitle": "Ollanta Humala y Nadine Heredia a juicio oral por millonaria reparación civil en caso Gasoducto Sur: Los hechos que se le atribuyen",
-      "leadUrl": "https://elcomercio.pe/politica/ollanta-humala-nadine-heredia-y-otros-a-juicio-oral-por-reparacion-civil-millonaria-en-caso-gasoducto-sur-cuales-son-los-hechos-que-se-le-atribuyen-noticia/",
+      "leadTitle": "Ali Bagheri Kani: muere el exjefe negociador nuclear de Irán en bombardeos de Estados Unidos e Israel",
+      "leadUrl": "https://elcomercio.pe/mundo/oriente-medio/ali-bagheri-kani-muere-el-exjefe-negociador-nuclear-de-iran-en-bombardeos-de-estados-unidos-e-israel-noticia/",
       "focusTopics": [
         "Gobernabilidad"
       ],
       "topSources": [
         "El Comercio"
       ],
-      "signalCount": 3,
-      "summary": "Foco en Gobernabilidad. Vigilar El Comercio y El Comercio."
-    },
-    {
-      "country": "Uruguay",
-      "priority": "Media",
-      "leadTitle": "2.879 personas permanecen desplazadas de sus hogares por las inundaciones, según datos del Sinae",
-      "leadUrl": "https://ladiaria.com.uy/politica/articulo/2026/12/2879-personas-permanecen-desplazadas-de-sus-hogares-por-las-inundaciones-segun-datos-del-sinae/",
-      "focusTopics": [
-        "Elecciones"
-      ],
-      "topSources": [
-        "La Diaria"
-      ],
       "signalCount": 2,
-      "summary": "Foco en Elecciones. Vigilar La Diaria y La Diaria."
+      "summary": "Foco en Gobernabilidad. Vigilar El Comercio y El Comercio."
     }
   ],
   "signals": [
-    {
-      "id": "5e4b08fb10eb44c4",
-      "country": "Venezuela",
-      "source": "Efecto Cocuyo",
-      "sourceType": "Digital",
-      "topic": "Elecciones",
-      "priority": "Alta",
-      "title": "Un año de tutela de Trump en Venezuela: control del petróleo, pero sin fecha de elecciones",
-      "summary": "&#8220;Dirigiremos el país hasta que podamos hacer una transición segura, adecuada y sensata&#8221;, declaró el presidente estadounidense, Donald Trump, el 3 de enero de 2026, pocas horas después del sorprendente ataque contra Venezuela que culminó con la capt",
-      "url": "https://efectococuyo.com/politica/un-ano-de-tutela-de-trump-en-venezuela-control-del-petroleo-pero-sin-fecha-de-elecciones/",
-      "publishedAt": "Thu, 31 Dec 2026 18:58:28 +0000",
-      "politicalScore": 15,
-      "eventKey": "venezuela-elecciones-venezuela-elecciones-tutela-trump",
-      "firstSeenAt": "2027-01-01T19:37:51.861Z",
-      "lastSeenAt": "2027-01-01T19:37:51.861Z",
-      "seenCount": 1
-    },
     {
       "id": "a31c8903ca99ade9",
       "country": "Chile",
@@ -185,42 +155,76 @@
       "publishedAt": "Tue, 29 Dec 2026 23:00:36 +0000",
       "politicalScore": 12,
       "eventKey": "chile-economia-politica-chile-economia-politica-tribunal",
-      "firstSeenAt": "2027-01-01T19:37:51.861Z",
-      "lastSeenAt": "2027-01-01T19:37:51.861Z",
+      "firstSeenAt": "2027-01-02T05:32:32.532Z",
+      "lastSeenAt": "2027-01-02T05:32:32.532Z",
       "seenCount": 1
     },
     {
-      "id": "e6d3fe58c20ced34",
+      "id": "4110fe147f4d1b41",
       "country": "Argentina",
       "source": "La Nacion",
       "sourceType": "Generalista",
       "topic": "Economia politica",
       "priority": "Alta",
-      "title": "Javier Milei pasa el fin de año en la quinta de Olivos y pone en pausa la agenda oficial hasta el lunes",
-      "summary": "Sin invitados a la cena, el Presidente permanecerá en la residencia durante los próximos días; regresó el miércoles a la noche de Estados Unidos y este jueves a la mañana habló con el nuevo primer ministro de Israel",
-      "url": "https://www.lanacion.com.ar/politica/milei-pasa-el-fin-de-ano-en-la-quinta-de-olivos-y-pone-en-pausa-la-agenda-oficial-hasta-el-lunes-nid31122026/",
-      "publishedAt": "Fri, 01 Jan 2027 06:21:04 +0000",
-      "politicalScore": 10,
-      "eventKey": "argentina-economia-politica-argentina-economia-politica-javier",
-      "firstSeenAt": "2027-01-01T19:37:51.861Z",
-      "lastSeenAt": "2027-01-01T19:37:51.861Z",
+      "title": "Aumentos en las dietas: los senadores nacionales cobrarán este mes más de $13 millones en bruto",
+      "summary": "Forman parte de un acuerdo homologado por Villarruel; las actualizaciones fueron de 1,9% en septiembre, 1,8% en octubre, 1,6% en noviembre y 1,5% en diciembre; acumulan 6,96%",
+      "url": "https://www.lanacion.com.ar/politica/aumentos-en-las-dietas-los-senadores-nacionales-cobraran-este-mes-mas-de-13-millones-en-bruto-nid01012027/",
+      "publishedAt": "Fri, 01 Jan 2027 21:38:27 +0000",
+      "politicalScore": 11,
+      "eventKey": "argentina-economia-politica-argentina-economia-politica-aumentos",
+      "firstSeenAt": "2027-01-02T05:32:32.532Z",
+      "lastSeenAt": "2027-01-02T05:32:32.532Z",
       "seenCount": 1
     },
     {
-      "id": "d26c4d4382ac023a",
+      "id": "a4f6af043b964435",
       "country": "Argentina",
       "source": "La Nacion",
       "sourceType": "Generalista",
       "topic": "Economia politica",
       "priority": "Alta",
-      "title": "El presidente Javier Milei permanecerá en funciones todo el verano y no se tomará vacaciones",
-      "summary": "El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios",
-      "url": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-apoyo-fervientemente-las-decisiones-de-trump-respecto-a-cuba-dijo-nid31122026/",
-      "publishedAt": "Fri, 01 Jan 2027 00:00:00 +0000",
+      "title": "Según The Washington Post, Milei apuesta a su vínculo con Trump para fortalecer su reclamo “populista” por Malvinas",
+      "summary": "El diario estadounidense dijo que el presidente argentino extremó su postura en un escenario de economía estancada y preelectoral; advirtió que pese a las señales que podrían ilusionar a Milei, el Departamento de Estado respondió que la posición de EE.UU. no c",
+      "url": "https://www.lanacion.com.ar/politica/segun-the-washington-post-milei-apuesta-a-su-vinculo-con-trump-para-fortalecer-su-reclamo-populista-nid01012027/",
+      "publishedAt": "Fri, 01 Jan 2027 20:56:03 +0000",
+      "politicalScore": 11,
+      "eventKey": "argentina-economia-politica-argentina-economia-politica-segun",
+      "firstSeenAt": "2027-01-02T05:32:32.532Z",
+      "lastSeenAt": "2027-01-02T05:32:32.532Z",
+      "seenCount": 1
+    },
+    {
+      "id": "c59bcd5e8ab51626",
+      "country": "Argentina",
+      "source": "La Nacion",
+      "sourceType": "Generalista",
+      "topic": "Elecciones",
+      "priority": "Alta",
+      "title": "Elecciones 2027: el calendario completo, el mapa de los gobernadores y cómo juega Milei en cada provincia",
+      "summary": "De febrero a octubre, 22 provincias renuevan su gobernador; cuándo vota cada uno, quiénes compiten y qué está en juego antes de las presidenciales de octubre",
+      "url": "https://www.lanacion.com.ar/politica/elecciones-2027-el-calendario-completo-el-mapa-de-los-gobernadores-y-como-juega-milei-en-cada-nid02012027/",
+      "publishedAt": "Sat, 02 Jan 2027 03:53:00 +0000",
       "politicalScore": 10,
-      "eventKey": "argentina-economia-politica-argentina-economia-politica-presidente",
-      "firstSeenAt": "2027-01-01T19:37:51.861Z",
-      "lastSeenAt": "2027-01-01T19:37:51.861Z",
+      "eventKey": "argentina-elecciones-argentina-elecciones-2027-calendario",
+      "firstSeenAt": "2027-01-02T05:32:32.532Z",
+      "lastSeenAt": "2027-01-02T05:32:32.532Z",
+      "seenCount": 1
+    },
+    {
+      "id": "3666d8e7253ed630",
+      "country": "Argentina",
+      "source": "La Nacion",
+      "sourceType": "Generalista",
+      "topic": "Economia politica",
+      "priority": "Alta",
+      "title": "Quirno y Carlos Bianco se cruzaron en redes por los drones cubanos: “¿Usted lee y comprende?\"",
+      "summary": "El ministro de Gobierno bonaerense cuestionó al canciller por el respaldo argentino a los argumentos de Washington para justificar el bombardeo sobre La Habana",
+      "url": "https://www.lanacion.com.ar/politica/quirno-y-carlos-bianco-se-cruzaron-en-redes-por-los-drones-cubanos-usted-lee-y-comprende-nid01012027/",
+      "publishedAt": "Fri, 01 Jan 2027 22:19:59 +0000",
+      "politicalScore": 9,
+      "eventKey": "argentina-economia-politica-argentina-economia-politica-quirno",
+      "firstSeenAt": "2027-01-02T05:32:32.532Z",
+      "lastSeenAt": "2027-01-02T05:32:32.532Z",
       "seenCount": 1
     },
     {
@@ -236,25 +240,8 @@
       "publishedAt": "Fri, 01 Jan 2027 18:43:51 +0000",
       "politicalScore": 9,
       "eventKey": "argentina-economia-politica-argentina-economia-politica-provincias",
-      "firstSeenAt": "2027-01-01T19:37:51.861Z",
-      "lastSeenAt": "2027-01-01T19:37:51.861Z",
-      "seenCount": 1
-    },
-    {
-      "id": "da3c0ca171871be3",
-      "country": "Argentina",
-      "source": "La Nacion",
-      "sourceType": "Generalista",
-      "topic": "Economia politica",
-      "priority": "Alta",
-      "title": "Federico Pinedo renunció como sherpa en el G-20",
-      "summary": "El canciller Quirno le agradeció su tarea y su “valiosa experiencia”; había sido senador de Pro",
-      "url": "https://www.lanacion.com.ar/politica/federico-pinedo-renuncio-como-sherpa-en-el-g-20-nid31122026/",
-      "publishedAt": "Thu, 31 Dec 2026 19:11:53 +0000",
-      "politicalScore": 9,
-      "eventKey": "argentina-economia-politica-argentina-economia-politica-federico",
-      "firstSeenAt": "2027-01-01T19:37:51.861Z",
-      "lastSeenAt": "2027-01-01T19:37:51.861Z",
+      "firstSeenAt": "2027-01-02T05:32:32.532Z",
+      "lastSeenAt": "2027-01-02T05:32:32.532Z",
       "seenCount": 1
     },
     {
@@ -270,25 +257,8 @@
       "publishedAt": "Thu, 31 Dec 2026 14:30:00 +0000",
       "politicalScore": 9,
       "eventKey": "nicaragua-instituciones-nicaragua-instituciones-expresidente-martinelli",
-      "firstSeenAt": "2027-01-01T19:37:51.861Z",
-      "lastSeenAt": "2027-01-01T19:37:51.861Z",
-      "seenCount": 1
-    },
-    {
-      "id": "d0e3770694fed347",
-      "country": "Argentina",
-      "source": "La Nacion",
-      "sourceType": "Generalista",
-      "topic": "Economia politica",
-      "priority": "Alta",
-      "title": "Milei publicó un mensaje de fin de año: “Sé que todavía hay millones que esperan que la recuperación llegue de lleno a su casa”",
-      "summary": "El Presidente compartió una publicación en X, donde agradeció el esfuerzo de las familias argentinas y auguró un 2027 con menos inflación y recuperación del poder adquisitivo",
-      "url": "https://www.lanacion.com.ar/politica/milei-publico-un-mensaje-de-fin-de-ano-se-que-todavia-hay-millones-que-esperan-que-la-recuperacion-nid31122026/",
-      "publishedAt": "Fri, 01 Jan 2027 06:20:05 +0000",
-      "politicalScore": 8,
-      "eventKey": "argentina-economia-politica-argentina-economia-politica-milei",
-      "firstSeenAt": "2027-01-01T19:37:51.861Z",
-      "lastSeenAt": "2027-01-01T19:37:51.861Z",
+      "firstSeenAt": "2027-01-02T05:32:32.532Z",
+      "lastSeenAt": "2027-01-02T05:32:32.532Z",
       "seenCount": 1
     },
     {
@@ -304,25 +274,127 @@
       "publishedAt": "Thu, 31 Dec 2026 06:05:00 +0000",
       "politicalScore": 8,
       "eventKey": "nicaragua-instituciones-nicaragua-instituciones-mexico-cuba",
-      "firstSeenAt": "2027-01-01T19:37:51.861Z",
-      "lastSeenAt": "2027-01-01T19:37:51.861Z",
+      "firstSeenAt": "2027-01-02T05:32:32.532Z",
+      "lastSeenAt": "2027-01-02T05:32:32.532Z",
       "seenCount": 1
     },
     {
-      "id": "e342340f83a9bc97",
-      "country": "Espana",
-      "source": "El Mundo",
-      "sourceType": "Generalista",
-      "topic": "Seguridad",
+      "id": "5595eaef765416d2",
+      "country": "Uruguay",
+      "source": "La Diaria",
+      "sourceType": "Analisis",
+      "topic": "Elecciones",
       "priority": "Alta",
-      "title": "Covite advierte que los 258 actos de apoyo a ETA en 2026 son el \"caldo de cultivo\" de los nuevos actos de violencia en Euskadi",
-      "summary": "El grupo de víctimas presidido por Consuelo Ordóñez constata un incremento de las movilizaciones durante las fiestas patronales. Denuncia que el Gobierno vasco no ha activado un régimen sancionador por la exaltación de la banda&nbsp; Leer",
-      "url": "https://www.elmundo.es/pais-vasco/2026/12/30/6b34f654fdddffce758b45a1.html",
-      "publishedAt": "Wed, 30 Dec 2026 13:43:25 +0100",
+      "title": "Integración: déficit del Sistema Nacional Integrado de Salud",
+      "summary": "Las autoridades del Ministerio de Salud Pública han comunicado que se hallan decididos a realizar ciertas reformas en el Sistema Nacional Integrado de Salud (SNIS) para mejorar las prestaciones que los distintos efectores, tanto públicos como privados, ofrecen",
+      "url": "https://ladiaria.com.uy/opinion/articulo/2027/1/integracion-deficit-del-sistema-nacional-integrado-de-salud/",
+      "publishedAt": "Sat, 02 Jan 2027 00:18:03 -0300",
+      "politicalScore": 7,
+      "eventKey": "uruguay-elecciones-uruguay-elecciones-integracion-deficit",
+      "firstSeenAt": "2027-01-02T05:32:32.532Z",
+      "lastSeenAt": "2027-01-02T05:32:32.532Z",
+      "seenCount": 1
+    },
+    {
+      "id": "3aeb35aae141cea1",
+      "country": "Argentina",
+      "source": "La Nacion",
+      "sourceType": "Generalista",
+      "topic": "Elecciones",
+      "priority": "Alta",
+      "title": "Los intendentes del PJ se muestran cautelosos con la reelección indefinida, pero se aferran al compromiso de Kicillof",
+      "summary": "La Legislatura bonaerense no avanzó con los proyectos para eliminar el límite de dos mandatos seguidos; los jefes comunales aguardan un nuevo intento en enero o febrero, pero surgen dudas",
+      "url": "https://www.lanacion.com.ar/politica/los-intendentes-del-pj-se-muestran-cautelosos-con-la-reeleccion-indefinida-pero-se-aferran-al-nid02012027/",
+      "publishedAt": "Sat, 02 Jan 2027 03:01:00 +0000",
+      "politicalScore": 7,
+      "eventKey": "argentina-elecciones-argentina-elecciones-intendentes-muestran",
+      "firstSeenAt": "2027-01-02T05:32:32.532Z",
+      "lastSeenAt": "2027-01-02T05:32:32.532Z",
+      "seenCount": 1
+    },
+    {
+      "id": "987c52af991a43c9",
+      "country": "Argentina",
+      "source": "La Nacion",
+      "sourceType": "Generalista",
+      "topic": "Economia politica",
+      "priority": "Alta",
+      "title": "El Gobierno enfrenta chispazos internos por los acuerdos con los gobernadores y activa el operativo contención",
+      "summary": "Chubut generó la primera fricción; Karina Milei pidió “no mirar el árbol, sino el bosque”; se compensará con cargos en las listas legislativas",
+      "url": "https://www.lanacion.com.ar/politica/el-gobierno-enfrenta-chispazos-internos-por-los-acuerdos-con-los-gobernadores-y-activa-el-operativo-nid01012027/",
+      "publishedAt": "Fri, 01 Jan 2027 23:59:48 +0000",
+      "politicalScore": 7,
+      "eventKey": "argentina-economia-politica-argentina-economia-politica-gobierno",
+      "firstSeenAt": "2027-01-02T05:32:32.532Z",
+      "lastSeenAt": "2027-01-02T05:32:32.532Z",
+      "seenCount": 1
+    },
+    {
+      "id": "6e8b6deff5f0f085",
+      "country": "Argentina",
+      "source": "La Nacion",
+      "sourceType": "Generalista",
+      "topic": "Economia politica",
+      "priority": "Alta",
+      "title": "Unos 58 conductores dieron positivo de alcoholemia durante los festejos de Año Nuevo y les retuvieron la licencia",
+      "summary": "El Gobierno porteño realizó 5725 testeos y registró una tasa de positividad del 1,01%",
+      "url": "https://www.lanacion.com.ar/politica/unos-58-conductores-dieron-positivo-de-alcoholemia-durante-los-festejos-de-ano-nuevo-y-les-nid01012027/",
+      "publishedAt": "Fri, 01 Jan 2027 20:50:14 +0000",
+      "politicalScore": 7,
+      "eventKey": "argentina-economia-politica-argentina-economia-politica-unos",
+      "firstSeenAt": "2027-01-02T05:32:32.532Z",
+      "lastSeenAt": "2027-01-02T05:32:32.532Z",
+      "seenCount": 1
+    },
+    {
+      "id": "90add6a24448fe92",
+      "country": "Espana",
+      "source": "El Pais",
+      "sourceType": "Generalista",
+      "topic": "Gobernabilidad",
+      "priority": "Alta",
+      "title": "Cómo han ido cambiando las reglas de juego del Congreso",
+      "summary": "El Reglamento de la Cámara, que Álvarez de Toledo ha anunciado que se reformará, ha experimentado 199 cambios en 45 años, pero solo una treintena han sido de fondo. Algunas de las decisiones que han alterado el ‘statu quo’ parlamentario se adoptaron ni tocar s",
+      "url": "https://elpais.com/espana/2027-01-02/como-han-ido-cambiando-las-reglas-del-poder-en-el-congreso.html",
+      "publishedAt": "Sat, 02 Jan 2027 04:30:01 GMT",
       "politicalScore": 5,
-      "eventKey": "espana-seguridad-espana-seguridad-covite-advierte",
-      "firstSeenAt": "2027-01-01T19:37:51.861Z",
-      "lastSeenAt": "2027-01-01T19:37:51.861Z",
+      "eventKey": "espana-gobernabilidad-espana-gobernabilidad-cambiando-reglas",
+      "firstSeenAt": "2027-01-02T05:32:32.532Z",
+      "lastSeenAt": "2027-01-02T05:32:32.532Z",
+      "seenCount": 1
+    },
+    {
+      "id": "8270eb3bdce0ba7d",
+      "country": "Peru",
+      "source": "El Comercio",
+      "sourceType": "Generalista",
+      "topic": "Gobernabilidad",
+      "priority": "Media",
+      "title": "Ali Bagheri Kani: muere el exjefe negociador nuclear de Irán en bombardeos de Estados Unidos e Israel",
+      "summary": "Ali Bagheri Kani encabezó las negociaciones de Irán para intentar recuperar el acuerdo nuclear del 2015 y fue viceministro de Exteriores durante el Gobierno de Ebrahim Raisí",
+      "url": "https://elcomercio.pe/mundo/oriente-medio/ali-bagheri-kani-muere-el-exjefe-negociador-nuclear-de-iran-en-bombardeos-de-estados-unidos-e-israel-noticia/",
+      "publishedAt": "Sat, 02 Jan 2027 05:28:31 +0000",
+      "politicalScore": 6,
+      "eventKey": "peru-gobernabilidad-peru-gobernabilidad-bagheri-kani",
+      "firstSeenAt": "2027-01-02T05:32:32.532Z",
+      "lastSeenAt": "2027-01-02T05:32:32.532Z",
+      "seenCount": 1
+    },
+    {
+      "id": "c4b7c12474ddb2e6",
+      "country": "Uruguay",
+      "source": "La Diaria",
+      "sourceType": "Analisis",
+      "topic": "Elecciones",
+      "priority": "Media",
+      "title": "Director de Transporte Ferroviario: “Tiene que haber trenes de pasajeros en el área metropolitana”",
+      "summary": "Tejera visualiza un “cambio de paradigma” a partir del impulso del Ferrocarril Central y apuesta a un sistema logístico multimodal que aproveche el potencial de Uruguay para ser “la puerta” de entrada y salida de la región. La consolidación del transporte ferr",
+      "url": "https://ladiaria.com.uy/politica/articulo/2027/1/director-de-transporte-ferroviario-tiene-que-haber-trenes-de-pasajeros-en-el-area-metropolitana/",
+      "publishedAt": "Sat, 02 Jan 2027 00:48:19 -0300",
+      "politicalScore": 6,
+      "eventKey": "uruguay-elecciones-uruguay-elecciones-director-transporte",
+      "firstSeenAt": "2027-01-02T05:32:32.532Z",
+      "lastSeenAt": "2027-01-02T05:32:32.532Z",
       "seenCount": 1
     },
     {
@@ -338,59 +410,8 @@
       "publishedAt": "Fri, 01 Jan 2027 18:52:42 +0000",
       "politicalScore": 6,
       "eventKey": "nicaragua-seguridad-nicaragua-seguridad-advierten-vinculos",
-      "firstSeenAt": "2027-01-01T19:37:51.861Z",
-      "lastSeenAt": "2027-01-01T19:37:51.861Z",
-      "seenCount": 1
-    },
-    {
-      "id": "411b13b4c64e2961",
-      "country": "Venezuela",
-      "source": "Efecto Cocuyo",
-      "sourceType": "Digital",
-      "topic": "Economia politica",
-      "priority": "Media",
-      "title": "Delcy Rodríguez, al despedir 2026, destaca acuerdos económicos y omite a Nicolás Maduro",
-      "summary": "En el mensaje de fin de año, Rodríguez no mencionó a Maduro, quien fue capturado por fuerzas estadounideses el 3 de enero de 2026.",
-      "url": "https://efectococuyo.com/politica/delcy-rodriguez-destaca-acuerdos-economicos-y-omite-a-nicolas-maduro/",
-      "publishedAt": "Fri, 01 Jan 2027 09:51:00 +0000",
-      "politicalScore": 6,
-      "eventKey": "venezuela-economia-politica-venezuela-economia-politica-delcy",
-      "firstSeenAt": "2027-01-01T19:37:51.861Z",
-      "lastSeenAt": "2027-01-01T19:37:51.861Z",
-      "seenCount": 1
-    },
-    {
-      "id": "3539129247a4f5aa",
-      "country": "Uruguay",
-      "source": "La Diaria",
-      "sourceType": "Analisis",
-      "topic": "Elecciones",
-      "priority": "Media",
-      "title": "2.879 personas permanecen desplazadas de sus hogares por las inundaciones, según datos del Sinae",
-      "summary": "Artigas continúa siendo el departamento con mayor número de personas afectadas, con 2.046, aunque también se registraron incrementos en Paysandú y Salto. Unas 2.879 personas se encuentran desplazadas de sus hogares hasta este jueves, producto de las inundacion",
-      "url": "https://ladiaria.com.uy/politica/articulo/2026/12/2879-personas-permanecen-desplazadas-de-sus-hogares-por-las-inundaciones-segun-datos-del-sinae/",
-      "publishedAt": "Thu, 31 Dec 2026 16:36:48 -0300",
-      "politicalScore": 6,
-      "eventKey": "uruguay-elecciones-uruguay-elecciones-personas-permanecen",
-      "firstSeenAt": "2027-01-01T19:37:51.861Z",
-      "lastSeenAt": "2027-01-01T19:37:51.861Z",
-      "seenCount": 1
-    },
-    {
-      "id": "63a676d46bbb2b4f",
-      "country": "Argentina",
-      "source": "La Nacion",
-      "sourceType": "Generalista",
-      "topic": "Economia politica",
-      "priority": "Media",
-      "title": "La fiscal del caso Adorni quiere que lo indaguen por presunta evasión",
-      "summary": "Sostuvo que con su mujer, Bettina Angeletti, omitieron parte de sus bienes; el exjefe de Gabinete solicitó permiso para vender un departamento",
-      "url": "https://www.lanacion.com.ar/politica/la-fiscal-del-caso-adorni-quiere-que-lo-indaguen-por-presunta-evasion-nid31122026/",
-      "publishedAt": "Thu, 31 Dec 2026 18:24:34 +0000",
-      "politicalScore": 6,
-      "eventKey": "argentina-economia-politica-argentina-economia-politica-fiscal",
-      "firstSeenAt": "2027-01-01T19:37:51.861Z",
-      "lastSeenAt": "2027-01-01T19:37:51.861Z",
+      "firstSeenAt": "2027-01-02T05:32:32.532Z",
+      "lastSeenAt": "2027-01-02T05:32:32.532Z",
       "seenCount": 1
     },
     {
@@ -406,76 +427,8 @@
       "publishedAt": "Thu, 31 Dec 2026 15:09:22 +0000",
       "politicalScore": 6,
       "eventKey": "chile-probidad-chile-probidad-derrame-bronces",
-      "firstSeenAt": "2027-01-01T19:37:51.861Z",
-      "lastSeenAt": "2027-01-01T19:37:51.861Z",
-      "seenCount": 1
-    },
-    {
-      "id": "79aa4dfc5f10de00",
-      "country": "Argentina",
-      "source": "La Nacion",
-      "sourceType": "Generalista",
-      "topic": "Economia politica",
-      "priority": "Media",
-      "title": "Milei habló con el nuevo primer ministro de Israel tras la salida de Netanyahu",
-      "summary": "Ambos mantuvieron una conversación y tocaron temas como la lucha contra el terrorismo, antisemitismo y la soberanía de las Islas Malvinas",
-      "url": "https://www.lanacion.com.ar/politica/milei-hablo-con-el-nuevo-primer-ministro-de-israel-tras-la-salida-de-netanyahu-nid31122026/",
-      "publishedAt": "Thu, 31 Dec 2026 14:04:07 +0000",
-      "politicalScore": 6,
-      "eventKey": "argentina-economia-politica-argentina-economia-politica-milei",
-      "firstSeenAt": "2027-01-01T19:37:51.861Z",
-      "lastSeenAt": "2027-01-01T19:37:51.861Z",
-      "seenCount": 1
-    },
-    {
-      "id": "5b295f19cbf37985",
-      "country": "Venezuela",
-      "source": "Efecto Cocuyo",
-      "sourceType": "Digital",
-      "topic": "Diplomacia",
-      "priority": "Media",
-      "title": "Machado asegura que 2027 será &#8220;la liberación&#8221; y convoca marchas para el 23 de enero",
-      "summary": "\"Hoy comienza el año de nuestra liberación\", comenzó la premio nobel de la paz en un video difundido en redes que marca el inicio de 2027",
-      "url": "https://efectococuyo.com/politica/machado-asegura-que-2027-sera-la-liberacion-y-convoca-marchas-para-el-23-de-enero/",
-      "publishedAt": "Fri, 01 Jan 2027 18:23:28 +0000",
-      "politicalScore": 5,
-      "eventKey": "venezuela-diplomacia-venezuela-diplomacia-machado-asegura",
-      "firstSeenAt": "2027-01-01T19:37:51.861Z",
-      "lastSeenAt": "2027-01-01T19:37:51.861Z",
-      "seenCount": 1
-    },
-    {
-      "id": "bed339c422c4efdd",
-      "country": "Venezuela",
-      "source": "Efecto Cocuyo",
-      "sourceType": "Digital",
-      "topic": "Diplomacia",
-      "priority": "Media",
-      "title": "Raúl Castro se pronuncia por primera vez tras el ataque: &#8220;Saldremos adelante y venceremos&#8221;",
-      "summary": "Mientras tanto, el presidente de Estados Unidos dijo con relación a Cuba que \"todas las acciones están abiertas\"",
-      "url": "https://efectococuyo.com/internacionales/raul-castro-se-pronuncia-por-primera-vez-tras-el-ataque-saldremos-adelante-y-venceremos/",
-      "publishedAt": "Fri, 01 Jan 2027 17:00:00 +0000",
-      "politicalScore": 5,
-      "eventKey": "venezuela-diplomacia-venezuela-diplomacia-raul-castro",
-      "firstSeenAt": "2027-01-01T19:37:51.861Z",
-      "lastSeenAt": "2027-01-01T19:37:51.861Z",
-      "seenCount": 1
-    },
-    {
-      "id": "28c27db9f32a9870",
-      "country": "Venezuela",
-      "source": "Efecto Cocuyo",
-      "sourceType": "Digital",
-      "topic": "Diplomacia",
-      "priority": "Media",
-      "title": "González Urrutia espera que en 2027 en Venezuela se pueda decidir &#8220;quién nos gobierna&#8221;",
-      "summary": "González Urrutia dijo que hay mucho trabajo por delante y muchas responsabilidades por asumir.",
-      "url": "https://efectococuyo.com/politica/gonzalez-urrutia-espera-que-en-2027-venezuela-tenga-posibilidad-de-decidir/",
-      "publishedAt": "Fri, 01 Jan 2027 15:30:00 +0000",
-      "politicalScore": 5,
-      "eventKey": "venezuela-diplomacia-venezuela-diplomacia-gonzalez-urrutia",
-      "firstSeenAt": "2027-01-01T19:37:51.861Z",
-      "lastSeenAt": "2027-01-01T19:37:51.861Z",
+      "firstSeenAt": "2027-01-02T05:32:32.532Z",
+      "lastSeenAt": "2027-01-02T05:32:32.532Z",
       "seenCount": 1
     },
     {
@@ -491,25 +444,8 @@
       "publishedAt": "Fri, 01 Jan 2027 06:05:00 +0000",
       "politicalScore": 5,
       "eventKey": "nicaragua-diplomacia-nicaragua-diplomacia-ataques-aereos",
-      "firstSeenAt": "2027-01-01T19:37:51.861Z",
-      "lastSeenAt": "2027-01-01T19:37:51.861Z",
-      "seenCount": 1
-    },
-    {
-      "id": "805006427c9778f8",
-      "country": "Uruguay",
-      "source": "La Diaria",
-      "sourceType": "Analisis",
-      "topic": "Elecciones",
-      "priority": "Media",
-      "title": "Acá no es: la reforma del sistema de transporte metropolitano",
-      "summary": "El Foro Ciudadano por la Movilidad Metropolitana, grupo apartidario de personas que viajan en el sistema de transporte, se conformó como colectivo en febrero. Los anuncios sobre la reforma de dos corredores con BRT entonces incluían la construcción de un túnel",
-      "url": "https://ladiaria.com.uy/opinion/articulo/2026/12/aca-no-es-la-reforma-del-sistema-de-transporte-metropolitano/",
-      "publishedAt": "Thu, 31 Dec 2026 13:41:20 -0300",
-      "politicalScore": 5,
-      "eventKey": "uruguay-elecciones-uruguay-elecciones-reforma-sistema",
-      "firstSeenAt": "2027-01-01T19:37:51.861Z",
-      "lastSeenAt": "2027-01-01T19:37:51.861Z",
+      "firstSeenAt": "2027-01-02T05:32:32.532Z",
+      "lastSeenAt": "2027-01-02T05:32:32.532Z",
       "seenCount": 1
     },
     {
@@ -525,8 +461,8 @@
       "publishedAt": "Thu, 31 Dec 2026 14:30:13 +0000",
       "politicalScore": 5,
       "eventKey": "chile-seguridad-chile-seguridad-desvinculan-equipo",
-      "firstSeenAt": "2027-01-01T19:37:51.861Z",
-      "lastSeenAt": "2027-01-01T19:37:51.861Z",
+      "firstSeenAt": "2027-01-02T05:32:32.532Z",
+      "lastSeenAt": "2027-01-02T05:32:32.532Z",
       "seenCount": 1
     },
     {
@@ -542,8 +478,8 @@
       "publishedAt": "Thu, 31 Dec 2026 06:30:00 +0000",
       "politicalScore": 5,
       "eventKey": "nicaragua-instituciones-nicaragua-instituciones-papa-leon",
-      "firstSeenAt": "2027-01-01T19:37:51.861Z",
-      "lastSeenAt": "2027-01-01T19:37:51.861Z",
+      "firstSeenAt": "2027-01-02T05:32:32.532Z",
+      "lastSeenAt": "2027-01-02T05:32:32.532Z",
       "seenCount": 1
     },
     {
@@ -559,8 +495,8 @@
       "publishedAt": "Thu, 31 Dec 2026 04:30:01 GMT",
       "politicalScore": 5,
       "eventKey": "espana-diplomacia-espana-diplomacia-discurso-migratorio",
-      "firstSeenAt": "2027-01-01T19:37:51.861Z",
-      "lastSeenAt": "2027-01-01T19:37:51.861Z",
+      "firstSeenAt": "2027-01-02T05:32:32.532Z",
+      "lastSeenAt": "2027-01-02T05:32:32.532Z",
       "seenCount": 1
     },
     {
@@ -576,8 +512,8 @@
       "publishedAt": "Wed, 30 Dec 2026 22:30:18 +0000",
       "politicalScore": 5,
       "eventKey": "nicaragua-seguridad-nicaragua-seguridad-loteria-nacional",
-      "firstSeenAt": "2027-01-01T19:37:51.861Z",
-      "lastSeenAt": "2027-01-01T19:37:51.861Z",
+      "firstSeenAt": "2027-01-02T05:32:32.532Z",
+      "lastSeenAt": "2027-01-02T05:32:32.532Z",
       "seenCount": 1
     },
     {
@@ -593,8 +529,8 @@
       "publishedAt": "Wed, 30 Dec 2026 19:35:29 +0000",
       "politicalScore": 5,
       "eventKey": "chile-economia-politica-chile-economia-politica-fiscal",
-      "firstSeenAt": "2027-01-01T19:37:51.861Z",
-      "lastSeenAt": "2027-01-01T19:37:51.861Z",
+      "firstSeenAt": "2027-01-02T05:32:32.532Z",
+      "lastSeenAt": "2027-01-02T05:32:32.532Z",
       "seenCount": 1
     },
     {
@@ -610,25 +546,8 @@
       "publishedAt": "Wed, 30 Dec 2026 09:29:41 +0000",
       "politicalScore": 5,
       "eventKey": "cuba-economia-politica-cuba-economia-politica-ernesto",
-      "firstSeenAt": "2027-01-01T19:37:51.861Z",
-      "lastSeenAt": "2027-01-01T19:37:51.861Z",
-      "seenCount": 1
-    },
-    {
-      "id": "09cc9f766aaa9dca",
-      "country": "Nicaragua",
-      "source": "Confidencial",
-      "sourceType": "Investigacion",
-      "topic": "Seguridad",
-      "priority": "Media",
-      "title": "No hay un plan en La Habana",
-      "summary": "El ataque estadounidense contra supuestas instalaciones militares en La Habana puede ser anuncio del principio del fin del régimen cubano, pero también una forma de darle largas al asunto. Aunque claramente desprovisto de cualquier justificación basada en la s",
-      "url": "https://confidencial.digital/opinion/no-hay-un-plan-en-la-habana/",
-      "publishedAt": "Wed, 30 Dec 2026 06:30:00 +0000",
-      "politicalScore": 5,
-      "eventKey": "nicaragua-seguridad-nicaragua-seguridad-plan-habana",
-      "firstSeenAt": "2027-01-01T19:37:51.861Z",
-      "lastSeenAt": "2027-01-01T19:37:51.861Z",
+      "firstSeenAt": "2027-01-02T05:32:32.532Z",
+      "lastSeenAt": "2027-01-02T05:32:32.532Z",
       "seenCount": 1
     },
     {
@@ -644,8 +563,8 @@
       "publishedAt": "Wed, 30 Dec 2026 06:04:00 +0000",
       "politicalScore": 5,
       "eventKey": "colombia-gobernabilidad-colombia-gobernabilidad-mejor-periodismo",
-      "firstSeenAt": "2027-01-01T19:37:51.861Z",
-      "lastSeenAt": "2027-01-01T19:37:51.861Z",
+      "firstSeenAt": "2027-01-02T05:32:32.532Z",
+      "lastSeenAt": "2027-01-02T05:32:32.532Z",
       "seenCount": 1
     },
     {
@@ -661,25 +580,8 @@
       "publishedAt": "Tue, 29 Dec 2026 22:56:26 +0000",
       "politicalScore": 5,
       "eventKey": "chile-probidad-chile-probidad-horas-capital",
-      "firstSeenAt": "2027-01-01T19:37:51.861Z",
-      "lastSeenAt": "2027-01-01T19:37:51.861Z",
-      "seenCount": 1
-    },
-    {
-      "id": "f993171b6b76cbc2",
-      "country": "Espana",
-      "source": "El Pais",
-      "sourceType": "Generalista",
-      "topic": "Elecciones",
-      "priority": "Media",
-      "title": "El Rey designa a Feijóo como candidato a la investidura",
-      "summary": "La presidenta del Congreso convoca el Pleno para el 12 y 13 de enero. El líder del PP cuenta con 186 votos, diez más que la mayoría absoluta, tras el apoyo de Vox y UPN",
-      "url": "https://elpais.com/espana/2026-12-29/el-rey-encarga-la-investidura-a-alberto-nunez-feijoo.html",
-      "publishedAt": "Tue, 29 Dec 2026 13:44:01 GMT",
-      "politicalScore": 5,
-      "eventKey": "espana-elecciones-espana-elecciones-designa-feijoo",
-      "firstSeenAt": "2027-01-01T19:37:51.861Z",
-      "lastSeenAt": "2027-01-01T19:37:51.861Z",
+      "firstSeenAt": "2027-01-02T05:32:32.532Z",
+      "lastSeenAt": "2027-01-02T05:32:32.532Z",
       "seenCount": 1
     },
     {
@@ -695,42 +597,42 @@
       "publishedAt": "Tue, 29 Dec 2026 13:00:44 +0000",
       "politicalScore": 5,
       "eventKey": "colombia-seguridad-colombia-seguridad-estados-unidos",
-      "firstSeenAt": "2027-01-01T19:37:51.861Z",
-      "lastSeenAt": "2027-01-01T19:37:51.861Z",
+      "firstSeenAt": "2027-01-02T05:32:32.532Z",
+      "lastSeenAt": "2027-01-02T05:32:32.532Z",
       "seenCount": 1
     },
     {
-      "id": "4abc00a6e7efe0ed",
+      "id": "0601b47119674bcf",
       "country": "Peru",
       "source": "El Comercio",
       "sourceType": "Generalista",
       "topic": "Gobernabilidad",
       "priority": "Media",
-      "title": "Ollanta Humala y Nadine Heredia a juicio oral por millonaria reparación civil en caso Gasoducto Sur: Los hechos que se le atribuyen",
-      "summary": "El Juzgado de Investigación Preparatoria dictó auto de enjuiciamiento contra Ollanta Humala, Nadie Heredia y otros procesados por el Caso Gasoducto Sur Peruano, para quienes se solicita que paguen más de $3 mil 800 millones.",
-      "url": "https://elcomercio.pe/politica/ollanta-humala-nadine-heredia-y-otros-a-juicio-oral-por-reparacion-civil-millonaria-en-caso-gasoducto-sur-cuales-son-los-hechos-que-se-le-atribuyen-noticia/",
-      "publishedAt": "Fri, 01 Jan 2027 19:01:07 +0000",
-      "politicalScore": 4,
-      "eventKey": "peru-gobernabilidad-peru-gobernabilidad-ollanta-humala",
-      "firstSeenAt": "2027-01-01T19:37:51.861Z",
-      "lastSeenAt": "2027-01-01T19:37:51.861Z",
-      "seenCount": 1
-    },
-    {
-      "id": "59ad9768b701b4d3",
-      "country": "Peru",
-      "source": "El Comercio",
-      "sourceType": "Generalista",
-      "topic": "Gobernabilidad",
-      "priority": "Media",
-      "title": "Jeanette Alonzo jura esta tarde como alcaldesa de Lima para el período 2027-2030",
-      "summary": "Jeanette Alonzo Contreras -quien fue elegida como segunda regidora de Renovación Popular- asume este 1 de enero como nueva alcaldesa de Lima para el período 2027-2030. La ceremonia de juramentación, así como la instalación del Concejo Metropolitano se realizar",
-      "url": "https://elcomercio.pe/politica/jeanette-alonzo-asume-este-1-de-enero-como-alcaldesa-de-lima-para-el-periodo-2027-2030-noticia/",
-      "publishedAt": "Fri, 01 Jan 2027 19:00:39 +0000",
+      "title": "Jeanette Alonzo asume la alcaldía de Lima: ¿qué desafíos enfrenta?",
+      "summary": "La contadora Jeanette Alonzo Contreras, de Renovación Popular, juró como alcaldesa de la Municipalidad Metropolitana de Lima este viernes 1 de enero, en una ceremonia en el Teatro Municipal de Lima, en el Centro Histórico. Alonzo asume el cargo para el período",
+      "url": "https://elcomercio.pe/politica/actualidad/jeanette-alonzo-asume-la-alcaldia-de-lima-que-desafios-enfrenta-noticia/",
+      "publishedAt": "Sat, 02 Jan 2027 05:05:00 +0000",
       "politicalScore": 4,
       "eventKey": "peru-gobernabilidad-peru-gobernabilidad-jeanette-alonzo",
-      "firstSeenAt": "2027-01-01T19:37:51.861Z",
-      "lastSeenAt": "2027-01-01T19:37:51.861Z",
+      "firstSeenAt": "2027-01-02T05:32:32.532Z",
+      "lastSeenAt": "2027-01-02T05:32:32.532Z",
+      "seenCount": 1
+    },
+    {
+      "id": "cbe42f4990017e4d",
+      "country": "Argentina",
+      "source": "La Nacion",
+      "sourceType": "Generalista",
+      "topic": "Economia politica",
+      "priority": "Media",
+      "title": "Con una maniobra en el cierre del año, la AFA buscó debilitar la acusación en una de las causas en su contra",
+      "summary": "La entidad que lidera Claudio Tapia consiguió apartar como querellante al empresario que aportó información clave en la investigación",
+      "url": "https://www.lanacion.com.ar/politica/con-una-maniobra-en-el-cierre-del-ano-la-afa-busco-debilitar-la-acusacion-en-una-de-las-causas-en-su-nid01012027/",
+      "publishedAt": "Fri, 01 Jan 2027 22:21:51 +0000",
+      "politicalScore": 4,
+      "eventKey": "argentina-economia-politica-argentina-economia-politica-maniobra",
+      "firstSeenAt": "2027-01-02T05:32:32.532Z",
+      "lastSeenAt": "2027-01-02T05:32:32.532Z",
       "seenCount": 1
     },
     {
@@ -746,25 +648,8 @@
       "publishedAt": "Fri, 01 Jan 2027 18:41:56 +0000",
       "politicalScore": 4,
       "eventKey": "argentina-economia-politica-argentina-economia-politica-citaron",
-      "firstSeenAt": "2027-01-01T19:37:51.861Z",
-      "lastSeenAt": "2027-01-01T19:37:51.861Z",
-      "seenCount": 1
-    },
-    {
-      "id": "67bb987996feea19",
-      "country": "Peru",
-      "source": "El Comercio",
-      "sourceType": "Generalista",
-      "topic": "Gobernabilidad",
-      "priority": "Media",
-      "title": "El Niño y el sistema eléctrico: ¿por qué bajará el voltaje de la electricidad y cómo impactará en los electrodomésticos?",
-      "summary": "Ante el riesgo de sobrecarga del sistema eléctrico por las altas temperaturas asociadas al fenómeno de El Niño, el Gobierno permitirá una menor tensión eléctrica en determinadas zonas del país entre enero y mayo de 2027.",
-      "url": "https://elcomercio.pe/economia/peru/el-nino-y-el-sistema-electrico-por-que-bajara-el-voltaje-de-la-electricidad-en-el-peru-y-que-pasara-con-los-electrodomesticos-fen-noticia/",
-      "publishedAt": "Fri, 01 Jan 2027 16:58:48 +0000",
-      "politicalScore": 4,
-      "eventKey": "peru-gobernabilidad-peru-gobernabilidad-nino-sistema",
-      "firstSeenAt": "2027-01-01T19:37:51.861Z",
-      "lastSeenAt": "2027-01-01T19:37:51.861Z",
+      "firstSeenAt": "2027-01-02T05:32:32.532Z",
+      "lastSeenAt": "2027-01-02T05:32:32.532Z",
       "seenCount": 1
     },
     {
@@ -780,8 +665,8 @@
       "publishedAt": "Fri, 01 Jan 2027 13:34:07 +0000",
       "politicalScore": 4,
       "eventKey": "argentina-economia-politica-argentina-economia-politica-dolar",
-      "firstSeenAt": "2027-01-01T19:37:51.861Z",
-      "lastSeenAt": "2027-01-01T19:37:51.861Z",
+      "firstSeenAt": "2027-01-02T05:32:32.532Z",
+      "lastSeenAt": "2027-01-02T05:32:32.532Z",
       "seenCount": 1
     },
     {
@@ -797,8 +682,8 @@
       "publishedAt": "Fri, 01 Jan 2027 07:20:00 +0000",
       "politicalScore": 4,
       "eventKey": "nicaragua-instituciones-nicaragua-instituciones-arancel-primera",
-      "firstSeenAt": "2027-01-01T19:37:51.861Z",
-      "lastSeenAt": "2027-01-01T19:37:51.861Z",
+      "firstSeenAt": "2027-01-02T05:32:32.532Z",
+      "lastSeenAt": "2027-01-02T05:32:32.532Z",
       "seenCount": 1
     },
     {
@@ -814,42 +699,8 @@
       "publishedAt": "Fri, 01 Jan 2027 06:20:00 +0000",
       "politicalScore": 4,
       "eventKey": "nicaragua-instituciones-nicaragua-instituciones-iglesia-deriva",
-      "firstSeenAt": "2027-01-01T19:37:51.861Z",
-      "lastSeenAt": "2027-01-01T19:37:51.861Z",
-      "seenCount": 1
-    },
-    {
-      "id": "9de054c840c1b032",
-      "country": "Argentina",
-      "source": "La Nacion",
-      "sourceType": "Generalista",
-      "topic": "Economia politica",
-      "priority": "Media",
-      "title": "Confirman que una empresa de Tofoni no puede ser querellante en una causa contra la AFA",
-      "summary": "Así lo decidió la Sala V de la Cámara Nacional de Apelaciones en lo Criminal y Correccional; de todos modos, la compañía puede volver a hacer el reclamo en el futuro",
-      "url": "https://www.lanacion.com.ar/politica/confirman-que-una-empresa-de-tofoni-no-puede-ser-querellante-en-una-causa-contra-la-afa-nid31122026/",
-      "publishedAt": "Thu, 31 Dec 2026 20:39:44 +0000",
-      "politicalScore": 4,
-      "eventKey": "argentina-economia-politica-argentina-economia-politica-confirman",
-      "firstSeenAt": "2027-01-01T19:37:51.861Z",
-      "lastSeenAt": "2027-01-01T19:37:51.861Z",
-      "seenCount": 1
-    },
-    {
-      "id": "a1a572f288a1d56a",
-      "country": "Argentina",
-      "source": "La Nacion",
-      "sourceType": "Generalista",
-      "topic": "Economia politica",
-      "priority": "Media",
-      "title": "Victoria Villarruel aprovechó su mensaje de Año Nuevo para apuntar contra Milei",
-      "summary": "La vicepresidenta mencionó que recorrió varias provincias e hizo énfasis en los “desafíos” que afronta el país",
-      "url": "https://www.lanacion.com.ar/politica/victoria-villarruel-aprovecho-su-mensaje-de-ano-nuevo-para-apuntar-contra-milei-nid31122026/",
-      "publishedAt": "Thu, 31 Dec 2026 16:11:18 +0000",
-      "politicalScore": 4,
-      "eventKey": "argentina-economia-politica-argentina-economia-politica-victoria",
-      "firstSeenAt": "2027-01-01T19:37:51.861Z",
-      "lastSeenAt": "2027-01-01T19:37:51.861Z",
+      "firstSeenAt": "2027-01-02T05:32:32.532Z",
+      "lastSeenAt": "2027-01-02T05:32:32.532Z",
       "seenCount": 1
     },
     {
@@ -865,8 +716,8 @@
       "publishedAt": "Wed, 30 Dec 2026 20:46:10 +0000",
       "politicalScore": 4,
       "eventKey": "chile-economia-politica-chile-economia-politica-academico",
-      "firstSeenAt": "2027-01-01T19:37:51.861Z",
-      "lastSeenAt": "2027-01-01T19:37:51.861Z",
+      "firstSeenAt": "2027-01-02T05:32:32.532Z",
+      "lastSeenAt": "2027-01-02T05:32:32.532Z",
       "seenCount": 1
     },
     {
@@ -882,8 +733,8 @@
       "publishedAt": "Sat, 26 Dec 2026 12:29:54 +0000",
       "politicalScore": 4,
       "eventKey": "cuba-sociedad-cuba-sociedad-pedro-garces",
-      "firstSeenAt": "2027-01-01T19:37:51.861Z",
-      "lastSeenAt": "2027-01-01T19:37:51.861Z",
+      "firstSeenAt": "2027-01-02T05:32:32.532Z",
+      "lastSeenAt": "2027-01-02T05:32:32.532Z",
       "seenCount": 1
     },
     {
@@ -899,8 +750,42 @@
       "publishedAt": "Thu, 26 Nov 2026 23:22:30 GMT",
       "politicalScore": 4,
       "eventKey": "espana-gobernabilidad-espana-gobernabilidad-debate-vicepresidentes",
-      "firstSeenAt": "2027-01-01T19:37:51.861Z",
-      "lastSeenAt": "2027-01-01T19:37:51.861Z",
+      "firstSeenAt": "2027-01-02T05:32:32.532Z",
+      "lastSeenAt": "2027-01-02T05:32:32.532Z",
+      "seenCount": 1
+    },
+    {
+      "id": "debc45df49ec8d8e",
+      "country": "Uruguay",
+      "source": "La Diaria",
+      "sourceType": "Analisis",
+      "topic": "Elecciones",
+      "priority": "Media",
+      "title": "El ocaso de los derechos humanos",
+      "summary": "La historia de los derechos humanos (DDHH), desde épocas remotas, ha sido expresión de la intención civilizatoria de preservar la dignidad humana poniendo límites a los abusos de poder. En 1949, a partir de las experiencias vividas durante la Segunda Guerra Mu",
+      "url": "https://ladiaria.com.uy/opinion/articulo/2027/1/el-ocaso-de-los-derechos-humanos/",
+      "publishedAt": "Sat, 02 Jan 2027 00:22:22 -0300",
+      "politicalScore": 3,
+      "eventKey": "uruguay-elecciones-uruguay-elecciones-ocaso-derechos",
+      "firstSeenAt": "2027-01-02T05:32:32.532Z",
+      "lastSeenAt": "2027-01-02T05:32:32.532Z",
+      "seenCount": 1
+    },
+    {
+      "id": "a64eaefc19bc429d",
+      "country": "Nicaragua",
+      "source": "Confidencial",
+      "sourceType": "Investigacion",
+      "topic": "Seguridad",
+      "priority": "Media",
+      "title": "Cuba reconoce fabricar drones en instalación atacada pero asegura que son “defensivos”",
+      "summary": "Las autoridades cubanas permitieron el viernes 1 de enero de 2027 el acceso a la prensa internacional a la Empresa Militar Industrial Granma, bombardeada por EE.UU. hace cinco días, donde mostraron los drones que fabrican en el complejo, pero aseguraron que ta",
+      "url": "https://confidencial.digital/mundo/cuba-reconoce-fabricar-drones-en-instalacion-atacada-pero-asegura-que-son-defensivos/",
+      "publishedAt": "Fri, 01 Jan 2027 21:14:11 +0000",
+      "politicalScore": 3,
+      "eventKey": "nicaragua-seguridad-nicaragua-seguridad-cuba-reconoce",
+      "firstSeenAt": "2027-01-02T05:32:32.532Z",
+      "lastSeenAt": "2027-01-02T05:32:32.532Z",
       "seenCount": 1
     },
     {
@@ -916,8 +801,8 @@
       "publishedAt": "Fri, 01 Jan 2027 16:02:37 +0000",
       "politicalScore": 3,
       "eventKey": "nicaragua-instituciones-nicaragua-instituciones-papa-leon",
-      "firstSeenAt": "2027-01-01T19:37:51.861Z",
-      "lastSeenAt": "2027-01-01T19:37:51.861Z",
+      "firstSeenAt": "2027-01-02T05:32:32.532Z",
+      "lastSeenAt": "2027-01-02T05:32:32.532Z",
       "seenCount": 1
     },
     {
@@ -933,8 +818,8 @@
       "publishedAt": "Thu, 31 Dec 2026 22:38:39 +0000",
       "politicalScore": 3,
       "eventKey": "nicaragua-instituciones-nicaragua-instituciones-panama-incauta",
-      "firstSeenAt": "2027-01-01T19:37:51.861Z",
-      "lastSeenAt": "2027-01-01T19:37:51.861Z",
+      "firstSeenAt": "2027-01-02T05:32:32.532Z",
+      "lastSeenAt": "2027-01-02T05:32:32.532Z",
       "seenCount": 1
     },
     {
@@ -950,8 +835,8 @@
       "publishedAt": "Thu, 31 Dec 2026 21:16:56 +0000",
       "politicalScore": 3,
       "eventKey": "nicaragua-instituciones-nicaragua-instituciones-inauguran-arco",
-      "firstSeenAt": "2027-01-01T19:37:51.861Z",
-      "lastSeenAt": "2027-01-01T19:37:51.861Z",
+      "firstSeenAt": "2027-01-02T05:32:32.532Z",
+      "lastSeenAt": "2027-01-02T05:32:32.532Z",
       "seenCount": 1
     },
     {
@@ -967,8 +852,8 @@
       "publishedAt": "Thu, 31 Dec 2026 17:50:14 +0000",
       "politicalScore": 3,
       "eventKey": "chile-economia-politica-chile-economia-politica-2026",
-      "firstSeenAt": "2027-01-01T19:37:51.861Z",
-      "lastSeenAt": "2027-01-01T19:37:51.861Z",
+      "firstSeenAt": "2027-01-02T05:32:32.532Z",
+      "lastSeenAt": "2027-01-02T05:32:32.532Z",
       "seenCount": 1
     },
     {
@@ -984,8 +869,8 @@
       "publishedAt": "Thu, 31 Dec 2026 16:01:13 +0000",
       "politicalScore": 3,
       "eventKey": "nicaragua-instituciones-nicaragua-instituciones-digital-vuelve",
-      "firstSeenAt": "2027-01-01T19:37:51.861Z",
-      "lastSeenAt": "2027-01-01T19:37:51.861Z",
+      "firstSeenAt": "2027-01-02T05:32:32.532Z",
+      "lastSeenAt": "2027-01-02T05:32:32.532Z",
       "seenCount": 1
     },
     {
@@ -1001,8 +886,8 @@
       "publishedAt": "Thu, 31 Dec 2026 09:47:06 +0000",
       "politicalScore": 3,
       "eventKey": "colombia-gobernabilidad-colombia-gobernabilidad-intervencionismo-violacion",
-      "firstSeenAt": "2027-01-01T19:37:51.861Z",
-      "lastSeenAt": "2027-01-01T19:37:51.861Z",
+      "firstSeenAt": "2027-01-02T05:32:32.532Z",
+      "lastSeenAt": "2027-01-02T05:32:32.532Z",
       "seenCount": 1
     },
     {
@@ -1018,8 +903,8 @@
       "publishedAt": "Wed, 30 Dec 2026 23:09:19 +0000",
       "politicalScore": 3,
       "eventKey": "chile-probidad-chile-probidad-anglo-american",
-      "firstSeenAt": "2027-01-01T19:37:51.861Z",
-      "lastSeenAt": "2027-01-01T19:37:51.861Z",
+      "firstSeenAt": "2027-01-02T05:32:32.532Z",
+      "lastSeenAt": "2027-01-02T05:32:32.532Z",
       "seenCount": 1
     },
     {
@@ -1035,8 +920,8 @@
       "publishedAt": "Wed, 30 Dec 2026 16:33:05 +0000",
       "politicalScore": 3,
       "eventKey": "chile-probidad-chile-probidad-gastan-municipalidades",
-      "firstSeenAt": "2027-01-01T19:37:51.861Z",
-      "lastSeenAt": "2027-01-01T19:37:51.861Z",
+      "firstSeenAt": "2027-01-02T05:32:32.532Z",
+      "lastSeenAt": "2027-01-02T05:32:32.532Z",
       "seenCount": 1
     },
     {
@@ -1052,8 +937,8 @@
       "publishedAt": "Wed, 30 Dec 2026 15:28:17 +0000",
       "politicalScore": 3,
       "eventKey": "chile-probidad-chile-probidad-descuento-espera",
-      "firstSeenAt": "2027-01-01T19:37:51.861Z",
-      "lastSeenAt": "2027-01-01T19:37:51.861Z",
+      "firstSeenAt": "2027-01-02T05:32:32.532Z",
+      "lastSeenAt": "2027-01-02T05:32:32.532Z",
       "seenCount": 1
     },
     {
@@ -1069,8 +954,8 @@
       "publishedAt": "Wed, 30 Dec 2026 12:38:40 +0000",
       "politicalScore": 3,
       "eventKey": "chile-probidad-chile-probidad-bombardeo-cuba",
-      "firstSeenAt": "2027-01-01T19:37:51.861Z",
-      "lastSeenAt": "2027-01-01T19:37:51.861Z",
+      "firstSeenAt": "2027-01-02T05:32:32.532Z",
+      "lastSeenAt": "2027-01-02T05:32:32.532Z",
       "seenCount": 1
     },
     {
@@ -1086,8 +971,8 @@
       "publishedAt": "Wed, 30 Dec 2026 11:53:40 +0000",
       "politicalScore": 3,
       "eventKey": "colombia-seguridad-colombia-seguridad-primero-venezuela",
-      "firstSeenAt": "2027-01-01T19:37:51.861Z",
-      "lastSeenAt": "2027-01-01T19:37:51.861Z",
+      "firstSeenAt": "2027-01-02T05:32:32.532Z",
+      "lastSeenAt": "2027-01-02T05:32:32.532Z",
       "seenCount": 1
     },
     {
@@ -1103,8 +988,8 @@
       "publishedAt": "Tue, 29 Dec 2026 22:48:32 +0000",
       "politicalScore": 3,
       "eventKey": "chile-probidad-chile-probidad-periodistas-ciper",
-      "firstSeenAt": "2027-01-01T19:37:51.861Z",
-      "lastSeenAt": "2027-01-01T19:37:51.861Z",
+      "firstSeenAt": "2027-01-02T05:32:32.532Z",
+      "lastSeenAt": "2027-01-02T05:32:32.532Z",
       "seenCount": 1
     },
     {
@@ -1120,8 +1005,8 @@
       "publishedAt": "Tue, 29 Dec 2026 21:39:41 +0000",
       "politicalScore": 3,
       "eventKey": "chile-probidad-chile-probidad-superintendencia-establece",
-      "firstSeenAt": "2027-01-01T19:37:51.861Z",
-      "lastSeenAt": "2027-01-01T19:37:51.861Z",
+      "firstSeenAt": "2027-01-02T05:32:32.532Z",
+      "lastSeenAt": "2027-01-02T05:32:32.532Z",
       "seenCount": 1
     },
     {
@@ -1137,8 +1022,8 @@
       "publishedAt": "Tue, 29 Dec 2026 17:47:15 +0000",
       "politicalScore": 3,
       "eventKey": "chile-probidad-chile-probidad-informe-descarto",
-      "firstSeenAt": "2027-01-01T19:37:51.861Z",
-      "lastSeenAt": "2027-01-01T19:37:51.861Z",
+      "firstSeenAt": "2027-01-02T05:32:32.532Z",
+      "lastSeenAt": "2027-01-02T05:32:32.532Z",
       "seenCount": 1
     },
     {
@@ -1154,8 +1039,8 @@
       "publishedAt": "Mon, 28 Dec 2026 14:36:34 +0000",
       "politicalScore": 3,
       "eventKey": "cuba-diplomacia-cuba-diplomacia-richard-concepcion",
-      "firstSeenAt": "2027-01-01T19:37:51.861Z",
-      "lastSeenAt": "2027-01-01T19:37:51.861Z",
+      "firstSeenAt": "2027-01-02T05:32:32.532Z",
+      "lastSeenAt": "2027-01-02T05:32:32.532Z",
       "seenCount": 1
     },
     {
@@ -1171,8 +1056,8 @@
       "publishedAt": "Sun, 27 Dec 2026 11:26:22 +0000",
       "politicalScore": 3,
       "eventKey": "cuba-diplomacia-cuba-diplomacia-cubanos-cayeron",
-      "firstSeenAt": "2027-01-01T19:37:51.861Z",
-      "lastSeenAt": "2027-01-01T19:37:51.861Z",
+      "firstSeenAt": "2027-01-02T05:32:32.532Z",
+      "lastSeenAt": "2027-01-02T05:32:32.532Z",
       "seenCount": 1
     }
   ]
